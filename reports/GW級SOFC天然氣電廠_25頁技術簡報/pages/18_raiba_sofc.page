@@ -1,0 +1,306 @@
+pageType: content
+background:
+  type: solid
+  color: $bg
+elements:
+- elementId: section
+  elementType: text
+  bounds:
+  - 48
+  - 18
+  - 520
+  - 18
+  content:
+    text: RESILIENCE / 參考架構
+    style: $body
+    fontSize: 10
+    color: $muted
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: evidence
+  elementType: text
+  bounds:
+  - 650
+  - 18
+  - 262
+  - 18
+  content:
+    text: 證據層級｜本研究提案
+    style: $body
+    fontSize: 9.5
+    color: $copper
+    bold: true
+    align:
+    - right
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: head-rule
+  elementType: line
+  bounds:
+  - 48
+  - 42
+  - 864
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 0.8
+    color: $line
+- elementId: title
+  elementType: text
+  bounds:
+  - 48
+  - 52
+  - 864
+  - 48
+  content:
+    text: RAIBA-SOFC 以連續調功為主，離散開關只負責隔離與有限轉供
+    style: $title
+    fontSize: 28
+    color: $ink
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.1
+    wrap: true
+- elementId: foot-rule
+  elementType: line
+  bounds:
+  - 48
+  - 491
+  - 864
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 0.7
+    color: $line
+- elementId: source
+  elementType: text
+  bounds:
+  - 48
+  - 498
+  - 820
+  - 27
+  content:
+    text: RAIBA 抽象參考 <a href="https://www.usenix.org/conference/atc18/presentation/chiueh">USENIX ATC 2018</a>；RAIBA-SOFC、ETFR 與電／熱／流體邊界均為【本研究提案】，尚無 SOFC 實機效益宣稱。
+    style: $body
+    fontSize: 8.2
+    color: $muted
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.12
+    wrap: true
+- elementId: page-num
+  elementType: text
+  bounds:
+  - 884
+  - 500
+  - 28
+  - 16
+  content:
+    text: '18'
+    style: $body
+    fontSize: 10
+    color: $muted
+    bold: true
+    align:
+    - right
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: raiba-sofc-fig
+  elementType: image
+  bounds:
+  - 28
+  - 124
+  - 650
+  - 342
+  src: media/fig04_RAIBA_SOFC架構.png
+  fit:
+    mode: contain
+- elementId: raiba-sofc-div
+  elementType: line
+  bounds:
+  - 698
+  - 130
+  - 1
+  - 302
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 0,100
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 1
+    color: $line
+- elementId: invariant-title
+  elementType: text
+  bounds:
+  - 724
+  - 130
+  - 188
+  - 24
+  content:
+    text: 三條設計不變量
+    style: $body
+    fontSize: 13
+    color: $teal
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: inv-h0
+  elementType: text
+  bounds:
+  - 724
+  - 171
+  - 188
+  - 36
+  content:
+    text: 01｜不做高溫單電池動態串並聯
+    style: $body
+    fontSize: 12.2
+    color: $ink
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: true
+- elementId: inv-b0
+  elementType: text
+  bounds:
+  - 724
+  - 210
+  - 188
+  - 38
+  content:
+    text: 重組單元是可控模組與熱箱，不是裸電池。
+    style: $body
+    fontSize: 10.8
+    color: $muted
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: true
+- elementId: inv-h1
+  elementType: text
+  bounds:
+  - 724
+  - 254
+  - 188
+  - 36
+  content:
+    text: 02｜DC/DC 連續調功優先
+    style: $body
+    fontSize: 12.2
+    color: $ink
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: true
+- elementId: inv-b1
+  elementType: text
+  bounds:
+  - 724
+  - 293
+  - 188
+  - 38
+  content:
+    text: 減少開關次數、熱循環與不必要的狀態跳變。
+    style: $body
+    fontSize: 10.8
+    color: $muted
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: true
+- elementId: inv-h2
+  elementType: text
+  bounds:
+  - 724
+  - 337
+  - 188
+  - 36
+  content:
+    text: 03｜熱／流體就緒才准接入
+    style: $body
+    fontSize: 12.2
+    color: $copper
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: true
+- elementId: inv-b2
+  elementType: text
+  bounds:
+  - 724
+  - 376
+  - 188
+  - 38
+  content:
+    text: 電氣可用不代表模組可安全承載。
+    style: $body
+    fontSize: 10.8
+    color: $muted
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: true
+- elementId: raiba-sofc-bottom
+  elementType: text
+  bounds:
+  - 48
+  - 465
+  - 864
+  - 20
+  content:
+    text: 近期主線：常壓分散式熱箱｜個別 DC/DC｜區塊逆變｜分段中壓交流集電。MVDC／MMC 僅列候選。
+    style: $body
+    fontSize: 10.5
+    color: $muted
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false

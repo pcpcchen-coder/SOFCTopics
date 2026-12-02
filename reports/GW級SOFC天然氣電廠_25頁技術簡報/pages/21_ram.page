@@ -1,0 +1,365 @@
+pageType: content
+background:
+  type: solid
+  color: $bg
+elements:
+- elementId: section
+  elementType: text
+  bounds:
+  - 48
+  - 18
+  - 520
+  - 18
+  content:
+    text: RESILIENCE / RAM
+    style: $body
+    fontSize: 10
+    color: $muted
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: evidence
+  elementType: text
+  bounds:
+  - 650
+  - 18
+  - 262
+  - 18
+  content:
+    text: 證據層級｜本研究提案
+    style: $body
+    fontSize: 9.5
+    color: $copper
+    bold: true
+    align:
+    - right
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: head-rule
+  elementType: line
+  bounds:
+  - 48
+  - 42
+  - 864
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 0.8
+    color: $line
+- elementId: title
+  elementType: text
+  bounds:
+  - 48
+  - 52
+  - 864
+  - 48
+  content:
+    text: N+M 不是可用度答案；CCF、MTTR 與維修產能決定容量分佈
+    style: $title
+    fontSize: 28
+    color: $ink
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.1
+    wrap: true
+- elementId: foot-rule
+  elementType: line
+  bounds:
+  - 48
+  - 491
+  - 864
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 0.7
+    color: $line
+- elementId: source
+  elementType: text
+  bounds:
+  - 48
+  - 498
+  - 820
+  - 27
+  content:
+    text: RAM 方法與 10 MW／25+1／400 kW 情境均為【本研究提案】；名義 4% 熱備只供初始靈敏度分析，不是定案或可用度保證。
+    style: $body
+    fontSize: 8.2
+    color: $muted
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.12
+    wrap: true
+- elementId: page-num
+  elementType: text
+  bounds:
+  - 884
+  - 500
+  - 28
+  - 16
+  content:
+    text: '21'
+    style: $body
+    fontSize: 10
+    color: $muted
+    bold: true
+    align:
+    - right
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: ram-scenario
+  elementType: text
+  bounds:
+  - 48
+  - 125
+  - 300
+  - 20
+  content:
+    text: RAM 初始情境｜非設計定案
+    style: $body
+    fontSize: 11
+    color: $muted
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: ram-nm
+  elementType: text
+  bounds:
+  - 48
+  - 151
+  - 300
+  - 40
+  content:
+    text: 10 MW＝25+1 × 400 kW
+    style: $body
+    fontSize: 25
+    color: $teal
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: ram-note
+  elementType: text
+  bounds:
+  - 48
+  - 196
+  - 300
+  - 44
+  content:
+    text: 名義熱備約 4%；hot／warm／cold standby 必須共同最佳化燃料、老化、MTTR 與 CCF。
+    style: $body
+    fontSize: 12
+    color: $ink
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: true
+- elementId: ram-div
+  elementType: line
+  bounds:
+  - 375
+  - 127
+  - 1
+  - 250
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 0,100
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 1
+    color: $line
+- elementId: ram-input-title
+  elementType: text
+  bounds:
+  - 405
+  - 125
+  - 507
+  - 22
+  content:
+    text: 模型輸入
+    style: $body
+    fontSize: 12
+    color: $teal
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: ram-input
+  elementType: text
+  bounds:
+  - 405
+  - 153
+  - 507
+  - 55
+  content:
+    text: 模組故障率與修復率｜共享輔機與集電故障｜β-factor／CCF｜熱備能耗與老化｜備件前置期｜維修班次與工單容量
+    style: $body
+    fontSize: 12.5
+    color: $ink
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: true
+- elementId: ram-arrow
+  elementType: line
+  bounds:
+  - 405
+  - 231
+  - 507
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - arrow
+  border:
+    style: solid
+    width: 1.8
+    color: $teal
+- elementId: ram-methods
+  elementType: text
+  bounds:
+  - 405
+  - 250
+  - 507
+  - 52
+  content:
+    text: 'k-out-of-n　＋　Markov　＋　Monte Carlo
+
+      EFORd　＋　維修資源限制　＋　情境／靈敏度分析'
+    style: $body
+    fontSize: 14
+    color: $teal
+    bold: true
+    align:
+    - center
+    - top
+    lineHeight: 1.22
+    wrap: true
+- elementId: ram-bottom-rule
+  elementType: line
+  bounds:
+  - 48
+  - 331
+  - 864
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 0.8
+    color: $line
+- elementId: ram-output-title
+  elementType: text
+  bounds:
+  - 48
+  - 352
+  - 230
+  - 22
+  content:
+    text: 驗收輸出
+    style: $body
+    fontSize: 13
+    color: $copper
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: ram-output
+  elementType: text
+  bounds:
+  - 48
+  - 382
+  - 864
+  - 56
+  content:
+    text: 可用容量分佈 P（可用容量 ≥ 需求）｜容量損失期望與尾部情境｜CCF 敏感度｜熱備年燃料與等效壽命消耗｜維修積壓與備件風險
+    style: $body
+    fontSize: 14
+    color: $ink
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: true
+- elementId: ram-warning
+  elementType: shape
+  bounds:
+  - 48
+  - 447
+  - 864
+  - 30
+  shapeName: rect
+  fill:
+    type: solid
+    color: $paleCopper
+- elementId: ram-warning-text
+  elementType: text
+  bounds:
+  - 64
+  - 453
+  - 832
+  - 18
+  content:
+    text: 禁止只用獨立故障假設得到近乎 100% 可用度；必須公開共同原因與維修資源假設。
+    style: $body
+    fontSize: 11.5
+    color: $copper
+    bold: true
+    align:
+    - center
+    - middle
+    lineHeight: 1.22
+    wrap: false

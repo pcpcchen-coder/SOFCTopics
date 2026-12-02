@@ -1,0 +1,768 @@
+pageType: content
+background:
+  type: solid
+  color: $bg
+elements:
+- elementId: section
+  elementType: text
+  bounds:
+  - 48
+  - 18
+  - 520
+  - 18
+  content:
+    text: EVIDENCE / MODULAR HYBRID
+    style: $body
+    fontSize: 10
+    color: $muted
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: evidence
+  elementType: text
+  bounds:
+  - 650
+  - 18
+  - 262
+  - 18
+  content:
+    text: 證據層級｜已核實事實
+    style: $body
+    fontSize: 9.5
+    color: $teal
+    bold: true
+    align:
+    - right
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: head-rule
+  elementType: line
+  bounds:
+  - 48
+  - 42
+  - 864
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 0.8
+    color: $line
+- elementId: title
+  elementType: text
+  bounds:
+  - 48
+  - 52
+  - 864
+  - 48
+  content:
+    text: 50 kW Hybrid 的系統價值成立；效率口徑仍需獨立重建
+    style: $title
+    fontSize: 28
+    color: $ink
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.1
+    wrap: true
+- elementId: foot-rule
+  elementType: line
+  bounds:
+  - 48
+  - 491
+  - 864
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 0.7
+    color: $line
+- elementId: source
+  elementType: text
+  bounds:
+  - 48
+  - 498
+  - 820
+  - 27
+  content:
+    text: 來源：<a href="https://www.nature.com/articles/s41467-026-69110-y">Nature Communications（2026）</a>，50 kW 模型與補充資料；效率、水與空氣均為作者模型邊界，非實機驗收值。
+    style: $body
+    fontSize: 8.2
+    color: $muted
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.12
+    wrap: true
+- elementId: page-num
+  elementType: text
+  bounds:
+  - 884
+  - 500
+  - 28
+  - 16
+  content:
+    text: '07'
+    style: $body
+    fontSize: 10
+    color: $muted
+    bold: true
+    align:
+    - right
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: topology-label
+  elementType: text
+  bounds:
+  - 48
+  - 121
+  - 520
+  - 22
+  content:
+    text: 五個 10 kW 電堆｜前兩個並聯，後三個串聯
+    style: $body
+    fontSize: 13
+    color: $teal
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: stack0
+  elementType: shape
+  bounds:
+  - 70
+  - 170
+  - 128
+  - 44
+  shapeName: rect
+  fill:
+    type: solid
+    color: $paleTeal
+  border:
+    style: solid
+    width: 1.2
+    color: $teal
+- elementId: stack-t0
+  elementType: text
+  bounds:
+  - 70
+  - 179
+  - 128
+  - 24
+  content:
+    text: 10 kW｜S1
+    style: $body
+    fontSize: 14
+    color: $teal
+    bold: true
+    align:
+    - center
+    - middle
+    lineHeight: 1.22
+    wrap: false
+- elementId: stack1
+  elementType: shape
+  bounds:
+  - 70
+  - 236
+  - 128
+  - 44
+  shapeName: rect
+  fill:
+    type: solid
+    color: $paleTeal
+  border:
+    style: solid
+    width: 1.2
+    color: $teal
+- elementId: stack-t1
+  elementType: text
+  bounds:
+  - 70
+  - 245
+  - 128
+  - 24
+  content:
+    text: 10 kW｜S2
+    style: $body
+    fontSize: 14
+    color: $teal
+    bold: true
+    align:
+    - center
+    - middle
+    lineHeight: 1.22
+    wrap: false
+- elementId: par-in1
+  elementType: line
+  bounds:
+  - 48
+  - 192
+  - 22
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 1.5
+    color: $teal
+- elementId: par-in2
+  elementType: line
+  bounds:
+  - 48
+  - 258
+  - 22
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 1.5
+    color: $teal
+- elementId: par-bus
+  elementType: line
+  bounds:
+  - 48
+  - 192
+  - 1
+  - 66
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 0,100
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 1.5
+    color: $teal
+- elementId: par-out1
+  elementType: line
+  bounds:
+  - 198
+  - 192
+  - 44
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 1.5
+    color: $teal
+- elementId: par-out2
+  elementType: line
+  bounds:
+  - 198
+  - 258
+  - 44
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 1.5
+    color: $teal
+- elementId: par-outbus
+  elementType: line
+  bounds:
+  - 242
+  - 192
+  - 1
+  - 66
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 0,100
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 1.5
+    color: $teal
+- elementId: to-series
+  elementType: line
+  bounds:
+  - 242
+  - 225
+  - 46
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - arrow
+  border:
+    style: solid
+    width: 2
+    color: $teal
+- elementId: series0
+  elementType: shape
+  bounds:
+  - 300
+  - 202
+  - 72
+  - 46
+  shapeName: rect
+  fill:
+    type: solid
+    color: $paper
+  border:
+    style: solid
+    width: 1.2
+    color: $teal
+- elementId: series-t0
+  elementType: text
+  bounds:
+  - 300
+  - 213
+  - 72
+  - 22
+  content:
+    text: 'S3
+
+      10 kW'
+    style: $body
+    fontSize: 12
+    color: $ink
+    bold: true
+    align:
+    - center
+    - middle
+    lineHeight: 1.22
+    wrap: true
+- elementId: series-link0
+  elementType: line
+  bounds:
+  - 372
+  - 225
+  - 19
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - arrow
+  border:
+    style: solid
+    width: 1.5
+    color: $teal
+- elementId: series1
+  elementType: shape
+  bounds:
+  - 391
+  - 202
+  - 72
+  - 46
+  shapeName: rect
+  fill:
+    type: solid
+    color: $paper
+  border:
+    style: solid
+    width: 1.2
+    color: $teal
+- elementId: series-t1
+  elementType: text
+  bounds:
+  - 391
+  - 213
+  - 72
+  - 22
+  content:
+    text: 'S4
+
+      10 kW'
+    style: $body
+    fontSize: 12
+    color: $ink
+    bold: true
+    align:
+    - center
+    - middle
+    lineHeight: 1.22
+    wrap: true
+- elementId: series-link1
+  elementType: line
+  bounds:
+  - 463
+  - 225
+  - 19
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - arrow
+  border:
+    style: solid
+    width: 1.5
+    color: $teal
+- elementId: series2
+  elementType: shape
+  bounds:
+  - 482
+  - 202
+  - 72
+  - 46
+  shapeName: rect
+  fill:
+    type: solid
+    color: $paper
+  border:
+    style: solid
+    width: 1.2
+    color: $teal
+- elementId: series-t2
+  elementType: text
+  bounds:
+  - 482
+  - 213
+  - 72
+  - 22
+  content:
+    text: 'S5
+
+      10 kW'
+    style: $body
+    fontSize: 12
+    color: $ink
+    bold: true
+    align:
+    - center
+    - middle
+    lineHeight: 1.22
+    wrap: true
+- elementId: topology-note
+  elementType: text
+  bounds:
+  - 68
+  - 309
+  - 500
+  - 48
+  content:
+    text: 模型輸入 76.67 kW；電力輸出 50.51 kW。直接相除約 65.9%，與作者 66.3% 相差約 0.4 個百分點。
+    style: $body
+    fontSize: 12.5
+    color: $muted
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: true
+- elementId: hybrid-div
+  elementType: line
+  bounds:
+  - 604
+  - 126
+  - 1
+  - 304
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 0,100
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 1
+    color: $line
+- elementId: metric0
+  elementType: text
+  bounds:
+  - 636
+  - 128
+  - 110
+  - 34
+  content:
+    text: 66.3%
+    style: $body
+    fontSize: 24
+    color: $teal
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: metric-lab0
+  elementType: text
+  bounds:
+  - 748
+  - 133
+  - 164
+  - 34
+  content:
+    text: Hybrid 電效率
+    style: $body
+    fontSize: 12
+    color: $ink
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: true
+- elementId: metric-rule0
+  elementType: line
+  bounds:
+  - 636
+  - 177
+  - 276
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 0.7
+    color: $line
+- elementId: metric1
+  elementType: text
+  bounds:
+  - 636
+  - 198
+  - 110
+  - 34
+  content:
+    text: 68.5%
+    style: $body
+    fontSize: 24
+    color: $teal
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: metric-lab1
+  elementType: text
+  bounds:
+  - 748
+  - 203
+  - 164
+  - 34
+  content:
+    text: 結合 Rankine cycle 後
+    style: $body
+    fontSize: 12
+    color: $ink
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: true
+- elementId: metric-rule1
+  elementType: line
+  bounds:
+  - 636
+  - 247
+  - 276
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 0.7
+    color: $line
+- elementId: metric2
+  elementType: text
+  bounds:
+  - 636
+  - 268
+  - 110
+  - 34
+  content:
+    text: −59.9%
+    style: $body
+    fontSize: 24
+    color: $copper
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: metric-lab2
+  elementType: text
+  bounds:
+  - 748
+  - 273
+  - 164
+  - 34
+  content:
+    text: 外部水需求｜相對 NCNA
+    style: $body
+    fontSize: 12
+    color: $ink
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: true
+- elementId: metric-rule2
+  elementType: line
+  bounds:
+  - 636
+  - 317
+  - 276
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 0.7
+    color: $line
+- elementId: metric3
+  elementType: text
+  bounds:
+  - 636
+  - 338
+  - 110
+  - 34
+  content:
+    text: −22%
+    style: $body
+    fontSize: 24
+    color: $copper
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: metric-lab3
+  elementType: text
+  bounds:
+  - 748
+  - 343
+  - 164
+  - 34
+  content:
+    text: 新鮮空氣需求｜相對 NCNA
+    style: $body
+    fontSize: 12
+    color: $ink
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: true
+- elementId: metric-rule3
+  elementType: line
+  bounds:
+  - 636
+  - 387
+  - 276
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 0.7
+    color: $line
+- elementId: hybrid-caveat
+  elementType: text
+  bounds:
+  - 636
+  - 413
+  - 276
+  - 44
+  content:
+    text: 熱值、毛／淨與 DC／AC 口徑未充分展開；本研究不自行補標 LHV／HHV。
+    style: $body
+    fontSize: 11.5
+    color: $copper
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: true

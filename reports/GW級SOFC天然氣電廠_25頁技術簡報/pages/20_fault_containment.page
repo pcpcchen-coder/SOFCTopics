@@ -1,0 +1,229 @@
+pageType: content
+background:
+  type: solid
+  color: $bg
+elements:
+- elementId: section
+  elementType: text
+  bounds:
+  - 48
+  - 18
+  - 520
+  - 18
+  content:
+    text: RESILIENCE / 故障邊界
+    style: $body
+    fontSize: 10
+    color: $muted
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: evidence
+  elementType: text
+  bounds:
+  - 650
+  - 18
+  - 262
+  - 18
+  content:
+    text: 證據層級｜本研究提案
+    style: $body
+    fontSize: 9.5
+    color: $copper
+    bold: true
+    align:
+    - right
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: head-rule
+  elementType: line
+  bounds:
+  - 48
+  - 42
+  - 864
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 0.8
+    color: $line
+- elementId: title
+  elementType: text
+  bounds:
+  - 48
+  - 52
+  - 864
+  - 48
+  content:
+    text: 故障 containment 的目標是限制容量損失與安全影響範圍
+    style: $title
+    fontSize: 28
+    color: $ink
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.1
+    wrap: true
+- elementId: foot-rule
+  elementType: line
+  bounds:
+  - 48
+  - 491
+  - 864
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 0.7
+    color: $line
+- elementId: source
+  elementType: text
+  bounds:
+  - 48
+  - 498
+  - 820
+  - 27
+  content:
+    text: 故障處置矩陣為【本研究提案】；實際動作、時間與復歸條件須由 HAZOP、安全規格、供應商限制與 G0/G1 故障注入結果定版。
+    style: $body
+    fontSize: 8.2
+    color: $muted
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.12
+    wrap: true
+- elementId: page-num
+  elementType: text
+  bounds:
+  - 884
+  - 500
+  - 28
+  - 16
+  content:
+    text: '20'
+    style: $body
+    fontSize: 10
+    color: $muted
+    bold: true
+    align:
+    - right
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: faults
+  elementType: table
+  bounds:
+  - 48
+  - 123
+  - 864
+  - 326
+  columnWidths:
+  - 0.18
+  - 0.25
+  - 0.31
+  - 0.26
+  rowHeights:
+  - 0.14285714285714285
+  - 0.14285714285714285
+  - 0.14285714285714285
+  - 0.14285714285714285
+  - 0.14285714285714285
+  - 0.14285714285714285
+  - 0.14285714285714285
+  rows:
+  - - text: 故障
+      fontSize: 10.5
+    - text: 最快電氣動作
+      fontSize: 10.5
+    - text: 熱／流體後續
+      fontSize: 10.5
+    - text: 復歸條件
+      fontSize: 10.5
+  - - text: DC 短路／過流
+      fontSize: 10.5
+    - text: 本地保護立即阻斷故障電流
+      fontSize: 10.5
+    - text: 維持必要空氣／保護氣；確認熱點與損傷
+      fontSize: 10.5
+    - text: 保護原因清除、絕緣與熱狀態確認
+      fontSize: 10.5
+  - - text: 電堆欠壓／性能崩落
+      fontSize: 10.5
+    - text: DC/DC 卸載，限制電流與燃料利用率
+      fontSize: 10.5
+    - text: 進入受控 idle；判斷飢餓、熱點或退化
+      fontSize: 10.5
+    - text: 診斷完成，操作邊界與最低性能確認
+      fontSize: 10.5
+  - - text: 燃料洩漏／閥異常
+      fontSize: 10.5
+    - text: 切離相關模組電氣輸出
+      fontSize: 10.5
+    - text: 雙閥隔離、吹掃、保護氣與洩漏確認
+      fontSize: 10.5
+    - text: 洩漏源修復，安全聯鎖與氣密測試通過
+      fontSize: 10.5
+  - - text: 鼓風機／空氣流量異常
+      fontSize: 10.5
+    - text: 降載或切離受影響區塊
+      fontSize: 10.5
+    - text: 切換可用輔機；避免缺氧與熱失控
+      fontSize: 10.5
+    - text: 流量、壓力與溫度場穩定
+      fontSize: 10.5
+  - - text: 感測器／時鐘失步
+      fontSize: 10.5
+    - text: 禁止依賴可疑訊號做重組
+      fontSize: 10.5
+    - text: 保持安全狀態，切換降級控制與人工確認
+      fontSize: 10.5
+    - text: 時鐘、校正與資料品質恢復
+      fontSize: 10.5
+  - - text: 機群通訊／雲端中斷
+      fontSize: 10.5
+    - text: L0–L2 本地保護與有限自治
+      fontSize: 10.5
+    - text: 不因上層失聯執行高風險切換
+      fontSize: 10.5
+    - text: 通訊鑑別、狀態一致性與事件日志確認
+      fontSize: 10.5
+  style: $default
+- elementId: fault-bottom
+  elementType: text
+  bounds:
+  - 48
+  - 460
+  - 864
+  - 22
+  content:
+    text: 每個故障須驗證：偵測覆蓋、最大影響範圍、殘餘風險、人工介入條件與安全復歸證據。
+    style: $body
+    fontSize: 11.5
+    color: $copper
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false

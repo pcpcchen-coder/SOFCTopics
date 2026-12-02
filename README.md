@@ -12,7 +12,7 @@
 
 | 文件 | 內容 |
 |---|---|
-| [`reports/`](reports/README.md) | **彙整報告：Word 報告與 PowerPoint 簡報（2026-11-23）** |
+| [`reports/`](reports/README.md) | **彙整報告：Word 報告與簡報；最新為 36 頁研發立項報告與 25 頁技術簡報（2026-11-30）** |
 | [`docs/brief/00_ORIGINAL_BRIEF.md`](docs/brief/00_ORIGINAL_BRIEF.md) | 原始題目與 Gemini 回覆（逐字保存） |
 | [`docs/brief/02_ORIGINAL_BRIEF_TRANSLATION.zh-TW.md`](docs/brief/02_ORIGINAL_BRIEF_TRANSLATION.zh-TW.md) | 原始題目與 Gemini 回覆的中文逐字翻譯（附查證註記） |
 | [`docs/brief/01_BRIEF_SUMMARY.zh-TW.md`](docs/brief/01_BRIEF_SUMMARY.zh-TW.md) | 題目整理與初步觀察 |

@@ -1,0 +1,514 @@
+pageType: content
+background:
+  type: solid
+  color: $bg
+elements:
+- elementId: section
+  elementType: text
+  bounds:
+  - 48
+  - 18
+  - 520
+  - 18
+  content:
+    text: COST / GW 年度收支
+    style: $body
+    fontSize: 10
+    color: $muted
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: evidence
+  elementType: text
+  bounds:
+  - 650
+  - 18
+  - 262
+  - 18
+  content:
+    text: 證據層級｜事實＋推導
+    style: $body
+    fontSize: 9.5
+    color: $teal2
+    bold: true
+    align:
+    - right
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: head-rule
+  elementType: line
+  bounds:
+  - 48
+  - 42
+  - 864
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 0.8
+    color: $line
+- elementId: title
+  elementType: text
+  bounds:
+  - 48
+  - 52
+  - 864
+  - 48
+  content:
+    text: 1 GW 案例每年約 8 TWh；燃料與碳必須先於設備單價定邊界
+    style: $title
+    fontSize: 28
+    color: $ink
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.1
+    wrap: true
+- elementId: subtitle
+  elementType: text
+  bounds:
+  - 48
+  - 99
+  - 864
+  - 25
+  content:
+    text: 假設：1 GW net AC、65% net AC、8,000 h/年；皆為本研究透明情境，非專案承諾。
+    style: $body
+    fontSize: 11.5
+    color: $muted
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: true
+- elementId: foot-rule
+  elementType: line
+  bounds:
+  - 48
+  - 491
+  - 864
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 0.7
+    color: $line
+- elementId: source
+  elementType: text
+  bounds:
+  - 48
+  - 498
+  - 820
+  - 27
+  content:
+    text: 來源與推導：<a href="https://www.bloomenergy.com/wp-content/uploads/bloom-energy-server-datasheet-feb-2026.pdf">Bloom（2026-02）</a>；<a href="https://netl.doe.gov/sites/default/files/netl-file/23FECM_18_Ghezel-Ayagh_2.pdf">FCE／NETL（2023）</a>；<a href="https://www.nature.com/articles/s41467-026-69110-y">Nature（2026）</a>；燃料對照價 4.42 $/MMBtu 見 <a href="https://netl.doe.gov/sites/default/files/netl-file/23FECM_19_Hackett.pdf">NETL（2023）</a>。
+    style: $body
+    fontSize: 8.2
+    color: $muted
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.12
+    wrap: true
+- elementId: page-num
+  elementType: text
+  bounds:
+  - 884
+  - 500
+  - 28
+  - 16
+  content:
+    text: '10'
+    style: $body
+    fontSize: 10
+    color: $muted
+    bold: true
+    align:
+    - right
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: annual-label
+  elementType: text
+  bounds:
+  - 48
+  - 133
+  - 250
+  - 18
+  content:
+    text: 年發電量
+    style: $body
+    fontSize: 11
+    color: $muted
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: annual-value
+  elementType: text
+  bounds:
+  - 48
+  - 157
+  - 250
+  - 42
+  content:
+    text: 8 TWh／年
+    style: $body
+    fontSize: 29
+    color: $teal
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: annual-arrow
+  elementType: line
+  bounds:
+  - 300
+  - 177
+  - 88
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - arrow
+  border:
+    style: solid
+    width: 2
+    color: $teal
+- elementId: fuel-label
+  elementType: text
+  bounds:
+  - 410
+  - 133
+  - 250
+  - 18
+  content:
+    text: 年燃料輸入
+    style: $body
+    fontSize: 11
+    color: $muted
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: fuel-value
+  elementType: text
+  bounds:
+  - 410
+  - 157
+  - 250
+  - 42
+  content:
+    text: 12.31 TWhth
+    style: $body
+    fontSize: 29
+    color: $teal
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: fuel-mmbtu
+  elementType: text
+  bounds:
+  - 410
+  - 201
+  - 250
+  - 20
+  content:
+    text: ≈ 4,200 萬 MMBtu／年
+    style: $body
+    fontSize: 11.5
+    color: $muted
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: annual-rule
+  elementType: line
+  bounds:
+  - 48
+  - 236
+  - 612
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 0.8
+    color: $line
+- elementId: fuel-cost-low
+  elementType: text
+  bounds:
+  - 48
+  - 256
+  - 290
+  - 35
+  content:
+    text: 23.2 $/MWh
+    style: $body
+    fontSize: 23
+    color: $ink
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: fuel-cost-low-note
+  elementType: text
+  bounds:
+  - 48
+  - 292
+  - 290
+  - 44
+  content:
+    text: '4.42 $/MMBtu｜僅燃料
+
+      全年約 1.86 億美元'
+    style: $body
+    fontSize: 12
+    color: $muted
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: true
+- elementId: fuel-cost-high
+  elementType: text
+  bounds:
+  - 370
+  - 256
+  - 290
+  - 35
+  content:
+    text: 154 $/MWh
+    style: $body
+    fontSize: 23
+    color: $copper
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: fuel-cost-high-note
+  elementType: text
+  bounds:
+  - 370
+  - 292
+  - 290
+  - 44
+  content:
+    text: '29.3 $/MMBtu｜僅燃料
+
+      全年約 12.3 億美元'
+    style: $body
+    fontSize: 12
+    color: $muted
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: true
+- elementId: annual-div
+  elementType: line
+  bounds:
+  - 688
+  - 132
+  - 1
+  - 255
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 0,100
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 1
+    color: $line
+- elementId: carbon-label
+  elementType: text
+  bounds:
+  - 718
+  - 133
+  - 194
+  - 18
+  content:
+    text: 直接 CO₂
+    style: $body
+    fontSize: 11
+    color: $muted
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: carbon-value
+  elementType: text
+  bounds:
+  - 718
+  - 157
+  - 194
+  - 64
+  content:
+    text: '246–302
+
+      萬噸／年'
+    style: $body
+    fontSize: 25
+    color: $copper
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.12
+    wrap: true
+- elementId: carbon-note
+  elementType: text
+  bounds:
+  - 718
+  - 229
+  - 194
+  - 48
+  content:
+    text: 以 Bloom 308–378 kg/MWh 換算；FCE 331 kg/MWh 對應約 265 萬噸。
+    style: $body
+    fontSize: 11.2
+    color: $ink
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: true
+- elementId: carbon-rule
+  elementType: line
+  bounds:
+  - 718
+  - 289
+  - 194
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 0.8
+    color: $line
+- elementId: water-title
+  elementType: text
+  bounds:
+  - 718
+  - 306
+  - 194
+  - 22
+  content:
+    text: 水與 CCUS
+    style: $body
+    fontSize: 13
+    color: $teal
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: water-note
+  elementType: text
+  bounds:
+  - 718
+  - 334
+  - 194
+  - 62
+  content:
+    text: Bloom：正常運轉無外部水；Nature −59.9% 屬特定模型。全廠水平衡與 CCUS 能耗／成本須另算。
+    style: $body
+    fontSize: 11
+    color: $ink
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: true
+- elementId: annual-band
+  elementType: shape
+  bounds:
+  - 48
+  - 405
+  - 864
+  - 54
+  shapeName: rect
+  fill:
+    type: solid
+    color: $paleCopper
+- elementId: annual-judgement
+  elementType: text
+  bounds:
+  - 68
+  - 416
+  - 824
+  - 32
+  content:
+    text: <p><strong>決策含義</strong>　高燃料價格情境下，效率、容量因數與熱備能耗必須和設備 CAPEX 進入同一技經模型。</p>
+    style: $body
+    fontSize: 13.5
+    color: $ink
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: true

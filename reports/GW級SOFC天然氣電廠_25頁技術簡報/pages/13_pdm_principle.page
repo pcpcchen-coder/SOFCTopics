@@ -1,0 +1,404 @@
+pageType: content
+background:
+  type: solid
+  color: $bg
+elements:
+- elementId: section
+  elementType: text
+  bounds:
+  - 48
+  - 18
+  - 520
+  - 18
+  content:
+    text: PHM / 觀測策略
+    style: $body
+    fontSize: 10
+    color: $muted
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: evidence
+  elementType: text
+  bounds:
+  - 650
+  - 18
+  - 262
+  - 18
+  content:
+    text: 證據層級｜類推＋提案
+    style: $body
+    fontSize: 9.5
+    color: $gold
+    bold: true
+    align:
+    - right
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: head-rule
+  elementType: line
+  bounds:
+  - 48
+  - 42
+  - 864
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 0.8
+    color: $line
+- elementId: title
+  elementType: text
+  bounds:
+  - 48
+  - 52
+  - 864
+  - 48
+  content:
+    text: 大陣列 PHM 採「少量全量感測＋虛擬感測＋異常下鑽」
+    style: $title
+    fontSize: 28
+    color: $ink
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.1
+    wrap: true
+- elementId: foot-rule
+  elementType: line
+  bounds:
+  - 48
+  - 491
+  - 864
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 0.7
+    color: $line
+- elementId: source
+  elementType: text
+  bounds:
+  - 48
+  - 498
+  - 820
+  - 27
+  content:
+    text: 方法依據：<a href="https://backend.orbit.dtu.dk/ws/portalfiles/portal/105633276/Solid_Oxide_Fuel_Cell_Stack_Diagnostics.pdf">DTU SOFC Stack Diagnostics</a>與 <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11215268/">SOFC 診斷綜述（2024）</a>；分層取樣與異常下鑽流程為【本研究提案】。
+    style: $body
+    fontSize: 8.2
+    color: $muted
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.12
+    wrap: true
+- elementId: page-num
+  elementType: text
+  bounds:
+  - 884
+  - 500
+  - 28
+  - 16
+  content:
+    text: '13'
+    style: $body
+    fontSize: 10
+    color: $muted
+    bold: true
+    align:
+    - right
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: flow-title0
+  elementType: text
+  bounds:
+  - 48
+  - 136
+  - 238
+  - 30
+  content:
+    text: OBSERVE FEW｜全機群
+    style: $body
+    fontSize: 15
+    color: $teal
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: flow-rule0
+  elementType: line
+  bounds:
+  - 48
+  - 176
+  - 238
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 2
+    color: $teal
+- elementId: flow-body0
+  elementType: text
+  bounds:
+  - 48
+  - 196
+  - 238
+  - 126
+  content:
+    text: '每台必備：電壓、電流、閥位、流量、關鍵溫度、狀態與告警。
+
+      資料必備：共同時鐘、時戳品質、延遲與韌體版本。'
+    style: $body
+    fontSize: 13
+    color: $ink
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.35
+    wrap: true
+- elementId: flow-arrow0
+  elementType: line
+  bounds:
+  - 296
+  - 222
+  - 52
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - arrow
+  border:
+    style: solid
+    width: 1.5
+    color: $line
+- elementId: flow-title1
+  elementType: text
+  bounds:
+  - 360
+  - 136
+  - 238
+  - 30
+  content:
+    text: INFER MANY｜虛擬感測
+    style: $body
+    fontSize: 15
+    color: $gold
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: flow-rule1
+  elementType: line
+  bounds:
+  - 360
+  - 176
+  - 238
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 2
+    color: $gold
+- elementId: flow-body1
+  elementType: text
+  bounds:
+  - 360
+  - 196
+  - 238
+  - 126
+  content:
+    text: 以熱／流體／電化學模型與機群統計，估計不可直測的溫度場、流量分配、SOH 與異常分數。
+    style: $body
+    fontSize: 13
+    color: $ink
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.35
+    wrap: true
+- elementId: flow-arrow1
+  elementType: line
+  bounds:
+  - 608
+  - 222
+  - 52
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - arrow
+  border:
+    style: solid
+    width: 1.5
+    color: $line
+- elementId: flow-title2
+  elementType: text
+  bounds:
+  - 672
+  - 136
+  - 240
+  - 30
+  content:
+    text: DRILL DOWN｜異常下鑽
+    style: $body
+    fontSize: 15
+    color: $copper
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: flow-rule2
+  elementType: line
+  bounds:
+  - 672
+  - 176
+  - 240
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 2
+    color: $copper
+- elementId: flow-body2
+  elementType: text
+  bounds:
+  - 672
+  - 196
+  - 240
+  - 126
+  content:
+    text: 只對疑似單元提高取樣、增加頻點或啟動寬頻 EIS；維保窗口再做全頻診斷。
+    style: $body
+    fontSize: 13
+    color: $ink
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.35
+    wrap: true
+- elementId: pdm-axis
+  elementType: line
+  bounds:
+  - 96
+  - 365
+  - 742
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - arrow
+  border:
+    style: solid
+    width: 1.5
+    color: $teal
+- elementId: pdm-feedback
+  elementType: text
+  bounds:
+  - 96
+  - 342
+  - 742
+  - 22
+  content:
+    text: 異常分數 → 診斷深度 → 工單 → 維修結果回標 → 模型更新
+    style: $body
+    fontSize: 13
+    color: $teal
+    bold: true
+    align:
+    - center
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: pdm-band
+  elementType: shape
+  bounds:
+  - 48
+  - 407
+  - 864
+  - 52
+  shapeName: rect
+  fill:
+    type: solid
+    color: $paleTeal
+- elementId: pdm-principle
+  elementType: text
+  bounds:
+  - 68
+  - 419
+  - 824
+  - 28
+  content:
+    text: 每片電池配置完整量測會造成成本、資料與維護負擔；觀測深度應由風險與診斷價值驅動。
+    style: $body
+    fontSize: 14
+    color: $ink
+    bold: false
+    align:
+    - center
+    - middle
+    lineHeight: 1.22
+    wrap: false

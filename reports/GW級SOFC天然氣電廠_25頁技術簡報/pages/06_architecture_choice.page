@@ -1,0 +1,244 @@
+pageType: content
+background:
+  type: solid
+  color: $bg
+elements:
+- elementId: section
+  elementType: text
+  bounds:
+  - 48
+  - 18
+  - 520
+  - 18
+  content:
+    text: ARCHITECTURE / 技術選型
+    style: $body
+    fontSize: 10
+    color: $muted
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: evidence
+  elementType: text
+  bounds:
+  - 650
+  - 18
+  - 262
+  - 18
+  content:
+    text: 證據層級｜事實＋提案
+    style: $body
+    fontSize: 9.5
+    color: $copper
+    bold: true
+    align:
+    - right
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: head-rule
+  elementType: line
+  bounds:
+  - 48
+  - 42
+  - 864
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 0.8
+    color: $line
+- elementId: title
+  elementType: text
+  bounds:
+  - 48
+  - 52
+  - 864
+  - 48
+  content:
+    text: 近期主線採常壓分散式熱箱；加壓 Hybrid 保留為有條件支線
+    style: $title
+    fontSize: 28
+    color: $ink
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.1
+    wrap: true
+- elementId: foot-rule
+  elementType: line
+  bounds:
+  - 48
+  - 491
+  - 864
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 0.7
+    color: $line
+- elementId: source
+  elementType: text
+  bounds:
+  - 48
+  - 498
+  - 820
+  - 27
+  content:
+    text: 證據參考：<a href="https://www.nature.com/articles/s41467-026-69110-y">Nature（2026）</a>之 modular hybrid 模型；主線、支線與退出條件均為【本研究提案】。
+    style: $body
+    fontSize: 8.2
+    color: $muted
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.12
+    wrap: true
+- elementId: page-num
+  elementType: text
+  bounds:
+  - 884
+  - 500
+  - 28
+  - 16
+  content:
+    text: '06'
+    style: $body
+    fontSize: 10
+    color: $muted
+    bold: true
+    align:
+    - right
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: choice
+  elementType: table
+  bounds:
+  - 48
+  - 124
+  - 864
+  - 246
+  columnWidths:
+  - 0.18
+  - 0.41
+  - 0.41
+  rowHeights:
+  - 0.16666666666666666
+  - 0.16666666666666666
+  - 0.16666666666666666
+  - 0.16666666666666666
+  - 0.16666666666666666
+  - 0.16666666666666666
+  rows:
+  - - text: 評估維度
+      fontSize: 11.2
+    - text: 常壓分散式熱箱｜主線
+      fontSize: 11.2
+    - text: 加壓 SOFC-GT／高度共享熱箱｜支線
+      fontSize: 11.2
+  - - text: 故障隔離
+      fontSize: 11.2
+    - text: 模組邊界清楚，適合個別 DC/DC 與有限分段
+      fontSize: 11.2
+    - text: 共享渦輪、壓力與熱慣性，隔離鏈較長
+      fontSize: 11.2
+  - - text: 熱流與維修
+      fontSize: 11.2
+    - text: 可單元停機、抽換與建立標準工單
+      fontSize: 11.2
+    - text: 需證明壓力邊界、熱備與維修程序
+      fontSize: 11.2
+  - - text: 效率潛力
+      fontSize: 11.2
+    - text: 以系統熱整合與淨 AC 效率最佳化
+      fontSize: 11.2
+    - text: 模型具效率與水／空氣優勢，但依賴系統條件
+      fontSize: 11.2
+  - - text: 研發風險
+      fontSize: 11.2
+    - text: 可先驗證控制、感測、CCF 與維修物流
+      fontSize: 11.2
+    - text: 機械、控制與認證耦合度高
+      fontSize: 11.2
+  - - text: 商業化路徑
+      fontSize: 11.2
+    - text: 較接近現有分散式模組供應鏈
+      fontSize: 11.2
+    - text: 需另行取得設備、材料與運轉數據
+      fontSize: 11.2
+  style: $default
+- elementId: mainline
+  elementType: text
+  bounds:
+  - 48
+  - 394
+  - 410
+  - 57
+  content:
+    text: <p><strong>主線配置</strong></p><p>常壓熱箱 → 個別 DC/DC → 區塊逆變 → 分段中壓交流集電。</p>
+    style: $body
+    fontSize: 14
+    color: $teal
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: true
+- elementId: choice-div
+  elementType: line
+  bounds:
+  - 482
+  - 392
+  - 1
+  - 68
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 0,100
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 1
+    color: $line
+- elementId: branch
+  elementType: text
+  bounds:
+  - 510
+  - 394
+  - 402
+  - 68
+  content:
+    text: <p><strong>支線啟動條件</strong></p><p>只有在淨效率、隔離安全、熱備能耗與全生命周期成本同時勝出時，才進入整合原型。</p>
+    style: $body
+    fontSize: 13.5
+    color: $copper
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: true

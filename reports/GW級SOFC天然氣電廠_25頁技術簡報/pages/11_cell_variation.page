@@ -1,0 +1,651 @@
+pageType: content
+background:
+  type: solid
+  color: $bg
+elements:
+- elementId: section
+  elementType: text
+  bounds:
+  - 48
+  - 18
+  - 520
+  - 18
+  content:
+    text: THERMAL / CELL-TO-CELL
+    style: $body
+    fontSize: 10
+    color: $muted
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: evidence
+  elementType: text
+  bounds:
+  - 650
+  - 18
+  - 262
+  - 18
+  content:
+    text: 證據層級｜已核實事實
+    style: $body
+    fontSize: 9.5
+    color: $teal
+    bold: true
+    align:
+    - right
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: head-rule
+  elementType: line
+  bounds:
+  - 48
+  - 42
+  - 864
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 0.8
+    color: $line
+- elementId: title
+  elementType: text
+  bounds:
+  - 48
+  - 52
+  - 864
+  - 48
+  content:
+    text: 流道與背壓改變功率，也重新分配熱梯度與燃料飢餓
+    style: $title
+    fontSize: 28
+    color: $ink
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.1
+    wrap: true
+- elementId: foot-rule
+  elementType: line
+  bounds:
+  - 48
+  - 491
+  - 864
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 0.7
+    color: $line
+- elementId: source
+  elementType: text
+  bounds:
+  - 48
+  - 498
+  - 820
+  - 27
+  content:
+    text: 來源：<a href="https://doi.org/10.1016/j.cej.2025.170901">Chemical Engineering Journal（2025）</a>，九電池、甲烷富燃料內部重組 SOFC 數值模型；50.7%、34.6% 與 CH₄≥12% 僅適用該模型範圍。
+    style: $body
+    fontSize: 8.2
+    color: $muted
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.12
+    wrap: true
+- elementId: page-num
+  elementType: text
+  bounds:
+  - 884
+  - 500
+  - 28
+  - 16
+  content:
+    text: '11'
+    style: $body
+    fontSize: 10
+    color: $muted
+    bold: true
+    align:
+    - right
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: manifold-title
+  elementType: text
+  bounds:
+  - 48
+  - 123
+  - 500
+  - 22
+  content:
+    text: 3-in-2-out manifold｜模型幾何示意
+    style: $body
+    fontSize: 13
+    color: $teal
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: stack-body
+  elementType: shape
+  bounds:
+  - 178
+  - 178
+  - 260
+  - 180
+  shapeName: rect
+  fill:
+    type: solid
+    color: $paper
+  border:
+    style: solid
+    width: 1.2
+    color: $teal
+- elementId: cell0
+  elementType: shape
+  bounds:
+  - 192
+  - 187
+  - 232
+  - 12
+  shapeName: rect
+  fill:
+    type: solid
+    color: $paleTeal
+  border:
+    style: solid
+    width: 0.5
+    color: $line
+- elementId: cell1
+  elementType: shape
+  bounds:
+  - 192
+  - 205
+  - 232
+  - 12
+  shapeName: rect
+  fill:
+    type: solid
+    color: $paper
+  border:
+    style: solid
+    width: 0.5
+    color: $line
+- elementId: cell2
+  elementType: shape
+  bounds:
+  - 192
+  - 223
+  - 232
+  - 12
+  shapeName: rect
+  fill:
+    type: solid
+    color: $paleTeal
+  border:
+    style: solid
+    width: 0.5
+    color: $line
+- elementId: cell3
+  elementType: shape
+  bounds:
+  - 192
+  - 241
+  - 232
+  - 12
+  shapeName: rect
+  fill:
+    type: solid
+    color: $paper
+  border:
+    style: solid
+    width: 0.5
+    color: $line
+- elementId: cell4
+  elementType: shape
+  bounds:
+  - 192
+  - 259
+  - 232
+  - 12
+  shapeName: rect
+  fill:
+    type: solid
+    color: $paleTeal
+  border:
+    style: solid
+    width: 0.5
+    color: $line
+- elementId: cell5
+  elementType: shape
+  bounds:
+  - 192
+  - 277
+  - 232
+  - 12
+  shapeName: rect
+  fill:
+    type: solid
+    color: $paper
+  border:
+    style: solid
+    width: 0.5
+    color: $line
+- elementId: cell6
+  elementType: shape
+  bounds:
+  - 192
+  - 295
+  - 232
+  - 12
+  shapeName: rect
+  fill:
+    type: solid
+    color: $paleTeal
+  border:
+    style: solid
+    width: 0.5
+    color: $line
+- elementId: cell7
+  elementType: shape
+  bounds:
+  - 192
+  - 313
+  - 232
+  - 12
+  shapeName: rect
+  fill:
+    type: solid
+    color: $paper
+  border:
+    style: solid
+    width: 0.5
+    color: $line
+- elementId: cell8
+  elementType: shape
+  bounds:
+  - 192
+  - 331
+  - 232
+  - 12
+  shapeName: rect
+  fill:
+    type: solid
+    color: $paleTeal
+  border:
+    style: solid
+    width: 0.5
+    color: $line
+- elementId: in0
+  elementType: line
+  bounds:
+  - 202
+  - 146
+  - 1
+  - 32
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 0,100
+  curve: sharp
+  arrow:
+  - null
+  - arrow
+  border:
+    style: solid
+    width: 1.5
+    color: $teal
+- elementId: in1
+  elementType: line
+  bounds:
+  - 288
+  - 146
+  - 1
+  - 32
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 0,100
+  curve: sharp
+  arrow:
+  - null
+  - arrow
+  border:
+    style: solid
+    width: 1.5
+    color: $teal
+- elementId: in2
+  elementType: line
+  bounds:
+  - 374
+  - 146
+  - 1
+  - 32
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 0,100
+  curve: sharp
+  arrow:
+  - null
+  - arrow
+  border:
+    style: solid
+    width: 1.5
+    color: $teal
+- elementId: inlet-label
+  elementType: text
+  bounds:
+  - 424
+  - 126
+  - 92
+  - 18
+  content:
+    text: IN × 3
+    style: $body
+    fontSize: 9
+    color: $teal
+    bold: true
+    align:
+    - center
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: out0
+  elementType: line
+  bounds:
+  - 242
+  - 358
+  - 1
+  - 32
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 0,100
+  curve: sharp
+  arrow:
+  - null
+  - arrow
+  border:
+    style: solid
+    width: 1.5
+    color: $copper
+- elementId: out-t0
+  elementType: text
+  bounds:
+  - 218
+  - 393
+  - 48
+  - 18
+  content:
+    text: OUT
+    style: $body
+    fontSize: 9
+    color: $copper
+    bold: true
+    align:
+    - center
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: out1
+  elementType: line
+  bounds:
+  - 334
+  - 358
+  - 1
+  - 32
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 0,100
+  curve: sharp
+  arrow:
+  - null
+  - arrow
+  border:
+    style: solid
+    width: 1.5
+    color: $copper
+- elementId: out-t1
+  elementType: text
+  bounds:
+  - 310
+  - 393
+  - 48
+  - 18
+  content:
+    text: OUT
+    style: $body
+    fontSize: 9
+    color: $copper
+    bold: true
+    align:
+    - center
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: manifold-note
+  elementType: text
+  bounds:
+  - 74
+  - 420
+  - 500
+  - 42
+  content:
+    text: 內部重組吸熱、入口冷點、下游熱點與燃料分配共同決定 cell-to-cell 差異。
+    style: $body
+    fontSize: 12
+    color: $muted
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: true
+- elementId: cej-div
+  elementType: line
+  bounds:
+  - 594
+  - 127
+  - 1
+  - 306
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 0,100
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 1
+    color: $line
+- elementId: delta-t
+  elementType: text
+  bounds:
+  - 626
+  - 132
+  - 120
+  - 42
+  content:
+    text: −50.7%
+    style: $body
+    fontSize: 28
+    color: $teal
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: delta-t-note
+  elementType: text
+  bounds:
+  - 754
+  - 137
+  - 158
+  - 54
+  content:
+    text: 3-in-2-out 使最大電堆溫差降低
+    style: $body
+    fontSize: 12.5
+    color: $ink
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: true
+- elementId: cej-r1
+  elementType: line
+  bounds:
+  - 626
+  - 204
+  - 286
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 0.8
+    color: $line
+- elementId: power-up
+  elementType: text
+  bounds:
+  - 626
+  - 224
+  - 120
+  - 42
+  content:
+    text: +34.6%
+    style: $body
+    fontSize: 28
+    color: $copper
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: power-up-note
+  elementType: text
+  bounds:
+  - 754
+  - 220
+  - 158
+  - 68
+  content:
+    text: 提高背壓使功率輸出增加，同時加劇熱梯度、電壓不均與下游燃料飢餓
+    style: $body
+    fontSize: 11.8
+    color: $ink
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: true
+- elementId: cej-r2
+  elementType: line
+  bounds:
+  - 626
+  - 306
+  - 286
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 0.8
+    color: $line
+- elementId: ch4
+  elementType: text
+  bounds:
+  - 626
+  - 326
+  - 120
+  - 36
+  content:
+    text: CH₄≥12%
+    style: $body
+    fontSize: 20
+    color: $gold
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: ch4-note
+  elementType: text
+  bounds:
+  - 754
+  - 323
+  - 158
+  - 70
+  content:
+    text: 只保留為該模型範圍結果；不作通用安全線或整廠設計定值。
+    style: $body
+    fontSize: 11.8
+    color: $ink
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: true
+- elementId: cej-judgement
+  elementType: text
+  bounds:
+  - 626
+  - 414
+  - 286
+  - 43
+  content:
+    text: 放大設計需以 CFD＋電化學＋熱模型聯合校正，再由實驗確認。
+    style: $body
+    fontSize: 12
+    color: $teal
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: true

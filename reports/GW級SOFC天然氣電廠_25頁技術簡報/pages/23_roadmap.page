@@ -1,0 +1,378 @@
+pageType: content
+background:
+  type: solid
+  color: $bg
+elements:
+- elementId: section
+  elementType: text
+  bounds:
+  - 48
+  - 18
+  - 520
+  - 18
+  content:
+    text: ROADMAP / G0–G4
+    style: $body
+    fontSize: 10
+    color: $muted
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: evidence
+  elementType: text
+  bounds:
+  - 650
+  - 18
+  - 262
+  - 18
+  content:
+    text: 證據層級｜本研究提案
+    style: $body
+    fontSize: 9.5
+    color: $copper
+    bold: true
+    align:
+    - right
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: head-rule
+  elementType: line
+  bounds:
+  - 48
+  - 42
+  - 864
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 0.8
+    color: $line
+- elementId: title
+  elementType: text
+  bounds:
+  - 48
+  - 52
+  - 864
+  - 48
+  content:
+    text: 10 MW 是機群、共因故障與報價級成本的關鍵閘門
+    style: $title
+    fontSize: 28
+    color: $ink
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.1
+    wrap: true
+- elementId: foot-rule
+  elementType: line
+  bounds:
+  - 48
+  - 491
+  - 864
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 0.7
+    color: $line
+- elementId: source
+  elementType: text
+  bounds:
+  - 48
+  - 498
+  - 820
+  - 27
+  content:
+    text: G0–G4、工作包與閘門均為【本研究提案】；100 MW 與 1 GW 是後續決策節點，不構成現階段時程或投資承諾。
+    style: $body
+    fontSize: 8.2
+    color: $muted
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.12
+    wrap: true
+- elementId: page-num
+  elementType: text
+  bounds:
+  - 884
+  - 500
+  - 28
+  - 16
+  content:
+    text: '23'
+    style: $body
+    fontSize: 10
+    color: $muted
+    bold: true
+    align:
+    - right
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: roadmap-fig
+  elementType: image
+  bounds:
+  - 28
+  - 124
+  - 650
+  - 342
+  src: media/fig07_分階段研發路線.png
+  fit:
+    mode: contain
+- elementId: roadmap-div
+  elementType: line
+  bounds:
+  - 698
+  - 130
+  - 1
+  - 302
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 0,100
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 1
+    color: $line
+- elementId: gate-title
+  elementType: text
+  bounds:
+  - 724
+  - 130
+  - 188
+  - 24
+  content:
+    text: 10 MW 五類證據
+    style: $body
+    fontSize: 13
+    color: $teal
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: gate-h0
+  elementType: text
+  bounds:
+  - 724
+  - 167
+  - 54
+  - 20
+  content:
+    text: 安全
+    style: $body
+    fontSize: 12
+    color: $ink
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: gate-b0
+  elementType: text
+  bounds:
+  - 782
+  - 167
+  - 130
+  - 44
+  content:
+    text: 聯鎖、隔離、吹掃與復歸故障注入通過。
+    style: $body
+    fontSize: 10.3
+    color: $muted
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: true
+- elementId: gate-h1
+  elementType: text
+  bounds:
+  - 724
+  - 224
+  - 54
+  - 20
+  content:
+    text: 性能
+    style: $body
+    fontSize: 12
+    color: $ink
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: gate-b1
+  elementType: text
+  bounds:
+  - 782
+  - 224
+  - 130
+  - 44
+  content:
+    text: 淨 AC 效率、退化、熱備能耗與 TCB 有長時數據。
+    style: $body
+    fontSize: 10.3
+    color: $muted
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: true
+- elementId: gate-h2
+  elementType: text
+  bounds:
+  - 724
+  - 281
+  - 54
+  - 20
+  content:
+    text: 韌性
+    style: $body
+    fontSize: 12
+    color: $ink
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: gate-b2
+  elementType: text
+  bounds:
+  - 782
+  - 281
+  - 130
+  - 44
+  content:
+    text: CCF、容量分佈、維修產能與重組成功率可追溯。
+    style: $body
+    fontSize: 10.3
+    color: $muted
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: true
+- elementId: gate-h3
+  elementType: text
+  bounds:
+  - 724
+  - 338
+  - 54
+  - 20
+  content:
+    text: PdM
+    style: $body
+    fontSize: 12
+    color: $ink
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: gate-b3
+  elementType: text
+  bounds:
+  - 782
+  - 338
+  - 130
+  - 44
+  content:
+    text: 不確定度校正、漏報／誤報與工單回標有效。
+    style: $body
+    fontSize: 10.3
+    color: $muted
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: true
+- elementId: gate-h4
+  elementType: text
+  bounds:
+  - 724
+  - 395
+  - 54
+  - 20
+  content:
+    text: 經濟
+    style: $body
+    fontSize: 12
+    color: $copper
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: gate-b4
+  elementType: text
+  bounds:
+  - 782
+  - 395
+  - 130
+  - 44
+  content:
+    text: 報價級 BOM、替換、燃料、維修與碳邊界齊備。
+    style: $body
+    fontSize: 10.3
+    color: $muted
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: true
+- elementId: roadmap-bottom
+  elementType: text
+  bounds:
+  - 48
+  - 465
+  - 864
+  - 20
+  content:
+    text: G0 50–100 kW → G1 1 MW → G2 10 MW → G3 100 MW → G4 1 GW；每一階段都有停止、回退與重新設計條件。
+    style: $body
+    fontSize: 10.5
+    color: $muted
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false

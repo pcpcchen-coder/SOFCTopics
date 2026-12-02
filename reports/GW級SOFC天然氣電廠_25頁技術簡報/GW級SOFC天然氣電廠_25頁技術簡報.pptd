@@ -1,0 +1,83 @@
+version: v2
+title: GW 級 SOFC 天然氣電廠｜25 頁技術簡報
+size: [960, 540]
+customFonts:
+  - family: MiSans
+    src: "https://statics.kimi.ai/neo-design-static/p-font/MiSans.ttf"
+theme:
+  colors:
+    bg: "#F7F3EB"
+    paper: "#FFFDF8"
+    ink: "#24302E"
+    muted: "#6F7773"
+    teal: "#1E5B59"
+    teal2: "#3D7771"
+    copper: "#B9683B"
+    gold: "#A98B4F"
+    line: "#D8D1C5"
+    paleTeal: "#E3ECE8"
+    paleCopper: "#F2E4D9"
+    paleGold: "#EEE7D7"
+    white: "#FFFFFF"
+    dark: "#182523"
+  textStyles:
+    body:
+      fontFamily: MiSans
+      fontSize: 16
+      color: "$ink"
+      lineHeight: 1.25
+    title:
+      fontFamily: MiSans
+      fontSize: 28
+      color: "$ink"
+      bold: true
+      lineHeight: 1.12
+    small:
+      fontFamily: MiSans
+      fontSize: 10
+      color: "$muted"
+      lineHeight: 1.2
+  tableStyles:
+    default:
+      cellStyle:
+        fontFamily: MiSans
+        fontSize: 12
+        color: "$ink"
+        lineHeight: 1.15
+        fill: {type: solid, color: "$paper"}
+        border: {style: solid, width: 0.7, color: "$line"}
+        align: [left, middle]
+      firstRowStyle:
+        fill: {type: solid, color: "$teal"}
+        color: "$white"
+        bold: true
+        align: [center, middle]
+      bodyStyles:
+        - {fill: {type: solid, color: "$paper"}}
+        - {fill: {type: solid, color: "#F1EDE5"}}
+pages:
+  - pages/01_cover.page
+  - pages/02_decision.page
+  - pages/03_evidence.page
+  - pages/04_scale.page
+  - pages/05_baseline.page
+  - pages/06_architecture_choice.page
+  - pages/07_nature_hybrid.page
+  - pages/08_lcoe.page
+  - pages/09_cost_boundaries.page
+  - pages/10_fuel_carbon.page
+  - pages/11_cell_variation.page
+  - pages/12_degradation_matrix.page
+  - pages/13_pdm_principle.page
+  - pages/14_sensing_layers.page
+  - pages/15_online_eis.page
+  - pages/16_rul_maintenance.page
+  - pages/17_raiba_original.page
+  - pages/18_raiba_sofc.page
+  - pages/19_etfr.page
+  - pages/20_fault_containment.page
+  - pages/21_ram.page
+  - pages/22_grid_blackstart.page
+  - pages/23_roadmap.page
+  - pages/24_work_packages.page
+  - pages/25_final_decision.page

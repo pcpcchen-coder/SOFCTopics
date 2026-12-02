@@ -1,0 +1,515 @@
+pageType: content
+background:
+  type: solid
+  color: $bg
+elements:
+- elementId: section
+  elementType: text
+  bounds:
+  - 48
+  - 18
+  - 520
+  - 18
+  content:
+    text: DECISION / 立項建議
+    style: $body
+    fontSize: 10
+    color: $muted
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: evidence
+  elementType: text
+  bounds:
+  - 650
+  - 18
+  - 262
+  - 18
+  content:
+    text: 證據層級｜本研究提案
+    style: $body
+    fontSize: 9.5
+    color: $copper
+    bold: true
+    align:
+    - right
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: head-rule
+  elementType: line
+  bounds:
+  - 48
+  - 42
+  - 864
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 0.8
+    color: $line
+- elementId: title
+  elementType: text
+  bounds:
+  - 48
+  - 52
+  - 864
+  - 48
+  content:
+    text: 核准分階段研發；1 GW EPC 仍缺乏三類關鍵證據
+    style: $title
+    fontSize: 28
+    color: $ink
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.1
+    wrap: true
+- elementId: foot-rule
+  elementType: line
+  bounds:
+  - 48
+  - 491
+  - 864
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 0.7
+    color: $line
+- elementId: source
+  elementType: text
+  bounds:
+  - 48
+  - 498
+  - 820
+  - 27
+  content:
+    text: 本研究綜合判斷；所有功率、時程與驗收門檻均為【本研究提案】，須由原型與示範數據修正。
+    style: $body
+    fontSize: 8.2
+    color: $muted
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.12
+    wrap: true
+- elementId: page-num
+  elementType: text
+  bounds:
+  - 884
+  - 500
+  - 28
+  - 16
+  content:
+    text: '02'
+    style: $body
+    fontSize: 10
+    color: $muted
+    bold: true
+    align:
+    - right
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: decision-label
+  elementType: text
+  bounds:
+  - 48
+  - 124
+  - 180
+  - 22
+  content:
+    text: 建議核准
+    style: $body
+    fontSize: 12
+    color: $teal
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: decision-main
+  elementType: text
+  bounds:
+  - 48
+  - 151
+  - 530
+  - 52
+  content:
+    text: 50–100 kW → 1 MW → 10 MW
+    style: $body
+    fontSize: 31
+    color: $teal
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: decision-note
+  elementType: text
+  bounds:
+  - 48
+  - 207
+  - 560
+  - 42
+  content:
+    text: 先證明機群可觀測、可隔離、可維修、可複製，再進入 100 MW 與 GW 級設計。
+    style: $body
+    fontSize: 15
+    color: $ink
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: true
+- elementId: decision-div
+  elementType: line
+  bounds:
+  - 642
+  - 127
+  - 1
+  - 116
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 0,100
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 1
+    color: $line
+- elementId: hold-label
+  elementType: text
+  bounds:
+  - 674
+  - 124
+  - 238
+  - 22
+  content:
+    text: 現階段暫緩
+    style: $body
+    fontSize: 12
+    color: $copper
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: hold-main
+  elementType: text
+  bounds:
+  - 674
+  - 151
+  - 238
+  - 44
+  content:
+    text: 1 GW EPC
+    style: $body
+    fontSize: 30
+    color: $copper
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: hold-note
+  elementType: text
+  bounds:
+  - 674
+  - 204
+  - 238
+  - 46
+  content:
+    text: 缺少共因故障、維修產能與報價級成本證據。
+    style: $body
+    fontSize: 14
+    color: $ink
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: true
+- elementId: stage-axis
+  elementType: line
+  bounds:
+  - 92
+  - 303
+  - 748
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - arrow
+  border:
+    style: solid
+    width: 2
+    color: $teal
+- elementId: g0
+  elementType: shape
+  bounds:
+  - 142
+  - 295
+  - 16
+  - 16
+  shapeName: ellipse
+  fill:
+    type: solid
+    color: $bg
+  border:
+    style: solid
+    width: 2
+    color: $teal
+- elementId: glabel0
+  elementType: text
+  bounds:
+  - 105
+  - 265
+  - 90
+  - 22
+  content:
+    text: G0
+    style: $body
+    fontSize: 13
+    color: $teal
+    bold: true
+    align:
+    - center
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: gpwr0
+  elementType: text
+  bounds:
+  - 60
+  - 326
+  - 180
+  - 28
+  content:
+    text: 50–100 kW
+    style: $body
+    fontSize: 20
+    color: $ink
+    bold: true
+    align:
+    - center
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: gtask0
+  elementType: text
+  bounds:
+  - 45
+  - 359
+  - 210
+  - 42
+  content:
+    text: 安全重組與同步量測
+    style: $body
+    fontSize: 12.5
+    color: $muted
+    bold: false
+    align:
+    - center
+    - top
+    lineHeight: 1.22
+    wrap: true
+- elementId: g1
+  elementType: shape
+  bounds:
+  - 472
+  - 295
+  - 16
+  - 16
+  shapeName: ellipse
+  fill:
+    type: solid
+    color: $bg
+  border:
+    style: solid
+    width: 2
+    color: $teal
+- elementId: glabel1
+  elementType: text
+  bounds:
+  - 435
+  - 265
+  - 90
+  - 22
+  content:
+    text: G1
+    style: $body
+    fontSize: 13
+    color: $teal
+    bold: true
+    align:
+    - center
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: gpwr1
+  elementType: text
+  bounds:
+  - 390
+  - 326
+  - 180
+  - 28
+  content:
+    text: 1 MW
+    style: $body
+    fontSize: 20
+    color: $ink
+    bold: true
+    align:
+    - center
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: gtask1
+  elementType: text
+  bounds:
+  - 375
+  - 359
+  - 210
+  - 42
+  content:
+    text: 機群控制與長時退化
+    style: $body
+    fontSize: 12.5
+    color: $muted
+    bold: false
+    align:
+    - center
+    - top
+    lineHeight: 1.22
+    wrap: true
+- elementId: g2
+  elementType: shape
+  bounds:
+  - 772
+  - 295
+  - 16
+  - 16
+  shapeName: ellipse
+  fill:
+    type: solid
+    color: $bg
+  border:
+    style: solid
+    width: 2
+    color: $teal
+- elementId: glabel2
+  elementType: text
+  bounds:
+  - 735
+  - 265
+  - 90
+  - 22
+  content:
+    text: G2
+    style: $body
+    fontSize: 13
+    color: $teal
+    bold: true
+    align:
+    - center
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: gpwr2
+  elementType: text
+  bounds:
+  - 690
+  - 326
+  - 180
+  - 28
+  content:
+    text: 10 MW
+    style: $body
+    fontSize: 20
+    color: $ink
+    bold: true
+    align:
+    - center
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: gtask2
+  elementType: text
+  bounds:
+  - 675
+  - 359
+  - 210
+  - 42
+  content:
+    text: CCF、維修物流與成本
+    style: $body
+    fontSize: 12.5
+    color: $muted
+    bold: false
+    align:
+    - center
+    - top
+    lineHeight: 1.22
+    wrap: true
+- elementId: gate-band
+  elementType: shape
+  bounds:
+  - 48
+  - 423
+  - 864
+  - 45
+  shapeName: rect
+  fill:
+    type: solid
+    color: $paleCopper
+- elementId: gate-text
+  elementType: text
+  bounds:
+  - 64
+  - 433
+  - 830
+  - 26
+  content:
+    text: <p><strong>10 MW 關鍵閘門</strong>　安全｜性能｜韌性｜預測維護｜經濟，五類證據同時通過。</p>
+    style: $body
+    fontSize: 15
+    color: $ink
+    bold: false
+    align:
+    - center
+    - middle
+    lineHeight: 1.22
+    wrap: false

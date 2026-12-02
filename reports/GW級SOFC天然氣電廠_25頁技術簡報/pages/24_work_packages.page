@@ -1,0 +1,331 @@
+pageType: content
+background:
+  type: solid
+  color: $bg
+elements:
+- elementId: section
+  elementType: text
+  bounds:
+  - 48
+  - 18
+  - 520
+  - 18
+  content:
+    text: DELIVERY / WP・SUPPLY CHAIN
+    style: $body
+    fontSize: 10
+    color: $muted
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: evidence
+  elementType: text
+  bounds:
+  - 650
+  - 18
+  - 262
+  - 18
+  content:
+    text: 證據層級｜事實＋提案
+    style: $body
+    fontSize: 9.5
+    color: $copper
+    bold: true
+    align:
+    - right
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: head-rule
+  elementType: line
+  bounds:
+  - 48
+  - 42
+  - 864
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 0.8
+    color: $line
+- elementId: title
+  elementType: text
+  bounds:
+  - 48
+  - 52
+  - 864
+  - 48
+  content:
+    text: 八個工作包同步推進；供應商須以實測與製造證據通過盡調
+    style: $title
+    fontSize: 28
+    color: $ink
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.1
+    wrap: true
+- elementId: foot-rule
+  elementType: line
+  bounds:
+  - 48
+  - 491
+  - 864
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 0.7
+    color: $line
+- elementId: source
+  elementType: text
+  bounds:
+  - 48
+  - 498
+  - 820
+  - 27
+  content:
+    text: 公司初篩來源：<a href="https://www.tianyancha.com/company/507827038">天眼查｜潮州三環（集團）</a>、<a href="https://www.tianyancha.com/company/24610687">濰柴動力</a>（查詢日 2026-11-23）；只用登記與最新專利線索，不以 20 筆首頁專利推論 SOFC 能力。
+    style: $body
+    fontSize: 8.2
+    color: $muted
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.12
+    wrap: true
+- elementId: page-num
+  elementType: text
+  bounds:
+  - 884
+  - 500
+  - 28
+  - 16
+  content:
+    text: '24'
+    style: $body
+    fontSize: 10
+    color: $muted
+    bold: true
+    align:
+    - right
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: wps
+  elementType: table
+  bounds:
+  - 48
+  - 123
+  - 610
+  - 326
+  columnWidths:
+  - 0.12
+  - 0.3
+  - 0.58
+  rowHeights:
+  - 0.1111111111111111
+  - 0.1111111111111111
+  - 0.1111111111111111
+  - 0.1111111111111111
+  - 0.1111111111111111
+  - 0.1111111111111111
+  - 0.1111111111111111
+  - 0.1111111111111111
+  - 0.1111111111111111
+  rows:
+  - - text: WP
+      fontSize: 10.4
+    - text: 主責
+      fontSize: 10.4
+    - text: 核心交付
+      fontSize: 10.4
+  - - text: WP1
+      fontSize: 10.4
+    - text: 系統、安全與併網
+      fontSize: 10.4
+    - text: 需求、HAZOP、保護、IBR／場址規格
+      fontSize: 10.4
+  - - text: WP2
+      fontSize: 10.4
+    - text: 熱箱與熱流場
+      fontSize: 10.4
+    - text: manifold、內部重組、TCB、熱備策略
+      fontSize: 10.4
+  - - text: WP3
+      fontSize: 10.4
+    - text: 電力電子與 ETFR
+      fontSize: 10.4
+    - text: DC/DC、隔離、區塊集電、安全重組
+      fontSize: 10.4
+  - - text: WP4
+      fontSize: 10.4
+    - text: 感測與線上 EIS
+      fontSize: 10.4
+    - text: 共同時鐘、資料契約、同步與串擾校正
+      fontSize: 10.4
+  - - text: WP5
+      fontSize: 10.4
+    - text: PHM／數位孿生
+      fontSize: 10.4
+    - text: 虛擬感測、SOH／RUL、不確定度與工單
+      fontSize: 10.4
+  - - text: WP6
+      fontSize: 10.4
+    - text: RAM 與技經
+      fontSize: 10.4
+    - text: CCF、容量分佈、LCOE、維修物流
+      fontSize: 10.4
+  - - text: WP7
+      fontSize: 10.4
+    - text: 製造與供應鏈
+      fontSize: 10.4
+    - text: 標準模組、測試工裝、良率與備件體系
+      fontSize: 10.4
+  - - text: WP8
+      fontSize: 10.4
+    - text: 示範與資料治理
+      fontSize: 10.4
+    - text: G0–G2 試驗、故障注入、模型與版本治理
+      fontSize: 10.4
+  style: $default
+- elementId: wp-div
+  elementType: line
+  bounds:
+  - 684
+  - 127
+  - 1
+  - 313
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 0,100
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 1
+    color: $line
+- elementId: supply-title
+  elementType: text
+  bounds:
+  - 710
+  - 126
+  - 202
+  - 24
+  content:
+    text: 供應鏈初篩邊界
+    style: $body
+    fontSize: 13
+    color: $teal
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: supply-companies
+  elementType: text
+  bounds:
+  - 710
+  - 160
+  - 202
+  - 58
+  content:
+    text: <p><strong>材料／陶瓷與系統候選</strong></p><p>潮州三環、濰柴動力等只列後續盡調對象。</p>
+    style: $body
+    fontSize: 11.5
+    color: $ink
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: true
+- elementId: supply-r1
+  elementType: line
+  bounds:
+  - 710
+  - 232
+  - 202
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 0.8
+    color: $line
+- elementId: supply-dd
+  elementType: text
+  bounds:
+  - 710
+  - 250
+  - 202
+  - 110
+  content:
+    text: <p><strong>必查證據</strong></p><p style="margin-top:3px">• SOFC 專屬產品與量測報告</p><p style="margin-top:3px">• 批次良率、壽命與熱循環數據</p><p style="margin-top:3px">• 產能、維修據點與備件前置期</p><p style="margin-top:3px">• 介面開放、資料權與資安責任</p>
+    style: $body
+    fontSize: 11.2
+    color: $ink
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: true
+- elementId: supply-band
+  elementType: shape
+  bounds:
+  - 704
+  - 388
+  - 208
+  - 61
+  shapeName: rect
+  fill:
+    type: solid
+    color: $paleCopper
+- elementId: supply-warning
+  elementType: text
+  bounds:
+  - 714
+  - 397
+  - 188
+  - 42
+  content:
+    text: 天眼查首頁專利混入大量非 SOFC 主題；不作技術排名或能力認證。
+    style: $body
+    fontSize: 10.8
+    color: $copper
+    bold: true
+    align:
+    - center
+    - middle
+    lineHeight: 1.22
+    wrap: true

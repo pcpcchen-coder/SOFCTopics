@@ -1,0 +1,342 @@
+pageType: content
+background:
+  type: solid
+  color: $bg
+elements:
+- elementId: section
+  elementType: text
+  bounds:
+  - 48
+  - 18
+  - 520
+  - 18
+  content:
+    text: PHM / 分層架構
+    style: $body
+    fontSize: 10
+    color: $muted
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: evidence
+  elementType: text
+  bounds:
+  - 650
+  - 18
+  - 262
+  - 18
+  content:
+    text: 證據層級｜本研究提案
+    style: $body
+    fontSize: 9.5
+    color: $copper
+    bold: true
+    align:
+    - right
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: head-rule
+  elementType: line
+  bounds:
+  - 48
+  - 42
+  - 864
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 0.8
+    color: $line
+- elementId: title
+  elementType: text
+  bounds:
+  - 48
+  - 52
+  - 864
+  - 48
+  content:
+    text: L0–L4 將保護、診斷與機群最佳化分開部署
+    style: $title
+    fontSize: 28
+    color: $ink
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.1
+    wrap: true
+- elementId: foot-rule
+  elementType: line
+  bounds:
+  - 48
+  - 491
+  - 864
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 0.7
+    color: $line
+- elementId: source
+  elementType: text
+  bounds:
+  - 48
+  - 498
+  - 820
+  - 27
+  content:
+    text: 分層與資料契約為【本研究提案】；診斷方法參考 <a href="https://backend.orbit.dtu.dk/ws/portalfiles/portal/105633276/Solid_Oxide_Fuel_Cell_Stack_Diagnostics.pdf">DTU SOFC Stack Diagnostics</a>。L0 保護不得依賴雲端或上層模型可用性。
+    style: $body
+    fontSize: 8.2
+    color: $muted
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.12
+    wrap: true
+- elementId: page-num
+  elementType: text
+  bounds:
+  - 884
+  - 500
+  - 28
+  - 16
+  content:
+    text: '14'
+    style: $body
+    fontSize: 10
+    color: $muted
+    bold: true
+    align:
+    - right
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: layers-fig
+  elementType: image
+  bounds:
+  - 30
+  - 123
+  - 635
+  - 345
+  src: media/fig05_分層預測維護.png
+  fit:
+    mode: contain
+- elementId: layers-div
+  elementType: line
+  bounds:
+  - 684
+  - 130
+  - 1
+  - 305
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 0,100
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 1
+    color: $line
+- elementId: contract-title
+  elementType: text
+  bounds:
+  - 712
+  - 130
+  - 200
+  - 24
+  content:
+    text: 資料契約先於 AI 模型
+    style: $body
+    fontSize: 13
+    color: $teal
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: contract-h0
+  elementType: text
+  bounds:
+  - 712
+  - 169
+  - 200
+  - 20
+  content:
+    text: L0｜保護
+    style: $body
+    fontSize: 12.5
+    color: $ink
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: contract-b0
+  elementType: text
+  bounds:
+  - 712
+  - 192
+  - 200
+  - 38
+  content:
+    text: 本地硬即時聯鎖；通訊中斷仍安全。
+    style: $body
+    fontSize: 10.8
+    color: $muted
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: true
+- elementId: contract-h1
+  elementType: text
+  bounds:
+  - 712
+  - 235
+  - 200
+  - 20
+  content:
+    text: L1／L2｜電堆與系統
+    style: $body
+    fontSize: 12.5
+    color: $ink
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: contract-b1
+  elementType: text
+  bounds:
+  - 712
+  - 258
+  - 200
+  - 38
+  content:
+    text: 共同時鐘、狀態機、虛擬感測與異常下鑽。
+    style: $body
+    fontSize: 10.8
+    color: $muted
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: true
+- elementId: contract-h2
+  elementType: text
+  bounds:
+  - 712
+  - 301
+  - 200
+  - 20
+  content:
+    text: L3／L4｜機群與雲端
+    style: $body
+    fontSize: 12.5
+    color: $ink
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: contract-b2
+  elementType: text
+  bounds:
+  - 712
+  - 324
+  - 200
+  - 38
+  content:
+    text: 機群基準、RUL、備件、維修排程與模型治理。
+    style: $body
+    fontSize: 10.8
+    color: $muted
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: true
+- elementId: contract-h3
+  elementType: text
+  bounds:
+  - 712
+  - 367
+  - 200
+  - 20
+  content:
+    text: 工單回標
+    style: $body
+    fontSize: 12.5
+    color: $copper
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: contract-b3
+  elementType: text
+  bounds:
+  - 712
+  - 390
+  - 200
+  - 38
+  content:
+    text: 故障碼、處置、拆檢、備件與復歸結果成為訓練標籤。
+    style: $body
+    fontSize: 10.8
+    color: $muted
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: true
+- elementId: layers-bottom
+  elementType: text
+  bounds:
+  - 48
+  - 465
+  - 864
+  - 20
+  content:
+    text: 必要中繼資料：感測器 ID｜校正值｜取樣率｜時戳品質｜通訊延遲｜操作狀態｜模型版本。
+    style: $body
+    fontSize: 10.5
+    color: $muted
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false

@@ -1,0 +1,317 @@
+pageType: content
+background:
+  type: solid
+  color: $bg
+elements:
+- elementId: section
+  elementType: text
+  bounds:
+  - 48
+  - 18
+  - 520
+  - 18
+  content:
+    text: RESILIENCE / ETFR
+    style: $body
+    fontSize: 10
+    color: $muted
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: evidence
+  elementType: text
+  bounds:
+  - 650
+  - 18
+  - 262
+  - 18
+  content:
+    text: 證據層級｜本研究提案
+    style: $body
+    fontSize: 9.5
+    color: $copper
+    bold: true
+    align:
+    - right
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: head-rule
+  elementType: line
+  bounds:
+  - 48
+  - 42
+  - 864
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 0.8
+    color: $line
+- elementId: title
+  elementType: text
+  bounds:
+  - 48
+  - 52
+  - 864
+  - 48
+  content:
+    text: 每次重組都是電／熱／流體三段確認程序
+    style: $title
+    fontSize: 28
+    color: $ink
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.1
+    wrap: true
+- elementId: foot-rule
+  elementType: line
+  bounds:
+  - 48
+  - 491
+  - 864
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 0.7
+    color: $line
+- elementId: source
+  elementType: text
+  bounds:
+  - 48
+  - 498
+  - 820
+  - 27
+  content:
+    text: ETFR（Electrical-Thermal-Fluidic Coordinated Reconfiguration）完整序列與 abort 條件為【本研究提案】；須在 G0 故障注入與安全審查中驗證。
+    style: $body
+    fontSize: 8.2
+    color: $muted
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.12
+    wrap: true
+- elementId: page-num
+  elementType: text
+  bounds:
+  - 884
+  - 500
+  - 28
+  - 16
+  content:
+    text: '19'
+    style: $body
+    fontSize: 10
+    color: $muted
+    bold: true
+    align:
+    - right
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: etfr-fig
+  elementType: image
+  bounds:
+  - 28
+  - 124
+  - 650
+  - 342
+  src: media/fig06_ETFR重組序列.png
+  fit:
+    mode: contain
+- elementId: etfr-div
+  elementType: line
+  bounds:
+  - 698
+  - 130
+  - 1
+  - 302
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 0,100
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 1
+    color: $line
+- elementId: abort-title
+  elementType: text
+  bounds:
+  - 724
+  - 130
+  - 188
+  - 24
+  content:
+    text: 任何一步失敗即 abort
+    style: $body
+    fontSize: 13
+    color: $copper
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: abort-h0
+  elementType: text
+  bounds:
+  - 724
+  - 171
+  - 188
+  - 22
+  content:
+    text: 偵測與卸載
+    style: $body
+    fontSize: 12.5
+    color: $ink
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: abort-b0
+  elementType: text
+  bounds:
+  - 724
+  - 196
+  - 188
+  - 44
+  content:
+    text: 確認故障後，DC/DC 先降至安全電流。
+    style: $body
+    fontSize: 11
+    color: $muted
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: true
+- elementId: abort-h1
+  elementType: text
+  bounds:
+  - 724
+  - 250
+  - 188
+  - 22
+  content:
+    text: 熱／流體安全處置
+    style: $body
+    fontSize: 12.5
+    color: $ink
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: abort-b1
+  elementType: text
+  bounds:
+  - 724
+  - 275
+  - 188
+  - 44
+  content:
+    text: 受控 idle → 零電流隔離 → 雙閥／吹掃／保護氣。
+    style: $body
+    fontSize: 11
+    color: $muted
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: true
+- elementId: abort-h2
+  elementType: text
+  bounds:
+  - 724
+  - 329
+  - 188
+  - 22
+  content:
+    text: 復歸與熱備接入
+    style: $body
+    fontSize: 12.5
+    color: $ink
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: abort-b2
+  elementType: text
+  bounds:
+  - 724
+  - 354
+  - 188
+  - 44
+  content:
+    text: 隔離確認、熱備溫度與流量就緒後才接入。
+    style: $body
+    fontSize: 11
+    color: $muted
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: true
+- elementId: abort-band
+  elementType: shape
+  bounds:
+  - 716
+  - 413
+  - 196
+  - 42
+  shapeName: rect
+  fill:
+    type: solid
+    color: $paleCopper
+- elementId: abort-note
+  elementType: text
+  bounds:
+  - 726
+  - 420
+  - 176
+  - 28
+  content:
+    text: 快速電氣保護動作後，仍須完成熱／流體安全處置。
+    style: $body
+    fontSize: 10.8
+    color: $copper
+    bold: true
+    align:
+    - center
+    - middle
+    lineHeight: 1.22
+    wrap: true

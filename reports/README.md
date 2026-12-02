@@ -5,6 +5,8 @@
 | `SOFC_GW_RAIBA_報告_2026-11-23.docx` | Word 報告（12 頁）：執行摘要、背景、RAIBA 對應、查證、模型、結果、kill criteria、參考文獻 |
 | `SOFC_GW_RAIBA_簡報_2026-11-23.pptx` | PowerPoint 簡報（17 頁，含講者備註，圖表為 PowerPoint 原生圖表） |
 | `SOFC_開箱代價_研究委託_單頁.pptx` | 給合作學校教授的單頁研究委託：痛點與要完成的項目 W1–W6（2026-11-24） |
+| `GW級SOFC天然氣電廠_研發立項與架構評估.docx` | **36 頁研發立項與架構評估報告**：成本、預測維護、RAIBA-SOFC、RAM 與分階段研發閘門（2026-11-30） |
+| `GW級SOFC天然氣電廠_25頁技術簡報/` | **25 頁完整技術簡報（PPTD）**：主索引、`pages/` 與 `media/` 必須一起保留；可在 Kimi 簡報編輯器預覽、編輯及匯出（2026-11-30） |
 | `build/` | 產生上面兩個檔案的程式，資料直接讀 `models/results/results.json` |
 
 ## 重新產生

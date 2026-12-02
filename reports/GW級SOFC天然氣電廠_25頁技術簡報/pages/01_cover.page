@@ -1,0 +1,389 @@
+pageType: cover
+background:
+  type: solid
+  color: $bg
+elements:
+- elementId: cover-axis
+  elementType: line
+  bounds:
+  - 58
+  - 62
+  - 1
+  - 342
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 0,100
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 4
+    color: $copper
+- elementId: cover-kicker
+  elementType: text
+  bounds:
+  - 82
+  - 62
+  - 560
+  - 22
+  content:
+    text: 研發立項 × 架構評估｜2026.11
+    style: $body
+    fontSize: 12
+    color: $teal
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: cover-title
+  elementType: text
+  bounds:
+  - 82
+  - 111
+  - 735
+  - 126
+  content:
+    text: <p>GW 級 SOFC 天然氣電廠</p><p>從電堆放大，轉向可維修機群設計</p>
+    style: $title
+    fontSize: 38
+    color: $ink
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.15
+    wrap: true
+- elementId: cover-sub
+  elementType: text
+  bounds:
+  - 84
+  - 257
+  - 610
+  - 66
+  content:
+    text: 成本邊界｜大陣列預測維護｜RAIBA-like 可重組韌性
+    style: $body
+    fontSize: 19
+    color: $teal
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.35
+    wrap: true
+- elementId: cover-rule
+  elementType: line
+  bounds:
+  - 84
+  - 348
+  - 580
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 1
+    color: $line
+- elementId: cover-decision
+  elementType: text
+  bounds:
+  - 84
+  - 367
+  - 610
+  - 66
+  content:
+    text: <p><strong>立項主張</strong>　核准 50–100 kW → 1 MW → 10 MW 分階段研發；現階段不核准 1 GW EPC。</p>
+    style: $body
+    fontSize: 16
+    color: $ink
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.35
+    wrap: true
+- elementId: cover-foot
+  elementType: text
+  bounds:
+  - 84
+  - 461
+  - 680
+  - 28
+  content:
+    text: 25 頁完整技術版｜事實、跨域類推與本研究提案分層標記
+    style: $body
+    fontSize: 10.5
+    color: $muted
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: array-0-0
+  elementType: shape
+  bounds:
+  - 742
+  - 285
+  - 25
+  - 18
+  shapeName: rect
+  fill:
+    type: solid
+    color: $teal
+- elementId: array-0-1
+  elementType: shape
+  bounds:
+  - 779
+  - 285
+  - 25
+  - 18
+  shapeName: rect
+  fill:
+    type: solid
+    color: $teal
+- elementId: array-0-2
+  elementType: shape
+  bounds:
+  - 816
+  - 285
+  - 25
+  - 18
+  shapeName: rect
+  fill:
+    type: solid
+    color: $teal
+- elementId: array-0-3
+  elementType: shape
+  bounds:
+  - 853
+  - 285
+  - 25
+  - 18
+  shapeName: rect
+  fill:
+    type: solid
+    color: $teal
+- elementId: array-1-0
+  elementType: shape
+  bounds:
+  - 742
+  - 316
+  - 25
+  - 18
+  shapeName: rect
+  fill:
+    type: solid
+    color: $teal
+- elementId: array-1-1
+  elementType: shape
+  bounds:
+  - 779
+  - 316
+  - 25
+  - 18
+  shapeName: rect
+  fill:
+    type: solid
+    color: $teal
+- elementId: array-1-2
+  elementType: shape
+  bounds:
+  - 816
+  - 316
+  - 25
+  - 18
+  shapeName: rect
+  fill:
+    type: solid
+    color: $copper
+- elementId: array-1-3
+  elementType: shape
+  bounds:
+  - 853
+  - 316
+  - 25
+  - 18
+  shapeName: rect
+  fill:
+    type: solid
+    color: $teal
+- elementId: array-2-0
+  elementType: shape
+  bounds:
+  - 742
+  - 347
+  - 25
+  - 18
+  shapeName: rect
+  fill:
+    type: solid
+    color: $teal
+- elementId: array-2-1
+  elementType: shape
+  bounds:
+  - 779
+  - 347
+  - 25
+  - 18
+  shapeName: rect
+  fill:
+    type: solid
+    color: $teal
+- elementId: array-2-2
+  elementType: shape
+  bounds:
+  - 816
+  - 347
+  - 25
+  - 18
+  shapeName: rect
+  fill:
+    type: solid
+    color: $teal
+- elementId: array-2-3
+  elementType: shape
+  bounds:
+  - 853
+  - 347
+  - 25
+  - 18
+  shapeName: rect
+  fill:
+    type: solid
+    color: $teal
+- elementId: array-3-0
+  elementType: shape
+  bounds:
+  - 742
+  - 378
+  - 25
+  - 18
+  shapeName: rect
+  fill:
+    type: solid
+    color: $copper
+- elementId: array-3-1
+  elementType: shape
+  bounds:
+  - 779
+  - 378
+  - 25
+  - 18
+  shapeName: rect
+  fill:
+    type: solid
+    color: $teal
+- elementId: array-3-2
+  elementType: shape
+  bounds:
+  - 816
+  - 378
+  - 25
+  - 18
+  shapeName: rect
+  fill:
+    type: solid
+    color: $teal
+- elementId: array-3-3
+  elementType: shape
+  bounds:
+  - 853
+  - 378
+  - 25
+  - 18
+  shapeName: rect
+  fill:
+    type: solid
+    color: $teal
+- elementId: array-4-0
+  elementType: shape
+  bounds:
+  - 742
+  - 409
+  - 25
+  - 18
+  shapeName: rect
+  fill:
+    type: solid
+    color: $teal
+- elementId: array-4-1
+  elementType: shape
+  bounds:
+  - 779
+  - 409
+  - 25
+  - 18
+  shapeName: rect
+  fill:
+    type: solid
+    color: $teal
+- elementId: array-4-2
+  elementType: shape
+  bounds:
+  - 816
+  - 409
+  - 25
+  - 18
+  shapeName: rect
+  fill:
+    type: solid
+    color: $teal
+- elementId: array-4-3
+  elementType: shape
+  bounds:
+  - 853
+  - 409
+  - 25
+  - 18
+  shapeName: rect
+  fill:
+    type: solid
+    color: $teal
+- elementId: array-label
+  elementType: text
+  bounds:
+  - 720
+  - 451
+  - 190
+  - 24
+  content:
+    text: MODULAR FLEET / 1 GW
+    style: $body
+    fontSize: 10
+    color: $muted
+    bold: true
+    align:
+    - right
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: cover-page
+  elementType: text
+  bounds:
+  - 884
+  - 500
+  - 28
+  - 16
+  content:
+    text: '01'
+    style: $body
+    fontSize: 10
+    color: $muted
+    bold: true
+    align:
+    - right
+    - top
+    lineHeight: 1.22
+    wrap: false
