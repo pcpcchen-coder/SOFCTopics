@@ -1,0 +1,470 @@
+pageType: content
+background:
+  type: solid
+  color: $bg
+elements:
+- elementId: section
+  elementType: text
+  bounds:
+  - 48
+  - 18
+  - 540
+  - 18
+  content:
+    text: RESILIENCE / FAILURE DOMAINS
+    style: $body
+    fontSize: 10
+    color: $muted
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: evidence
+  elementType: text
+  bounds:
+  - 622
+  - 18
+  - 290
+  - 18
+  content:
+    text: 證據層級｜跨域類推
+    style: $body
+    fontSize: 9.5
+    color: $gold
+    bold: true
+    align:
+    - right
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: head-rule
+  elementType: line
+  bounds:
+  - 48
+  - 42
+  - 864
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 0.8
+    color: $line
+- elementId: title
+  elementType: text
+  bounds:
+  - 48
+  - 52
+  - 864
+  - 48
+  content:
+    text: GW 韌性來自可隔離、可降額、可維修的故障域；模組很多本身不等於 robust
+    style: $title
+    fontSize: 24
+    color: $ink
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.06
+    wrap: true
+- elementId: foot-rule
+  elementType: line
+  bounds:
+  - 48
+  - 491
+  - 864
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 0.7
+    color: $line
+- elementId: source
+  elementType: text
+  bounds:
+  - 48
+  - 498
+  - 820
+  - 27
+  content:
+    text: 本頁為【跨域類推＋本研究提案】：以模組化、可重組陣列與電力系統故障域方法提出驗證架構；不是 Bloom 或 Starbase 已公布設計。產品階層依 <a href="https://www.bloomenergy.com/wp-content/uploads/bloomenergy-800Vdc-technical-whitepaper.pdf">Bloom 800 VDC 白皮書</a>。
+    style: $body
+    fontSize: 8.2
+    color: $muted
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.12
+    wrap: true
+- elementId: page-num
+  elementType: text
+  bounds:
+  - 884
+  - 500
+  - 28
+  - 16
+  content:
+    text: '18'
+    style: $body
+    fontSize: 10
+    color: $muted
+    bold: true
+    align:
+    - right
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: fd0v
+  elementType: text
+  bounds:
+  - 48
+  - 129
+  - 145
+  - 28
+  content:
+    text: 65 kW
+    style: $body
+    fontSize: 20
+    color: $teal
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: fd0l
+  elementType: text
+  bounds:
+  - 48
+  - 163
+  - 145
+  - 20
+  content:
+    text: module
+    style: $body
+    fontSize: 11
+    color: $muted
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: fd0rule
+  elementType: line
+  bounds:
+  - 48
+  - 196
+  - 137
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - arrow
+  border:
+    style: solid
+    width: 2
+    color: $teal
+- elementId: fd1v
+  elementType: text
+  bounds:
+  - 217
+  - 129
+  - 145
+  - 28
+  content:
+    text: 325 kW
+    style: $body
+    fontSize: 20
+    color: $teal
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: fd1l
+  elementType: text
+  bounds:
+  - 217
+  - 163
+  - 145
+  - 20
+  content:
+    text: server
+    style: $body
+    fontSize: 11
+    color: $muted
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: fd1rule
+  elementType: line
+  bounds:
+  - 217
+  - 196
+  - 137
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - arrow
+  border:
+    style: solid
+    width: 2
+    color: $teal
+- elementId: fd2v
+  elementType: text
+  bounds:
+  - 386
+  - 129
+  - 145
+  - 28
+  content:
+    text: 3.25 MW
+    style: $body
+    fontSize: 20
+    color: $teal
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: fd2l
+  elementType: text
+  bounds:
+  - 386
+  - 163
+  - 145
+  - 20
+  content:
+    text: stamp
+    style: $body
+    fontSize: 11
+    color: $muted
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: fd2rule
+  elementType: line
+  bounds:
+  - 386
+  - 196
+  - 137
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - arrow
+  border:
+    style: solid
+    width: 2
+    color: $teal
+- elementId: fd3v
+  elementType: text
+  bounds:
+  - 555
+  - 129
+  - 145
+  - 28
+  content:
+    text: 100 MW → GW
+    style: $body
+    fontSize: 20
+    color: $copper
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: fd3l
+  elementType: text
+  bounds:
+  - 555
+  - 163
+  - 145
+  - 20
+  content:
+    text: 區塊／整廠
+    style: $body
+    fontSize: 11
+    color: $muted
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: fd3rule
+  elementType: line
+  bounds:
+  - 555
+  - 196
+  - 137
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 2
+    color: $copper
+- elementId: fd-side
+  elementType: line
+  bounds:
+  - 710
+  - 127
+  - 1
+  - 70
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 0,100
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 1
+    color: $line
+- elementId: fd-principle
+  elementType: text
+  bounds:
+  - 738
+  - 127
+  - 174
+  - 67
+  content:
+    text: '設計原則
+
+      分段 → 隔離 → 重組 → 降額運轉'
+    style: $body
+    fontSize: 12.5
+    color: $copper
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.35
+    wrap: true
+- elementId: fault-matrix
+  elementType: table
+  bounds:
+  - 48
+  - 224
+  - 864
+  - 205
+  columnWidths:
+  - 0.18
+  - 0.28
+  - 0.31
+  - 0.23
+  rowHeights:
+  - 0.2
+  - 0.2
+  - 0.2
+  - 0.2
+  - 0.2
+  rows:
+  - - text: 故障域
+      fontSize: 10.200000000000001
+    - text: 共享原因／共因故障
+      fontSize: 10.200000000000001
+    - text: 必須證明的隔離與復歸
+      fontSize: 10.200000000000001
+    - text: 仍不可省略
+      fontSize: 10.200000000000001
+  - - text: 燃料與熱箱
+      fontSize: 9.8
+    - text: 氣質、壓力、管線、熱整合與吹掃
+      fontSize: 9.8
+    - text: 分段關斷、降額、熱備與安全復歸
+      fontSize: 9.8
+    - text: 供氣容量與中斷條款
+      fontSize: 9.8
+  - - text: DC/DC／800 VDC
+      fontSize: 9.8
+    - text: 直流故障、接地、諧波與保護配合
+      fontSize: 9.8
+    - text: 故障限流、選擇性保護與區塊隔離
+      fontSize: 9.8
+    - text: UPS／BESS 能量備援角色
+      fontSize: 9.8
+  - - text: 控制／韌體／資安
+      fontSize: 9.8
+    - text: 共同版本、通訊、雲端與人員程序
+      fontSize: 9.8
+    - text: 離線安全、版本治理、故障注入與回退
+      fontSize: 9.8
+    - text: 本地保護與手動安全路徑
+      fontSize: 9.8
+  - - text: 維修／供應鏈
+      fontSize: 9.8
+    - text: 批次缺陷、備件、工位與維修人力
+      fontSize: 9.8
+    - text: 抽換節奏、可用容量分佈與服務 SLA
+      fontSize: 9.8
+    - text: 長期服務與堆更換現金流
+      fontSize: 9.8
+  style: $default
+- elementId: resilience-bottom
+  elementType: text
+  bounds:
+  - 48
+  - 450
+  - 864
+  - 25
+  content:
+    text: <p><strong>驗收方法</strong>　以 module → server → stamp → 多 stamp → 整廠逐層故障注入；下層通過不得冒充上層結果。</p>
+    style: $body
+    fontSize: 11.2
+    color: $copper
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: true

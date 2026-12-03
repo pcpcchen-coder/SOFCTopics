@@ -12,7 +12,10 @@
 
 | 文件 | 內容 |
 |---|---|
-| [`reports/`](reports/README.md) | **彙整報告：Word 報告與簡報；最新為 36 頁研發立項報告與 25 頁技術簡報（2026-11-30）** |
+| [`reports/`](reports/README.md) | **彙整報告：Word 報告與簡報；最新為 Starbase 4.3 GW 的 35 頁市場研究報告與 25 頁技術簡報（2026-12-02）** |
+| [`reports/Starbase_4.3GW_SOFC_市場採用與利基分析.docx`](reports/Starbase_4.3GW_SOFC_市場採用與利基分析.docx) | **最新研究**：Starbase 4.3 GW 新聞與監管證據核實、SOFC 大規模採用驅動因素、真實利基、經濟性、供應能力、競爭格局與運轉邊界 |
+| [`reports/Starbase_4.3GW_SOFC_25頁技術簡報/`](reports/Starbase_4.3GW_SOFC_25頁技術簡報/) | **25 頁完整技術簡報（PPTD）**：主索引、`pages/` 與 `media/` 必須一起保留（2026-12-02） |
+| 前案（2026-11-30） | [`36 頁研發立項與架構評估`](reports/GW級SOFC天然氣電廠_研發立項與架構評估.docx)；[`25 頁技術簡報`](reports/GW級SOFC天然氣電廠_25頁技術簡報/)，完整保留、未被新案覆蓋 |
 | [`docs/brief/00_ORIGINAL_BRIEF.md`](docs/brief/00_ORIGINAL_BRIEF.md) | 原始題目與 Gemini 回覆（逐字保存） |
 | [`docs/brief/02_ORIGINAL_BRIEF_TRANSLATION.zh-TW.md`](docs/brief/02_ORIGINAL_BRIEF_TRANSLATION.zh-TW.md) | 原始題目與 Gemini 回覆的中文逐字翻譯（附查證註記） |
 | [`docs/brief/01_BRIEF_SUMMARY.zh-TW.md`](docs/brief/01_BRIEF_SUMMARY.zh-TW.md) | 題目整理與初步觀察 |

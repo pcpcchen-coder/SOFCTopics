@@ -1,0 +1,538 @@
+pageType: content
+background:
+  type: solid
+  color: $bg
+elements:
+- elementId: section
+  elementType: text
+  bounds:
+  - 48
+  - 18
+  - 540
+  - 18
+  content:
+    text: EXECUTIVE / 決策摘要
+    style: $body
+    fontSize: 10
+    color: $muted
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: evidence
+  elementType: text
+  bounds:
+  - 622
+  - 18
+  - 290
+  - 18
+  content:
+    text: 證據層級｜混合證據
+    style: $body
+    fontSize: 9.5
+    color: $muted
+    bold: true
+    align:
+    - right
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: head-rule
+  elementType: line
+  bounds:
+  - 48
+  - 42
+  - 864
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 0.8
+    color: $line
+- elementId: title
+  elementType: text
+  bounds:
+  - 48
+  - 52
+  - 864
+  - 48
+  content:
+    text: 市場窗口是真的，但 Starbase 仍只是申請；採用理由必須拆成時程、場址與供應鏈
+    style: $title
+    fontSize: 21
+    color: $ink
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.06
+    wrap: true
+- elementId: foot-rule
+  elementType: line
+  bounds:
+  - 48
+  - 491
+  - 864
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 0.7
+    color: $line
+- elementId: source
+  elementType: text
+  bounds:
+  - 48
+  - 498
+  - 820
+  - 27
+  content:
+    text: 綜合核實：<a href="https://news.bloomberglaw.com/texas-brief/spacex-to-use-bloom-energy-systems-at-huge-texas-data-center-1">Bloomberg Law</a>、<a href="https://www.powermag.com/spacex-seeks-texas-air-permit-for-fuel-cells-to-power-planned-starbase-supercomputing-center/">POWER</a>、<a href="https://www.bloomenergy.com/wp-content/uploads/bloom-energy-server-datasheet-feb-2026.pdf">Bloom 6.5 型錄</a>、<a href="https://investor.bloomenergy.com/press-releases/press-release-details/2025/Bloom-Energy-Expands-Data-Center-Power-Agreement-with-Equinix-Surpassing-100MW/default.aspx">Equinix</a>、<a href="https://investor.bloomenergy.com/press-releases/press-release-details/2026/Bloom-Energy-and-Oracle-Expand-Strategic-Partnership-to-Deploy-up-to-2-8-GW-to-Accelerate-AI-Infrastructure-Build-Out/default.aspx">Oracle</a>、<a href="https://www.aep.com/news/stories/view/12314/aep-advances-innovative-energy-solution-for-google-with-702mw-of-bloom-fuel-cells/">AEP／Google</a>；情境計算非業主預測。
+    style: $body
+    fontSize: 8.2
+    color: $muted
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.12
+    wrap: true
+- elementId: page-num
+  elementType: text
+  bounds:
+  - 884
+  - 500
+  - 28
+  - 16
+  content:
+    text: '02'
+    style: $body
+    fontSize: 10
+    color: $muted
+    bold: true
+    align:
+    - right
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: f0h
+  elementType: text
+  bounds:
+  - 48
+  - 122
+  - 130
+  - 22
+  content:
+    text: 01｜新聞邊界
+    style: $body
+    fontSize: 11.5
+    color: $teal
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: f0b
+  elementType: text
+  bounds:
+  - 184
+  - 122
+  - 478
+  - 48
+  content:
+    text: 4.3 GW 由媒體報導的 2026-11-13 申請支持；SpaceX 與 Bloom 未公開確認交易。
+    style: $body
+    fontSize: 12.2
+    color: $ink
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.25
+    wrap: true
+- elementId: f0r
+  elementType: line
+  bounds:
+  - 48
+  - 175
+  - 614
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 0.6
+    color: $line
+- elementId: f1h
+  elementType: text
+  bounds:
+  - 48
+  - 187
+  - 130
+  - 22
+  content:
+    text: 02｜需求主線
+    style: $body
+    fontSize: 11.5
+    color: $teal
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: f1b
+  elementType: text
+  bounds:
+  - 184
+  - 187
+  - 478
+  - 48
+  content:
+    text: AI 負載建置快於併網、輸電與部分電源設備交付；現地供電因此取得議價空間。
+    style: $body
+    fontSize: 12.2
+    color: $ink
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.25
+    wrap: true
+- elementId: f1r
+  elementType: line
+  bounds:
+  - 48
+  - 240
+  - 614
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 0.6
+    color: $line
+- elementId: f2h
+  elementType: text
+  bounds:
+  - 48
+  - 252
+  - 130
+  - 22
+  content:
+    text: 03｜真實利基
+    style: $body
+    fontSize: 11.5
+    color: $teal
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: f2b
+  elementType: text
+  bounds:
+  - 184
+  - 252
+  - 478
+  - 48
+  content:
+    text: 多站點資料中心、近負載低 NOx／低噪音、正常運轉低外部水需求、可分期 primary power。
+    style: $body
+    fontSize: 12.2
+    color: $ink
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.25
+    wrap: true
+- elementId: f2r
+  elementType: line
+  bounds:
+  - 48
+  - 305
+  - 614
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 0.6
+    color: $line
+- elementId: f3h
+  elementType: text
+  bounds:
+  - 48
+  - 317
+  - 130
+  - 22
+  content:
+    text: 04｜經濟邊界
+    style: $body
+    fontSize: 11.5
+    color: $copper
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: f3b
+  elementType: text
+  bounds:
+  - 184
+  - 317
+  - 478
+  - 48
+  content:
+    text: 同 HHV 下 Bloom 純燃料費可低於 EIA NGCC fleet；但 CAPEX、堆更換、服務與融資才決定總成本。
+    style: $body
+    fontSize: 12.2
+    color: $ink
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.25
+    wrap: true
+- elementId: f3r
+  elementType: line
+  bounds:
+  - 48
+  - 370
+  - 614
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 0.6
+    color: $line
+- elementId: f4h
+  elementType: text
+  bounds:
+  - 48
+  - 382
+  - 130
+  - 22
+  content:
+    text: 05｜放大風險
+    style: $body
+    fontSize: 11.5
+    color: $copper
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: f4b
+  elementType: text
+  bounds:
+  - 184
+  - 382
+  - 478
+  - 48
+  content:
+    text: 4.3 GW 需要 13,231 台 325 kW server 的數學量級；供氣、共因故障與維修產能不能省略。
+    style: $body
+    fontSize: 12.2
+    color: $ink
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.25
+    wrap: true
+- elementId: f4r
+  elementType: line
+  bounds:
+  - 48
+  - 435
+  - 614
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 0.6
+    color: $line
+- elementId: summary-div
+  elementType: line
+  bounds:
+  - 690
+  - 124
+  - 1
+  - 318
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 0,100
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 1
+    color: $line
+- elementId: decision-kicker
+  elementType: text
+  bounds:
+  - 718
+  - 126
+  - 194
+  - 20
+  content:
+    text: 目前可做的決策
+    style: $body
+    fontSize: 11
+    color: $muted
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: decision-main
+  elementType: text
+  bounds:
+  - 718
+  - 157
+  - 194
+  - 72
+  content:
+    text: '追蹤申請與交易
+
+      啟動場址盡調'
+    style: $body
+    fontSize: 24
+    color: $teal
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.25
+    wrap: true
+- elementId: decision-rule
+  elementType: line
+  bounds:
+  - 718
+  - 246
+  - 194
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 2
+    color: $teal
+- elementId: decision-hold
+  elementType: text
+  bounds:
+  - 718
+  - 268
+  - 194
+  - 24
+  content:
+    text: 目前不可做
+    style: $body
+    fontSize: 11
+    color: $copper
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: decision-no
+  elementType: text
+  bounds:
+  - 718
+  - 299
+  - 194
+  - 98
+  content:
+    text: <p style="margin-top:7px">• 把 4.3 GW 列為 Bloom 訂單</p><p style="margin-top:7px">• 把 240 億美元列為設備收入</p><p style="margin-top:7px">• 把 rack 展示當 GW 孤島驗證</p><p style="margin-top:7px">• 把 up to 容量當商轉容量</p>
+    style: $body
+    fontSize: 11.5
+    color: $ink
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: true
+- elementId: decision-bottom
+  elementType: text
+  bounds:
+  - 718
+  - 426
+  - 194
+  - 30
+  content:
+    text: 結論：有條件推進，不提前認列。
+    style: $body
+    fontSize: 11.5
+    color: $copper
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: true

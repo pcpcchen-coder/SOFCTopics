@@ -1,0 +1,103 @@
+version: v2
+title: Starbase 4.3 GW SOFC｜市場採用與利基分析｜25 頁技術簡報
+size:
+- 960
+- 540
+customFonts:
+- family: MiSans
+  src: https://statics.kimi.ai/neo-design-static/p-font/MiSans.ttf
+theme:
+  colors:
+    bg: '#FCFDFC'
+    paper: '#FFFFFF'
+    ink: '#18332D'
+    muted: '#66756F'
+    teal: '#1D5B4F'
+    teal2: '#2B7970'
+    copper: '#B96338'
+    gold: '#A3834A'
+    line: '#CBD6D0'
+    paleTeal: '#EAF2EE'
+    paleCopper: '#F7EEE7'
+    paleGold: '#F2EDE2'
+    white: '#FFFFFF'
+    dark: '#142A25'
+  textStyles:
+    body:
+      fontFamily: MiSans
+      fontSize: 16
+      color: $ink
+      lineHeight: 1.25
+    title:
+      fontFamily: MiSans
+      fontSize: 27
+      color: $ink
+      bold: true
+      lineHeight: 1.1
+    small:
+      fontFamily: MiSans
+      fontSize: 10
+      color: $muted
+      lineHeight: 1.2
+  tableStyles:
+    default:
+      cellStyle:
+        fontFamily: MiSans
+        fontSize: 12
+        color: $ink
+        lineHeight: 1.13
+        fill:
+          type: solid
+          color: $paper
+        border:
+        - null
+        - null
+        - style: solid
+          width: 0.55
+          color: $line
+        - null
+        align:
+        - left
+        - middle
+      firstRowStyle:
+        fill:
+          type: solid
+          color: $teal
+        color: $white
+        bold: true
+        align:
+        - center
+        - middle
+      bodyStyles:
+      - fill:
+          type: solid
+          color: $paper
+      - fill:
+          type: solid
+          color: '#F4F7F5'
+pages:
+- pages/01_cover.page
+- pages/02_executive.page
+- pages/03_evidence.page
+- pages/04_timeline.page
+- pages/05_process_lines.page
+- pages/06_generator_discrepancy.page
+- pages/07_site_starmind.page
+- pages/08_time_to_power.page
+- pages/09_value_tradeoffs.page
+- pages/10_bloom_product.page
+- pages/11_equipment_scale.page
+- pages/12_cf_fuel_carbon.page
+- pages/13_fuel_cost.page
+- pages/14_aep_capex.page
+- pages/15_carbon_ngcc.page
+- pages/16_site_boundaries.page
+- pages/17_800vdc.page
+- pages/18_failure_domains.page
+- pages/19_market_cases.page
+- pages/20_transaction_maturity.page
+- pages/21_niche_matrix.page
+- pages/22_global_competition.page
+- pages/23_supply_finance.page
+- pages/24_go_no_go.page
+- pages/25_final.page

@@ -1,0 +1,271 @@
+pageType: content
+background:
+  type: solid
+  color: $bg
+elements:
+- elementId: section
+  elementType: text
+  bounds:
+  - 48
+  - 18
+  - 540
+  - 18
+  content:
+    text: VALUE / 利基與代價
+    style: $body
+    fontSize: 10
+    color: $muted
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: evidence
+  elementType: text
+  bounds:
+  - 622
+  - 18
+  - 290
+  - 18
+  content:
+    text: 證據層級｜供應商＋推導
+    style: $body
+    fontSize: 9.5
+    color: $gold
+    bold: true
+    align:
+    - right
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: head-rule
+  elementType: line
+  bounds:
+  - 48
+  - 42
+  - 864
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 0.8
+    color: $line
+- elementId: title
+  elementType: text
+  bounds:
+  - 48
+  - 52
+  - 864
+  - 48
+  content:
+    text: SOFC 的價值是一組場址條件交換：時程、空氣、噪音與水，對價是氣、碳與服務依賴
+    style: $title
+    fontSize: 21
+    color: $ink
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.06
+    wrap: true
+- elementId: foot-rule
+  elementType: line
+  bounds:
+  - 48
+  - 491
+  - 864
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 0.7
+    color: $line
+- elementId: source
+  elementType: text
+  bounds:
+  - 48
+  - 498
+  - 820
+  - 27
+  content:
+    text: 依據：<a href="https://www.bloomenergy.com/wp-content/uploads/bloom-energy-server-datasheet-feb-2026.pdf">Bloom Energy Server 6.5 型錄</a>與市場公告；圖中「可提供」為供應商規格或公開方案，「代價」與場址判斷為本研究整理。正常運轉無外部水不等於園區零用水。
+    style: $body
+    fontSize: 8.2
+    color: $muted
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.12
+    wrap: true
+- elementId: page-num
+  elementType: text
+  bounds:
+  - 884
+  - 500
+  - 28
+  - 16
+  content:
+    text: 09
+    style: $body
+    fontSize: 10
+    color: $muted
+    bold: true
+    align:
+    - right
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: value-map
+  elementType: image
+  bounds:
+  - 28
+  - 124
+  - 604
+  - 326
+  src: media/fig04_利基因果圖.png
+  fit:
+    mode: contain
+- elementId: value-div
+  elementType: line
+  bounds:
+  - 653
+  - 128
+  - 1
+  - 315
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 0,100
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 1
+    color: $line
+- elementId: buy-title
+  elementType: text
+  bounds:
+  - 681
+  - 126
+  - 231
+  - 22
+  content:
+    text: 客戶真正購買的六項價值
+    style: $body
+    fontSize: 12.5
+    color: $teal
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: buy-list
+  elementType: text
+  bounds:
+  - 681
+  - 158
+  - 231
+  - 142
+  content:
+    text: <p style="margin-top:4px">• 首批可用電力與時程確定性</p><p style="margin-top:4px">• 可分期擴充、資本分段投入</p><p style="margin-top:4px">• 近負載低 NOx 與低噪音</p><p style="margin-top:4px">• 正常運轉低外部水需求</p><p style="margin-top:4px">• 天然氣管線供應的場址彈性</p><p style="margin-top:4px">• 未來沼氣／氫燃料選項</p>
+    style: $body
+    fontSize: 11.2
+    color: $ink
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: true
+- elementId: buy-rule
+  elementType: line
+  bounds:
+  - 681
+  - 314
+  - 231
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 0.8
+    color: $line
+- elementId: price-title
+  elementType: text
+  bounds:
+  - 681
+  - 333
+  - 231
+  - 22
+  content:
+    text: 必須同時付出的代價
+    style: $body
+    fontSize: 12.5
+    color: $copper
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: price-list
+  elementType: text
+  bounds:
+  - 681
+  - 365
+  - 231
+  - 88
+  content:
+    text: <p style="margin-top:4px">• 天然氣價格與管線容量</p><p style="margin-top:4px">• 直接 CO2 與上游甲烷</p><p style="margin-top:4px">• 堆更換、長期服務與供應商集中</p><p style="margin-top:4px">• GW 級孤島與共因故障驗證不足</p>
+    style: $body
+    fontSize: 10.8
+    color: $ink
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: true
+- elementId: value-bottom
+  elementType: text
+  bounds:
+  - 48
+  - 461
+  - 864
+  - 20
+  content:
+    text: 不是「SOFC 永遠最便宜」；而是特定場址的 time-to-power 與許可價值，可能足以支付技術溢價。
+    style: $body
+    fontSize: 11.2
+    color: $copper
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false

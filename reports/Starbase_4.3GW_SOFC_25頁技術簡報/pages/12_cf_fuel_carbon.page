@@ -1,0 +1,381 @@
+pageType: content
+background:
+  type: solid
+  color: $bg
+elements:
+- elementId: section
+  elementType: text
+  bounds:
+  - 48
+  - 18
+  - 540
+  - 18
+  content:
+    text: SCENARIO / CF・FUEL・CO2
+    style: $body
+    fontSize: 10
+    color: $muted
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: evidence
+  elementType: text
+  bounds:
+  - 622
+  - 18
+  - 290
+  - 18
+  content:
+    text: 證據層級｜事實＋推導
+    style: $body
+    fontSize: 9.5
+    color: $teal2
+    bold: true
+    align:
+    - right
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: head-rule
+  elementType: line
+  bounds:
+  - 48
+  - 42
+  - 864
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 0.8
+    color: $line
+- elementId: title
+  elementType: text
+  bounds:
+  - 48
+  - 52
+  - 864
+  - 48
+  content:
+    text: 效率與運轉時數一變，4.3 GW 的燃料與碳就跟著變；95% CF 年發電量約 35.78 TWh
+    style: $title
+    fontSize: 21
+    color: $ink
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.06
+    wrap: true
+- elementId: foot-rule
+  elementType: line
+  bounds:
+  - 48
+  - 491
+  - 864
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 0.7
+    color: $line
+- elementId: source
+  elementType: text
+  bounds:
+  - 48
+  - 498
+  - 820
+  - 27
+  content:
+    text: 本研究情境模型：P=4,300 MW、8,760 h、CF=85%／90%／95%；heat rate=5,811–7,127 Btu/kWh（<a href="https://www.bloomenergy.com/wp-content/uploads/bloom-energy-server-datasheet-feb-2026.pdf">Bloom 型錄</a>）；直接 CO2=679–833 lb/MWh；天然氣熱值 1,037 Btu/cf（<a href="https://www.eia.gov/dnav/ng/ng_cons_heat_a_epg0_vgth_btucf_a.htm">EIA</a>）。
+    style: $body
+    fontSize: 8.2
+    color: $muted
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.12
+    wrap: true
+- elementId: page-num
+  elementType: text
+  bounds:
+  - 884
+  - 500
+  - 28
+  - 16
+  content:
+    text: '12'
+    style: $body
+    fontSize: 10
+    color: $muted
+    bold: true
+    align:
+    - right
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: cf-chart
+  elementType: image
+  bounds:
+  - 26
+  - 124
+  - 568
+  - 324
+  src: media/fig02_CF燃料碳.png
+  fit:
+    mode: contain
+- elementId: cf-div
+  elementType: line
+  bounds:
+  - 616
+  - 126
+  - 1
+  - 318
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 0,100
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 1
+    color: $line
+- elementId: cf95-title
+  elementType: text
+  bounds:
+  - 644
+  - 126
+  - 268
+  - 20
+  content:
+    text: 95% CF｜情境端點
+    style: $body
+    fontSize: 12
+    color: $teal
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: cf95-power
+  elementType: text
+  bounds:
+  - 644
+  - 157
+  - 268
+  - 37
+  content:
+    text: 35.7846 TWh／年
+    style: $body
+    fontSize: 24
+    color: $teal
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: cf0v
+  elementType: text
+  bounds:
+  - 644
+  - 209
+  - 268
+  - 27
+  content:
+    text: 207.94–255.04
+    style: $body
+    fontSize: 18
+    color: $ink
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: cf0l
+  elementType: text
+  bounds:
+  - 644
+  - 238
+  - 268
+  - 20
+  content:
+    text: million MMBtu／年
+    style: $body
+    fontSize: 10.5
+    color: $muted
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: cf0r
+  elementType: line
+  bounds:
+  - 644
+  - 261
+  - 268
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 0.65
+    color: $line
+- elementId: cf1v
+  elementType: text
+  bounds:
+  - 644
+  - 274
+  - 268
+  - 27
+  content:
+    text: 11.02–13.52
+    style: $body
+    fontSize: 18
+    color: $copper
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: cf1l
+  elementType: text
+  bounds:
+  - 644
+  - 303
+  - 268
+  - 20
+  content:
+    text: Mt 直接 CO2／年
+    style: $body
+    fontSize: 10.5
+    color: $muted
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: cf1r
+  elementType: line
+  bounds:
+  - 644
+  - 326
+  - 268
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 0.65
+    color: $line
+- elementId: cf2v
+  elementType: text
+  bounds:
+  - 644
+  - 339
+  - 268
+  - 27
+  content:
+    text: 0.549–0.674
+    style: $body
+    fontSize: 18
+    color: $ink
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: cf2l
+  elementType: text
+  bounds:
+  - 644
+  - 368
+  - 268
+  - 20
+  content:
+    text: Bcf/day｜以 1,037 Btu/cf 換算
+    style: $body
+    fontSize: 10.5
+    color: $muted
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: cf2r
+  elementType: line
+  bounds:
+  - 644
+  - 391
+  - 268
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 0.65
+    color: $line
+- elementId: cf-formula
+  elementType: text
+  bounds:
+  - 26
+  - 458
+  - 886
+  - 20
+  content:
+    text: 公式：MWh=MW×8,760×CF；燃料=MWh×heat rate÷1,000；直接 CO2=MWh×lb/MWh×0.45359237。非 Starbase 預測。
+    style: $body
+    fontSize: 10.3
+    color: $muted
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false

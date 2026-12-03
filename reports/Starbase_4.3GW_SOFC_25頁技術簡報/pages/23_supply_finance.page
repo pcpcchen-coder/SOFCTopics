@@ -1,0 +1,489 @@
+pageType: content
+background:
+  type: solid
+  color: $bg
+elements:
+- elementId: section
+  elementType: text
+  bounds:
+  - 48
+  - 18
+  - 540
+  - 18
+  content:
+    text: SUPPLY / MANUFACTURING・FINANCE
+    style: $body
+    fontSize: 10
+    color: $muted
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: evidence
+  elementType: text
+  bounds:
+  - 622
+  - 18
+  - 290
+  - 18
+  content:
+    text: 證據層級｜已核實事實
+    style: $body
+    fontSize: 9.5
+    color: $teal
+    bold: true
+    align:
+    - right
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: head-rule
+  elementType: line
+  bounds:
+  - 48
+  - 42
+  - 864
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 0.8
+    color: $line
+- elementId: title
+  elementType: text
+  bounds:
+  - 48
+  - 52
+  - 864
+  - 48
+  content:
+    text: 營收與毛利改善支持擴張，但 4.3 GW 相當於 2 GW 名義年產能的 2.15 倍
+    style: $title
+    fontSize: 24
+    color: $ink
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.06
+    wrap: true
+- elementId: foot-rule
+  elementType: line
+  bounds:
+  - 48
+  - 491
+  - 864
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 0.7
+    color: $line
+- elementId: source
+  elementType: text
+  bounds:
+  - 48
+  - 498
+  - 820
+  - 27
+  content:
+    text: 財務與產能：<a href="https://www.sec.gov/Archives/edgar/data/1664703/000162828026006516/be-20251231.htm">Bloom 2025 10-K</a>、<a href="https://investor.bloomenergy.com/press-releases/press-release-details/2026/Bloom-Energy-Reports-Record-Third-Quarter-2026-Financial-Results-and-Raises-Full-Year-2026-Guidance/default.aspx">Bloom 2026 Q3 官方財報</a>；累積部署口徑見 <a href="https://www.bloomenergy.com/wp-content/uploads/bloom-energy-server-datasheet-feb-2026.pdf">Energy Server 6.5 型錄</a>。Fremont 2 GW by end-2026 為前瞻計畫，非目前實際交付。
+    style: $body
+    fontSize: 8.2
+    color: $muted
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.12
+    wrap: true
+- elementId: page-num
+  elementType: text
+  bounds:
+  - 884
+  - 500
+  - 28
+  - 16
+  content:
+    text: '23'
+    style: $body
+    fontSize: 10
+    color: $muted
+    bold: true
+    align:
+    - right
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: fin2025-title
+  elementType: text
+  bounds:
+  - 48
+  - 126
+  - 250
+  - 20
+  content:
+    text: 2025 全年｜10-K
+    style: $body
+    fontSize: 11.5
+    color: $teal
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: fin2025-rev
+  elementType: text
+  bounds:
+  - 48
+  - 157
+  - 280
+  - 34
+  content:
+    text: 2.024 B 美元
+    style: $body
+    fontSize: 24
+    color: $teal
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: fin2025-detail
+  elementType: text
+  bounds:
+  - 48
+  - 197
+  - 300
+  - 68
+  content:
+    text: '營收年增 37.3%
+
+      Gross profit 587.4 M｜gross margin 29%
+
+      營業現金流 +113.9 M 美元'
+    style: $body
+    fontSize: 11.5
+    color: $ink
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.35
+    wrap: true
+- elementId: fin-rule1
+  elementType: line
+  bounds:
+  - 48
+  - 280
+  - 370
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 0.8
+    color: $line
+- elementId: fin2026-title
+  elementType: text
+  bounds:
+  - 48
+  - 302
+  - 250
+  - 20
+  content:
+    text: 2026 Q3｜官方財報
+    style: $body
+    fontSize: 11.5
+    color: $teal
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: fin2026-rev
+  elementType: text
+  bounds:
+  - 48
+  - 333
+  - 300
+  - 34
+  content:
+    text: 1.2358 B 美元
+    style: $body
+    fontSize: 24
+    color: $teal
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: fin2026-detail
+  elementType: text
+  bounds:
+  - 48
+  - 373
+  - 370
+  - 67
+  content:
+    text: '營收年增 138.1%｜GAAP gross margin 33.8%
+
+      Operating income 225.4 M 美元
+
+      2026 全年營收指引 4.4–4.6 B 美元'
+    style: $body
+    fontSize: 11.4
+    color: $ink
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.35
+    wrap: true
+- elementId: supply-div
+  elementType: line
+  bounds:
+  - 442
+  - 126
+  - 1
+  - 318
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 0,100
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 1
+    color: $line
+- elementId: capacity-title
+  elementType: text
+  bounds:
+  - 474
+  - 126
+  - 438
+  - 22
+  content:
+    text: 名義尺度比較｜不是可交付承諾
+    style: $body
+    fontSize: 12.5
+    color: $copper
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: capacity-a
+  elementType: text
+  bounds:
+  - 474
+  - 164
+  - 438
+  - 31
+  content:
+    text: 4.3 GW ÷ 型錄累積 >1.5 GW ≈ 2.87×
+    style: $body
+    fontSize: 18
+    color: $ink
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: capacity-a-note
+  elementType: text
+  bounds:
+  - 474
+  - 199
+  - 438
+  - 35
+  content:
+    text: 累積部署是歷史量級，不是一年可新生產的容量。
+    style: $body
+    fontSize: 10.5
+    color: $muted
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: true
+- elementId: capacity-bar1
+  elementType: line
+  bounds:
+  - 474
+  - 246
+  - 372
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 8
+    color: $line
+- elementId: capacity-bar1a
+  elementType: line
+  bounds:
+  - 474
+  - 246
+  - 372
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 8
+    color: $teal
+- elementId: capacity-b
+  elementType: text
+  bounds:
+  - 474
+  - 267
+  - 438
+  - 31
+  content:
+    text: 4.3 GW ÷ 2 GW／年 ≈ 2.15 年
+    style: $body
+    fontSize: 18
+    color: $copper
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: capacity-b-note
+  elementType: text
+  bounds:
+  - 474
+  - 302
+  - 438
+  - 54
+  content:
+    text: 這是單一專案佔用全部名義年產能的純數學比值；未扣其他客戶、良率、安裝、試運轉、服務與維修產能。
+    style: $body
+    fontSize: 10.6
+    color: $ink
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: true
+- elementId: capacity-bar2
+  elementType: line
+  bounds:
+  - 474
+  - 367
+  - 186
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 8
+    color: $copper
+- elementId: capacity-bar2base
+  elementType: line
+  bounds:
+  - 660
+  - 367
+  - 186
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 8
+    color: $line
+- elementId: capacity-bottom
+  elementType: text
+  bounds:
+  - 474
+  - 398
+  - 438
+  - 51
+  content:
+    text: 真正的供應問題：誰取得先生產槽、分批交付如何配合首批 IT COD、長期服務與備件是否同步擴張。
+    style: $body
+    fontSize: 11.3
+    color: $copper
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: true
+- elementId: supply-foot
+  elementType: text
+  bounds:
+  - 48
+  - 462
+  - 864
+  - 18
+  content:
+    text: 財務改善是承載力訊號，不是 Starbase 訂單、產能保證或交付時程證明。
+    style: $body
+    fontSize: 10.5
+    color: $muted
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false

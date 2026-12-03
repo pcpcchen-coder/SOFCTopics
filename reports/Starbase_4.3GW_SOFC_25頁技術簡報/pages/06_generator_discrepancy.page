@@ -1,0 +1,388 @@
+pageType: content
+background:
+  type: solid
+  color: $bg
+elements:
+- elementId: section
+  elementType: text
+  bounds:
+  - 48
+  - 18
+  - 540
+  - 18
+  content:
+    text: STARBASE / 設備差異
+    style: $body
+    fontSize: 10
+    color: $muted
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: evidence
+  elementType: text
+  bounds:
+  - 622
+  - 18
+  - 290
+  - 18
+  content:
+    text: 證據層級｜已核實事實
+    style: $body
+    fontSize: 9.5
+    color: $teal
+    bold: true
+    align:
+    - right
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: head-rule
+  elementType: line
+  bounds:
+  - 48
+  - 42
+  - 864
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 0.8
+    color: $line
+- elementId: title
+  elementType: text
+  bounds:
+  - 48
+  - 52
+  - 864
+  - 48
+  content:
+    text: 35 turbines 與 43 generators 必須並列；在取得許可全文前，不自行補一個「正確答案」
+    style: $title
+    fontSize: 21
+    color: $ink
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.06
+    wrap: true
+- elementId: foot-rule
+  elementType: line
+  bounds:
+  - 48
+  - 491
+  - 864
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 0.7
+    color: $line
+- elementId: source
+  elementType: text
+  bounds:
+  - 48
+  - 498
+  - 820
+  - 27
+  content:
+    text: 差異登錄：<a href="https://www.politico.com/news/2026/11/17/texas-issues-air-permit-for-massive-spacex-data-center-01170758">POLITICO（2026-11-17）</a>記載 35 turbines／750 MW 與 TCEQ 核發日；<a href="https://www.powermag.com/spacex-seeks-texas-air-permit-for-fuel-cells-to-power-planned-starbase-supercomputing-center/">POWER（2026-12-01）</a>另寫 43 generators。兩者尚未以同一許可全文調和。
+    style: $body
+    fontSize: 8.2
+    color: $muted
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.12
+    wrap: true
+- elementId: page-num
+  elementType: text
+  bounds:
+  - 884
+  - 500
+  - 28
+  - 16
+  content:
+    text: '06'
+    style: $body
+    fontSize: 10
+    color: $muted
+    bold: true
+    align:
+    - right
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: politico-source
+  elementType: text
+  bounds:
+  - 48
+  - 125
+  - 380
+  - 20
+  content:
+    text: POLITICO｜已核發燃氣許可報導
+    style: $body
+    fontSize: 11
+    color: $teal
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: politico-number
+  elementType: text
+  bounds:
+  - 48
+  - 157
+  - 380
+  - 54
+  content:
+    text: 35 部
+    style: $body
+    fontSize: 36
+    color: $teal
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: politico-unit
+  elementType: text
+  bounds:
+  - 48
+  - 214
+  - 380
+  - 30
+  content:
+    text: natural gas turbines｜合計 750 MW
+    style: $body
+    fontSize: 15
+    color: $ink
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: politico-note
+  elementType: text
+  bounds:
+  - 48
+  - 256
+  - 410
+  - 62
+  content:
+    text: 報導引述 TCEQ 發言人確認 2026-11-16 核發；這是燃氣渦輪審查線，不是 4.3 GW SOFC 核准。
+    style: $body
+    fontSize: 12
+    color: $muted
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: true
+- elementId: left-rule
+  elementType: line
+  bounds:
+  - 48
+  - 335
+  - 410
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 2
+    color: $teal
+- elementId: power-source
+  elementType: text
+  bounds:
+  - 510
+  - 125
+  - 402
+  - 20
+  content:
+    text: POWER｜另一設備口徑
+    style: $body
+    fontSize: 11
+    color: $copper
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: power-number
+  elementType: text
+  bounds:
+  - 510
+  - 157
+  - 402
+  - 54
+  content:
+    text: 43 部
+    style: $body
+    fontSize: 36
+    color: $copper
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: power-unit
+  elementType: text
+  bounds:
+  - 510
+  - 214
+  - 402
+  - 30
+  content:
+    text: generators｜報導用語
+    style: $body
+    fontSize: 15
+    color: $ink
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: power-note
+  elementType: text
+  bounds:
+  - 510
+  - 256
+  - 402
+  - 62
+  content:
+    text: 「generator」可能對應不同設備或計數邊界；沒有原始清單，就不能假設 43＝35＋8，或全部屬同一機型。
+    style: $body
+    fontSize: 12
+    color: $muted
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: true
+- elementId: right-rule
+  elementType: line
+  bounds:
+  - 510
+  - 335
+  - 402
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 2
+    color: $copper
+- elementId: difference-div
+  elementType: line
+  bounds:
+  - 482
+  - 128
+  - 1
+  - 216
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 0,100
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 1
+    color: $line
+- elementId: resolution-title
+  elementType: text
+  bounds:
+  - 48
+  - 365
+  - 180
+  - 22
+  content:
+    text: 調和差異所需文件
+    style: $body
+    fontSize: 12
+    color: $ink
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: resolution-list
+  elementType: text
+  bounds:
+  - 244
+  - 359
+  - 668
+  - 83
+  content:
+    text: <p style="margin-top:4px">• TCEQ 許可全文、申請附件與 emission-point／source 清單</p><p style="margin-top:4px">• 設備類型、單機容量、備援與非緊急運轉限制</p><p style="margin-top:4px">• 750 MW 燃氣與 4.3 GW SOFC 的取代、分期互補或疊加關係</p>
+    style: $body
+    fontSize: 11.5
+    color: $ink
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: true
+- elementId: resolution-bottom
+  elementType: text
+  bounds:
+  - 48
+  - 455
+  - 864
+  - 20
+  content:
+    text: 目前正確措辭：「公開報導存在 35／43 的未調和差異」；不得靜默選一個數字當定案。
+    style: $body
+    fontSize: 11.5
+    color: $copper
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false

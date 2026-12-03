@@ -1,0 +1,632 @@
+pageType: content
+background:
+  type: solid
+  color: $bg
+elements:
+- elementId: section
+  elementType: text
+  bounds:
+  - 48
+  - 18
+  - 540
+  - 18
+  content:
+    text: CARBON / SAME-BOUNDARY LIMIT
+    style: $body
+    fontSize: 10
+    color: $muted
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: evidence
+  elementType: text
+  bounds:
+  - 622
+  - 18
+  - 290
+  - 18
+  content:
+    text: 證據層級｜供應商＋推導
+    style: $body
+    fontSize: 9.5
+    color: $gold
+    bold: true
+    align:
+    - right
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: head-rule
+  elementType: line
+  bounds:
+  - 48
+  - 42
+  - 864
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 0.8
+    color: $line
+- elementId: title
+  elementType: text
+  bounds:
+  - 48
+  - 52
+  - 864
+  - 48
+  content:
+    text: 直接 CO2 區間與非捕捉 NGCC 重疊；net／gross 不同，不能宣稱永遠低碳
+    style: $title
+    fontSize: 24
+    color: $ink
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.06
+    wrap: true
+- elementId: foot-rule
+  elementType: line
+  bounds:
+  - 48
+  - 491
+  - 864
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 0.7
+    color: $line
+- elementId: source
+  elementType: text
+  bounds:
+  - 48
+  - 498
+  - 820
+  - 27
+  content:
+    text: 供應商直接排放：<a href="https://www.bloomenergy.com/wp-content/uploads/bloom-energy-server-datasheet-feb-2026.pdf">Bloom 6.5 型錄</a>（net）；NGCC：<a href="https://www.netl.doe.gov/projects/files/CostandPerformanceofRetrofittingNGCCUnitsforCarbonCaptureRevision3_031723.pdf">NETL 2023</a>（非捕捉、723–741 lb/MWh-gross）。熱率：<a href="https://www.eia.gov/electricity/annual/html/epa_08_02.html">EIA 2025</a>。上游甲烷、供應鏈與 CCUS 另列。
+    style: $body
+    fontSize: 8.2
+    color: $muted
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.12
+    wrap: true
+- elementId: page-num
+  elementType: text
+  bounds:
+  - 884
+  - 500
+  - 28
+  - 16
+  content:
+    text: '15'
+    style: $body
+    fontSize: 10
+    color: $muted
+    bold: true
+    align:
+    - right
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: range-title
+  elementType: text
+  bounds:
+  - 48
+  - 125
+  - 864
+  - 22
+  content:
+    text: 直接 CO2 強度｜lb/MWh｜兩條帶僅呈現數值區間，邊界不完全相同
+    style: $body
+    fontSize: 12
+    color: $muted
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: grid600
+  elementType: line
+  bounds:
+  - 78.0
+  - 170
+  - 1
+  - 134
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 0,100
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 0.5
+    color: $line
+- elementId: tick600
+  elementType: text
+  bounds:
+  - 54.0
+  - 311
+  - 48
+  - 18
+  content:
+    text: '600'
+    style: $body
+    fontSize: 9.5
+    color: $muted
+    bold: false
+    align:
+    - center
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: grid650
+  elementType: line
+  bounds:
+  - 198.0
+  - 170
+  - 1
+  - 134
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 0,100
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 0.5
+    color: $line
+- elementId: tick650
+  elementType: text
+  bounds:
+  - 174.0
+  - 311
+  - 48
+  - 18
+  content:
+    text: '650'
+    style: $body
+    fontSize: 9.5
+    color: $muted
+    bold: false
+    align:
+    - center
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: grid700
+  elementType: line
+  bounds:
+  - 318.0
+  - 170
+  - 1
+  - 134
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 0,100
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 0.5
+    color: $line
+- elementId: tick700
+  elementType: text
+  bounds:
+  - 294.0
+  - 311
+  - 48
+  - 18
+  content:
+    text: '700'
+    style: $body
+    fontSize: 9.5
+    color: $muted
+    bold: false
+    align:
+    - center
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: grid750
+  elementType: line
+  bounds:
+  - 438.0
+  - 170
+  - 1
+  - 134
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 0,100
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 0.5
+    color: $line
+- elementId: tick750
+  elementType: text
+  bounds:
+  - 414.0
+  - 311
+  - 48
+  - 18
+  content:
+    text: '750'
+    style: $body
+    fontSize: 9.5
+    color: $muted
+    bold: false
+    align:
+    - center
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: grid800
+  elementType: line
+  bounds:
+  - 558.0
+  - 170
+  - 1
+  - 134
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 0,100
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 0.5
+    color: $line
+- elementId: tick800
+  elementType: text
+  bounds:
+  - 534.0
+  - 311
+  - 48
+  - 18
+  content:
+    text: '800'
+    style: $body
+    fontSize: 9.5
+    color: $muted
+    bold: false
+    align:
+    - center
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: grid850
+  elementType: line
+  bounds:
+  - 678.0
+  - 170
+  - 1
+  - 134
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 0,100
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 0.5
+    color: $line
+- elementId: tick850
+  elementType: text
+  bounds:
+  - 654.0
+  - 311
+  - 48
+  - 18
+  content:
+    text: '850'
+    style: $body
+    fontSize: 9.5
+    color: $muted
+    bold: false
+    align:
+    - center
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: grid900
+  elementType: line
+  bounds:
+  - 798.0
+  - 170
+  - 1
+  - 134
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 0,100
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 0.5
+    color: $line
+- elementId: tick900
+  elementType: text
+  bounds:
+  - 774.0
+  - 311
+  - 48
+  - 18
+  content:
+    text: '900'
+    style: $body
+    fontSize: 9.5
+    color: $muted
+    bold: false
+    align:
+    - center
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: co2-axis
+  elementType: line
+  bounds:
+  - 78
+  - 267
+  - 720
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 0.8
+    color: $ink
+- elementId: bloom-range
+  elementType: line
+  bounds:
+  - 267.6
+  - 198
+  - 369.5999999999999
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 12
+    color: $teal
+- elementId: bloom-label
+  elementType: text
+  bounds:
+  - 48
+  - 151
+  - 300
+  - 22
+  content:
+    text: Bloom 6.5｜679–833｜net AC
+    style: $body
+    fontSize: 13
+    color: $teal
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: bloom-kg
+  elementType: text
+  bounds:
+  - 590
+  - 151
+  - 208
+  - 22
+  content:
+    text: 約 308–378 kg/MWh
+    style: $body
+    fontSize: 11
+    color: $teal
+    bold: true
+    align:
+    - right
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: ngcc-range
+  elementType: line
+  bounds:
+  - 373.2
+  - 257
+  - 43.19999999999999
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 12
+    color: $copper
+- elementId: ngcc-label
+  elementType: text
+  bounds:
+  - 48
+  - 221
+  - 420
+  - 22
+  content:
+    text: NETL 非捕捉 NGCC｜723–741｜gross
+    style: $body
+    fontSize: 13
+    color: $copper
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: overlap
+  elementType: text
+  bounds:
+  - 612
+  - 347
+  - 300
+  - 26
+  content:
+    text: 區間重疊 ≠ 絕對減碳保證
+    style: $body
+    fontSize: 16
+    color: $copper
+    bold: true
+    align:
+    - right
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: carbon-div
+  elementType: line
+  bounds:
+  - 514
+  - 350
+  - 1
+  - 96
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 0,100
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 1
+    color: $line
+- elementId: eff-title
+  elementType: text
+  bounds:
+  - 48
+  - 359
+  - 200
+  - 20
+  content:
+    text: 同 HHV 熱率換算
+    style: $body
+    fontSize: 11.5
+    color: $teal
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: eff-values
+  elementType: text
+  bounds:
+  - 48
+  - 391
+  - 430
+  - 52
+  content:
+    text: 'Bloom：約 58.7%–47.9% HHV
+
+      EIA NGCC fleet：約 45.3% HHV'
+    style: $body
+    fontSize: 16
+    color: $ink
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.35
+    wrap: true
+- elementId: carbon-caveat
+  elementType: text
+  bounds:
+  - 544
+  - 387
+  - 368
+  - 63
+  content:
+    text: Bloom 是 net，NETL 是 gross；場址輔機、氣質、負載、退化、上游甲烷與供應鏈都可能改變結果。AEP 的 CCUS 是前瞻目標，不得先行扣碳。
+    style: $body
+    fontSize: 10.8
+    color: $ink
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: true
+- elementId: annual-carbon
+  elementType: text
+  bounds:
+  - 48
+  - 459
+  - 864
+  - 18
+  content:
+    text: 4.3 GW 情境直接 CO2：85%–95% CF 下約 9.86–13.52 Mt／年；不是零碳，也不是已取得捕捉設備。
+    style: $body
+    fontSize: 10.5
+    color: $copper
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false

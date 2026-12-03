@@ -1,0 +1,326 @@
+pageType: content
+background:
+  type: solid
+  color: $bg
+elements:
+- elementId: section
+  elementType: text
+  bounds:
+  - 48
+  - 18
+  - 540
+  - 18
+  content:
+    text: MARKET / ADOPTION EVIDENCE
+    style: $body
+    fontSize: 10
+    color: $muted
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: evidence
+  elementType: text
+  bounds:
+  - 622
+  - 18
+  - 290
+  - 18
+  content:
+    text: 證據層級｜供應商聲明
+    style: $body
+    fontSize: 9.5
+    color: $teal2
+    bold: true
+    align:
+    - right
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: head-rule
+  elementType: line
+  bounds:
+  - 48
+  - 42
+  - 864
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 0.8
+    color: $line
+- elementId: title
+  elementType: text
+  bounds:
+  - 48
+  - 52
+  - 864
+  - 48
+  content:
+    text: 市場已從單站試點走向 GW 協議；最紮實的運轉證據仍是多站點長期部署
+    style: $title
+    fontSize: 24
+    color: $ink
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.06
+    wrap: true
+- elementId: foot-rule
+  elementType: line
+  bounds:
+  - 48
+  - 491
+  - 864
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 0.7
+    color: $line
+- elementId: source
+  elementType: text
+  bounds:
+  - 48
+  - 498
+  - 820
+  - 27
+  content:
+    text: 市場公告：<a href="https://investor.bloomenergy.com/press-releases/press-release-details/2025/Bloom-Energy-Expands-Data-Center-Power-Agreement-with-Equinix-Surpassing-100MW/default.aspx">Equinix</a>、<a href="https://investor.bloomenergy.com/press-releases/press-release-details/2026/Bloom-Energy-and-Oracle-Expand-Strategic-Partnership-to-Deploy-up-to-2-8-GW-to-Accelerate-AI-Infrastructure-Build-Out/default.aspx">Oracle MSA</a>、<a href="https://www.oracle.com/news/announcement/oracle-borderplex-and-bloom-energy-to-power-project-jupiter-with-fuel-cell-technology-2026-04-27/">Project Jupiter</a>、<a href="https://www.aep.com/news/stories/view/9866/AEP-Leveraging-Fuel-Cell-Technology-to-Power-Data-Center-Growth/">AEP 1 GW</a>、<a href="https://www.aep.com/news/stories/view/12314/aep-advances-innovative-energy-solution-for-google-with-702mw-of-bloom-fuel-cells/">AEP／Google 702 MW</a>。容量口徑不同，不可相加。
+    style: $body
+    fontSize: 8.2
+    color: $muted
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.12
+    wrap: true
+- elementId: page-num
+  elementType: text
+  bounds:
+  - 884
+  - 500
+  - 28
+  - 16
+  content:
+    text: '19'
+    style: $body
+    fontSize: 10
+    color: $muted
+    bold: true
+    align:
+    - right
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: capacity-chart
+  elementType: image
+  bounds:
+  - 26
+  - 128
+  - 452
+  - 302
+  src: media/fig01_容量成熟度.png
+  fit:
+    mode: contain
+- elementId: market-div
+  elementType: line
+  bounds:
+  - 503
+  - 126
+  - 1
+  - 318
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 0,100
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 1
+    color: $line
+- elementId: equinix-title
+  elementType: text
+  bounds:
+  - 529
+  - 126
+  - 383
+  - 20
+  content:
+    text: Equinix｜從 2015 單站 1 MW pilot 開始
+    style: $body
+    fontSize: 12.5
+    color: $teal
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: equinix-body
+  elementType: text
+  bounds:
+  - 529
+  - 156
+  - 383
+  - 54
+  content:
+    text: 2025-02-20：超過 100 MW、19 站、六州；約 75 MW operational、30 MW under construction。這是「運轉＋施工」，不是全部商轉。
+    style: $body
+    fontSize: 11.2
+    color: $ink
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: true
+- elementId: market-r1
+  elementType: line
+  bounds:
+  - 529
+  - 221
+  - 383
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 0.7
+    color: $line
+- elementId: oracle-title
+  elementType: text
+  bounds:
+  - 529
+  - 240
+  - 383
+  - 20
+  content:
+    text: Oracle｜框架與已簽初始容量拆開
+    style: $body
+    fontSize: 12.5
+    color: $teal
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: oracle-body
+  elementType: text
+  bounds:
+  - 529
+  - 270
+  - 383
+  - 53
+  content:
+    text: MSA up to 2.8 GW；initial 1.2 GW contracted and being deployed。55 天是特定案例，不是通用交期保證。
+    style: $body
+    fontSize: 11.2
+    color: $ink
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: true
+- elementId: market-r2
+  elementType: line
+  bounds:
+  - 529
+  - 334
+  - 383
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 0.7
+    color: $line
+- elementId: jupiter-title
+  elementType: text
+  bounds:
+  - 529
+  - 352
+  - 383
+  - 20
+  content:
+    text: Project Jupiter｜設計取代的個案意義
+    style: $body
+    fontSize: 12.5
+    color: $copper
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: jupiter-body
+  elementType: text
+  bounds:
+  - 529
+  - 382
+  - 383
+  - 55
+  content:
+    text: up to 2.45 GW installed Bloom capacity；新設計取代原規劃 gas turbines／diesel。NOx 約減 92% 只相對該專案原規劃。
+    style: $body
+    fontSize: 11.1
+    color: $ink
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: true
+- elementId: market-bottom
+  elementType: text
+  bounds:
+  - 26
+  - 452
+  - 886
+  - 20
+  content:
+    text: AEP 另證明公用事業特殊合約與 PPA 路徑；各公告屬供應商／客戶公開口徑，仍需用交付與商轉資料追蹤。
+    style: $body
+    fontSize: 10.6
+    color: $muted
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false

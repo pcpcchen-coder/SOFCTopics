@@ -1,0 +1,229 @@
+pageType: content
+background:
+  type: solid
+  color: $bg
+elements:
+- elementId: section
+  elementType: text
+  bounds:
+  - 48
+  - 18
+  - 540
+  - 18
+  content:
+    text: NICHE / WHERE SOFC WINS
+    style: $body
+    fontSize: 10
+    color: $muted
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: evidence
+  elementType: text
+  bounds:
+  - 622
+  - 18
+  - 290
+  - 18
+  content:
+    text: 證據層級｜事實＋推導
+    style: $body
+    fontSize: 9.5
+    color: $teal2
+    bold: true
+    align:
+    - right
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: head-rule
+  elementType: line
+  bounds:
+  - 48
+  - 42
+  - 864
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 0.8
+    color: $line
+- elementId: title
+  elementType: text
+  bounds:
+  - 48
+  - 52
+  - 864
+  - 48
+  content:
+    text: 最強利基是「有氣源、要快速分期、重視空氣／水／噪音」的 AI／colocation primary power
+    style: $title
+    fontSize: 21
+    color: $ink
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.06
+    wrap: true
+- elementId: foot-rule
+  elementType: line
+  bounds:
+  - 48
+  - 491
+  - 864
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 0.7
+    color: $line
+- elementId: source
+  elementType: text
+  bounds:
+  - 48
+  - 498
+  - 820
+  - 27
+  content:
+    text: 市場證據：<a href="https://investor.bloomenergy.com/press-releases/press-release-details/2025/Bloom-Energy-Expands-Data-Center-Power-Agreement-with-Equinix-Surpassing-100MW/default.aspx">Equinix</a>、<a href="https://investor.bloomenergy.com/press-releases/press-release-details/2026/Bloom-Energy-and-Oracle-Expand-Strategic-Partnership-to-Deploy-up-to-2-8-GW-to-Accelerate-AI-Infrastructure-Build-Out/default.aspx">Oracle</a>、<a href="https://www.aep.com/news/stories/view/9866/AEP-Leveraging-Fuel-Cell-Technology-to-Power-Data-Center-Growth/">AEP</a>、<a href="https://www.nttdata.com/en-us/news/2026/ntt-data-announces-agreement-with-bloom-energy">NTT DATA</a>；產品邊界：<a href="https://www.bloomenergy.com/wp-content/uploads/bloom-energy-server-datasheet-feb-2026.pdf">Bloom 6.5</a>。利基判斷與適配條件為本研究整理，不代表所有場址結論。
+    style: $body
+    fontSize: 8.2
+    color: $muted
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.12
+    wrap: true
+- elementId: page-num
+  elementType: text
+  bounds:
+  - 884
+  - 500
+  - 28
+  - 16
+  content:
+    text: '21'
+    style: $body
+    fontSize: 10
+    color: $muted
+    bold: true
+    align:
+    - right
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: niche-matrix
+  elementType: table
+  bounds:
+  - 48
+  - 121
+  - 864
+  - 294
+  columnWidths:
+  - 0.22
+  - 0.28
+  - 0.23
+  - 0.27
+  rowHeights:
+  - 0.1044776119402985
+  - 0.14925373134328357
+  - 0.14925373134328357
+  - 0.14925373134328357
+  - 0.14925373134328357
+  - 0.14925373134328357
+  - 0.14925373134328357
+  rows:
+  - - text: 市場區隔
+      fontSize: 10.200000000000001
+    - text: 客戶為何願意買
+      fontSize: 10.200000000000001
+    - text: 目前證據
+      fontSize: 10.200000000000001
+    - text: 成立條件／主要限制
+      fontSize: 10.200000000000001
+  - - text: AI 資料中心｜primary power
+      fontSize: 9.8
+    - text: time-to-power、分期、800 VDC 選項
+      fontSize: 9.8
+    - text: Oracle、NTT DATA、Project Jupiter
+      fontSize: 9.8
+    - text: 氣源、碳暴露、整廠動態與服務能力須通過
+      fontSize: 9.8
+  - - text: Colocation｜多站點
+      fontSize: 9.8
+    - text: 複製標準單元、低噪音、低外部水
+      fontSize: 9.8
+    - text: Equinix 19 站；約 75 MW 運轉
+      fontSize: 9.8
+    - text: 各站氣價、許可、負載率與公用費率不同
+      fontSize: 9.8
+  - - text: 公用事業／大型客戶
+      fontSize: 9.8
+    - text: 特殊合約、PPA、近負載供電
+      fontSize: 9.8
+    - text: AEP up to 1 GW；Cheyenne 702 MW
+      fontSize: 9.8
+    - text: 費率審查、信用支持、交付與 COD 風險
+      fontSize: 9.8
+  - - text: 城市／近負載園區
+      fontSize: 9.8
+    - text: 低 NOx、低噪音、較少輸電依賴
+      fontSize: 9.8
+    - text: 產品規格與專案設計線索
+      fontSize: 9.8
+    - text: 不是許可豁免；安全間距與聲學疊加仍重要
+      fontSize: 9.8
+  - - text: 沼氣／廢水等燃料場址
+      fontSize: 9.8
+    - text: 在地燃料價值與廢棄物能源化
+      fontSize: 9.8
+    - text: 屬燃料選項與長期市場方向
+      fontSize: 9.8
+    - text: 氣質、前處理、含硫與退化需個案驗證
+      fontSize: 9.8
+  - - text: 氫燃料／低碳轉型
+      fontSize: 9.8
+    - text: 保留未來燃料切換可能性
+      fontSize: 9.8
+    - text: 不可由天然氣型錄直接推定績效
+      fontSize: 9.8
+    - text: 氫供應、材料、成本與實際減碳需另證明
+      fontSize: 9.8
+  style: $default
+- elementId: not-niche
+  elementType: text
+  bounds:
+  - 48
+  - 435
+  - 864
+  - 37
+  content:
+    text: <p><strong>不是可直接主張的利基</strong>　零碳發電｜任何氣價都最低價｜無熱回收卻宣稱總效率 >90%｜純電池車／PEM 市場容量可直接計入 SOFC。</p>
+    style: $body
+    fontSize: 11.3
+    color: $copper
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: true
