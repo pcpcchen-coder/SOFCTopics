@@ -1,0 +1,460 @@
+pageType: content
+background:
+  type: solid
+  color: $bg
+elements:
+- elementId: section
+  elementType: text
+  bounds:
+  - 48
+  - 18
+  - 540
+  - 18
+  content:
+    text: PRODUCT / BLOOM 6.5
+    style: $body
+    fontSize: 10
+    color: $muted
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: evidence
+  elementType: text
+  bounds:
+  - 622
+  - 18
+  - 290
+  - 18
+  content:
+    text: 證據層級｜供應商聲明
+    style: $body
+    fontSize: 9.5
+    color: $teal2
+    bold: true
+    align:
+    - right
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: head-rule
+  elementType: line
+  bounds:
+  - 48
+  - 42
+  - 864
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 0.8
+    color: $line
+- elementId: title
+  elementType: text
+  bounds:
+  - 48
+  - 52
+  - 864
+  - 48
+  content:
+    text: Energy Server 6.5：型錄能力是起點，不是 Starbase 驗收值
+    style: $title
+    fontSize: 21
+    color: $ink
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.06
+    wrap: true
+- elementId: foot-rule
+  elementType: line
+  bounds:
+  - 48
+  - 491
+  - 864
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 0.7
+    color: $line
+- elementId: source
+  elementType: text
+  bounds:
+  - 48
+  - 498
+  - 820
+  - 27
+  content:
+    text: |
+      供應商規格：<a href="https://www.bloomenergy.com/wp-content/uploads/bloom-energy-server-datasheet-feb-2026.pdf">Bloom Energy Server 6.5 Datasheet（2026-02）</a>；<a href="https://www.sec.gov/Archives/edgar/data/1664703/000162828026006516/be-20251231.htm">Bloom 2025 10-K</a>。均非 Starbase 驗收值。查證 2026-12-03。
+    style: $body
+    fontSize: 8.2
+    color: $muted
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.12
+    wrap: true
+- elementId: page-num
+  elementType: text
+  bounds:
+  - 884
+  - 500
+  - 28
+  - 16
+  content:
+    text: '10'
+    style: $body
+    fontSize: 10
+    color: $muted
+    bold: true
+    align:
+    - right
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: spec-table
+  elementType: table
+  bounds:
+  - 48
+  - 121
+  - 548
+  - 318
+  columnWidths:
+  - 0.22
+  - 0.38
+  - 0.40
+  rowHeights:
+  - 0.0909090909090909
+  - 0.12987012987012986
+  - 0.12987012987012986
+  - 0.12987012987012986
+  - 0.12987012987012986
+  - 0.12987012987012986
+  - 0.12987012987012986
+  - 0.12987012987012986
+  rows:
+  - - text: 規格
+      fontSize: 10.2
+    - text: 型錄值【供應商聲明】
+      fontSize: 10.2
+    - text: 解讀邊界
+      fontSize: 10.2
+  - - text: 淨輸出
+      fontSize: 9.8
+    - text: 325 kW net AC
+      fontSize: 9.8
+    - text: 產品淨交流輸出，非整園區淨輸出
+      fontSize: 9.8
+  - - text: 累積電效率
+      fontSize: 9.8
+    - text: 65–53% LHV net AC
+      fontSize: 9.8
+    - text: 不可直接與 NGCC HHV 效率比
+      fontSize: 9.8
+  - - text: HHV heat rate
+      fontSize: 9.8
+    - text: 5,811–7,127 Btu/kWh
+      fontSize: 9.8
+    - text: 可在同 HHV 邊界換算燃料費
+      fontSize: 9.8
+  - - text: 直接 CO2
+      fontSize: 9.8
+    - text: 679–833 lb/MWh ≈ 308–378 kg/MWh
+      fontSize: 9.8
+    - text: 不含上游甲烷與供應鏈
+      fontSize: 9.8
+  - - text: 正常運轉外部水
+      fontSize: 9.8
+    - text: None during normal operation
+      fontSize: 9.8
+    - text: IT 冷卻、施工與消防另算
+      fontSize: 9.8
+  - - text: 尺寸／重量
+      fontSize: 9.8
+    - text: 約 9 × 1.3 × 2.5 m｜約 13 公噸
+      fontSize: 9.8
+    - text: 設備投影面積不是整廠土地
+      fontSize: 9.8
+  - - text: 噪音／進氣
+      fontSize: 9.8
+    - text: <65 dBA @3 m｜12–18 psig
+      fontSize: 9.8
+    - text: 需做場址疊加、管線與降額評估
+      fontSize: 9.8
+  style: $default
+- elementId: product-div
+  elementType: line
+  bounds:
+  - 621
+  - 126
+  - 1
+  - 309
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 0,100
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 1
+    color: $line
+- elementId: hierarchy-title
+  elementType: text
+  bounds:
+  - 649
+  - 126
+  - 263
+  - 22
+  content:
+    text: 模組化階層｜白皮書口徑
+    style: $body
+    fontSize: 12.5
+    color: $teal
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: h0v
+  elementType: text
+  bounds:
+  - 649
+  - 166
+  - 118
+  - 30
+  content:
+    text: 65 kW
+    style: $body
+    fontSize: 22
+    color: $teal2
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: h0l
+  elementType: text
+  bounds:
+  - 773
+  - 169
+  - 139
+  - 40
+  content:
+    text: power module
+    style: $body
+    fontSize: 10.8
+    color: $ink
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: true
+- elementId: h0r
+  elementType: line
+  bounds:
+  - 649
+  - 213
+  - 263
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 0.7
+    color: $line
+- elementId: h1v
+  elementType: text
+  bounds:
+  - 649
+  - 232
+  - 118
+  - 30
+  content:
+    text: 325 kW
+    style: $body
+    fontSize: 22
+    color: $teal
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: h1l
+  elementType: text
+  bounds:
+  - 773
+  - 235
+  - 139
+  - 40
+  content:
+    text: Energy Server
+    style: $body
+    fontSize: 10.8
+    color: $ink
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: true
+- elementId: h1r
+  elementType: line
+  bounds:
+  - 649
+  - 279
+  - 263
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 0.7
+    color: $line
+- elementId: h2v
+  elementType: text
+  bounds:
+  - 649
+  - 298
+  - 118
+  - 30
+  content:
+    text: 3.25 MW
+    style: $body
+    fontSize: 22
+    color: $copper
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: h2l
+  elementType: text
+  bounds:
+  - 773
+  - 301
+  - 139
+  - 40
+  content:
+    text: stamp｜10 台 server 數學階層
+    style: $body
+    fontSize: 10.8
+    color: $ink
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: true
+- elementId: h2r
+  elementType: line
+  bounds:
+  - 649
+  - 345
+  - 263
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 0.7
+    color: $line
+- elementId: sites-note
+  elementType: text
+  bounds:
+  - 649
+  - 373
+  - 263
+  - 66
+  content:
+    text: Datasheet（2026-02）稱 >1.5 GW、1,200+ sites；10-K 為約 1,100 sites、9 國。口徑日期不同，sites 不得改寫成設備台數。
+    style: $body
+    fontSize: 10.5
+    color: $muted
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: true
+- elementId: vdc-note
+  elementType: text
+  bounds:
+  - 649
+  - 450
+  - 263
+  - 18
+  content:
+    text: 2026 出貨全數 800 VDC ready
+    style: $body
+    fontSize: 10.5
+    color: $teal2
+    bold: true
+    align:
+    - right
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: supplier-warning
+  elementType: text
+  bounds:
+  - 48
+  - 455
+  - 548
+  - 18
+  content:
+    text: 供應商型錄 ≠ Starbase 性能保證
+    style: $body
+    fontSize: 10.5
+    color: $copper
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false

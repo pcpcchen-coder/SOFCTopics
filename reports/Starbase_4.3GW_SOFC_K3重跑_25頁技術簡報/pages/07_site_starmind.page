@@ -1,0 +1,504 @@
+pageType: content
+background:
+  type: solid
+  color: $bg
+elements:
+- elementId: section
+  elementType: text
+  bounds:
+  - 48
+  - 18
+  - 540
+  - 18
+  content:
+    text: STARBASE / 場址與需求敘事
+    style: $body
+    fontSize: 10
+    color: $muted
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: evidence
+  elementType: text
+  bounds:
+  - 622
+  - 18
+  - 290
+  - 18
+  content:
+    text: 證據層級｜已核實
+    style: $body
+    fontSize: 9.5
+    color: $teal
+    bold: true
+    align:
+    - right
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: head-rule
+  elementType: line
+  bounds:
+  - 48
+  - 42
+  - 864
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 0.8
+    color: $line
+- elementId: title
+  elementType: text
+  bounds:
+  - 48
+  - 52
+  - 864
+  - 48
+  content:
+    text: SpaceX 已是上市公司；Starmind 衛星授權證明不了地面用電
+    style: $title
+    fontSize: 21
+    color: $ink
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.06
+    wrap: true
+- elementId: foot-rule
+  elementType: line
+  bounds:
+  - 48
+  - 491
+  - 864
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 0.7
+    color: $line
+- elementId: source
+  elementType: text
+  bounds:
+  - 48
+  - 498
+  - 820
+  - 27
+  content:
+    text: |
+      原始證據：<a href="https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm">SPCX 2026 Q3 10-Q</a>；<a href="https://docs.fcc.gov/public/attachments/DA-26-1273A1.pdf">FCC DA 26-1273（2026-11-25）</a>；Reuters 投資敘事見 <a href="https://www.usnews.com/news/top-news/articles/2026-11-12/spacex-to-invest-over-74-billion-in-supercompute-facilities-in-texas-arizona">U.S. News 轉載</a>。查證 2026-12-03。
+    style: $body
+    fontSize: 8.2
+    color: $muted
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.12
+    wrap: true
+- elementId: page-num
+  elementType: text
+  bounds:
+  - 884
+  - 500
+  - 28
+  - 16
+  content:
+    text: '07'
+    style: $body
+    fontSize: 10
+    color: $muted
+    bold: true
+    align:
+    - right
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: v0
+  elementType: text
+  bounds:
+  - 48
+  - 123
+  - 170
+  - 31
+  content:
+    text: SPCX Nasdaq
+    style: $body
+    fontSize: 21
+    color: $teal
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: l0
+  elementType: text
+  bounds:
+  - 48
+  - 157
+  - 170
+  - 18
+  content:
+    text: SEC 公司文件
+    style: $body
+    fontSize: 9.8
+    color: $muted
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: c0
+  elementType: text
+  bounds:
+  - 244
+  - 123
+  - 326
+  - 59
+  content:
+    text: SpaceX 於 2026-06-12 起在 Nasdaq 交易；2026 Q2／Q3 10-Q 已提交 SEC。IPO 於 2026-06-11 生效，註冊聲明 S-1 經 SEC 宣告有效。
+    style: $body
+    fontSize: 11.4
+    color: $ink
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: true
+- elementId: n0
+  elementType: text
+  bounds:
+  - 608
+  - 123
+  - 304
+  - 59
+  content:
+    text: 不得再稱「SpaceX 是私人公司」；上市身分不等於交易已確認。
+    style: $body
+    fontSize: 11.2
+    color: $copper
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: true
+- elementId: r0
+  elementType: line
+  bounds:
+  - 48
+  - 192
+  - 864
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 0.65
+    color: $line
+- elementId: v1
+  elementType: text
+  bounds:
+  - 48
+  - 205
+  - 170
+  - 31
+  content:
+    text: FCC DA 26-1273
+    style: $body
+    fontSize: 21
+    color: $teal
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: l1
+  elementType: text
+  bounds:
+  - 48
+  - 239
+  - 170
+  - 18
+  content:
+    text: 2026-11-25 授權
+    style: $body
+    fontSize: 9.8
+    color: $muted
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: c1
+  elementType: text
+  bounds:
+  - 244
+  - 205
+  - 326
+  - 59
+  content:
+    text: FCC 授權 Starmind NGSO 星座，申請規模一百萬顆衛星。Ka-band TT&C 備份通訊；部署里程碑：首顆 2027-11-25、50% 2033-11-25、全部 2040-11-25。
+    style: $body
+    fontSize: 11.4
+    color: $ink
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: true
+- elementId: n1
+  elementType: text
+  bounds:
+  - 608
+  - 205
+  - 304
+  - 59
+  content:
+    text: 軌道授權不等于地面電力核准；不能單獨推論 SOFC 採購量。
+    style: $body
+    fontSize: 11.2
+    color: $copper
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: true
+- elementId: r1
+  elementType: line
+  bounds:
+  - 48
+  - 274
+  - 864
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 0.65
+    color: $line
+- elementId: v2
+  elementType: text
+  bounds:
+  - 48
+  - 287
+  - 170
+  - 31
+  content:
+    text: 逾 740 億美元
+    style: $body
+    fontSize: 21
+    color: $copper
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: l2
+  elementType: text
+  bounds:
+  - 48
+  - 321
+  - 170
+  - 18
+  content:
+    text: Reuters 2026-11-12
+    style: $body
+    fontSize: 9.8
+    color: $muted
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: c2
+  elementType: text
+  bounds:
+  - 244
+  - 287
+  - 326
+  - 59
+  content:
+    text: SpaceX 擬投逾 740 億美元於 Texas／Arizona supercompute 設施；Starbase 約 240 億、Arizona 約 500 億。這是公司聲明，非已實際支出。
+    style: $body
+    fontSize: 11.4
+    color: $ink
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: true
+- elementId: n2
+  elementType: text
+  bounds:
+  - 608
+  - 287
+  - 304
+  - 59
+  content:
+    text: 投資計畫不是 Bloom 訂單；也不是 SOFC 設備收入。
+    style: $body
+    fontSize: 11.2
+    color: $copper
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: true
+- elementId: r2
+  elementType: line
+  bounds:
+  - 48
+  - 356
+  - 864
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 0.65
+    color: $line
+- elementId: column-can
+  elementType: text
+  bounds:
+  - 244
+  - 369
+  - 326
+  - 18
+  content:
+    text: 可支持的陳述
+    style: $body
+    fontSize: 9.5
+    color: $teal
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: column-not
+  elementType: text
+  bounds:
+  - 608
+  - 369
+  - 304
+  - 18
+  content:
+    text: 不可延伸的結論
+    style: $body
+    fontSize: 9.5
+    color: $copper
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: can-list
+  elementType: text
+  bounds:
+  - 244
+  - 395
+  - 326
+  - 70
+  content:
+    text: |
+      <p style="margin-top:4px">• SpaceX 已上市，有 SEC 文件</p>
+      <p style="margin-top:4px">• FCC 授權了 Starmind 星座軌道權</p>
+      <p style="margin-top:4px">• 公開宣布 Texas／Arizona 投資計畫</p>
+    style: $body
+    fontSize: 11
+    color: $ink
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: true
+- elementId: not-list
+  elementType: text
+  bounds:
+  - 608
+  - 395
+  - 304
+  - 70
+  content:
+    text: |
+      <p style="margin-top:4px">• 上市 = 交易已確認</p>
+      <p style="margin-top:4px">• 衛星數量可推導地面用電</p>
+      <p style="margin-top:4px">• 投資總額 = Bloom 訂單金額</p>
+    style: $body
+    fontSize: 11
+    color: $ink
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: true
+- elementId: r3
+  elementType: line
+  bounds:
+  - 48
+  - 478
+  - 864
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 0.65
+    color: $line

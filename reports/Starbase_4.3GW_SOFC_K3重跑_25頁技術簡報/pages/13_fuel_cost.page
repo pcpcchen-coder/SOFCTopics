@@ -1,0 +1,195 @@
+pageType: content
+background:
+  type: solid
+  color: $bg
+elements:
+- elementId: section
+  elementType: text
+  bounds: [48, 18, 540, 18]
+  content:
+    text: ECONOMICS / FUEL SENSITIVITY
+    style: $body
+    fontSize: 10
+    color: $muted
+    bold: true
+    align: [left, top]
+    lineHeight: 1.22
+    wrap: false
+- elementId: evidence
+  elementType: text
+  bounds: [622, 18, 290, 18]
+  content:
+    text: 證據層級｜研究情境
+    style: $body
+    fontSize: 9.5
+    color: $teal2
+    bold: true
+    align: [right, top]
+    lineHeight: 1.22
+    wrap: false
+- elementId: head-rule
+  elementType: line
+  bounds: [48, 42, 864, 1]
+  viewBox: [100, 100]
+  points: "0,0 100,0"
+  curve: sharp
+  arrow: [null, null]
+  border: {style: solid, width: 0.8, color: $line}
+- elementId: title
+  elementType: text
+  bounds: [48, 52, 864, 36]
+  content:
+    text: 同 HHV 邊界：氣價 3.5 美元時 Bloom 燃料費低於 NGCC 車隊
+    style: $title
+    fontSize: 21
+    color: $ink
+    bold: true
+    align: [left, top]
+    lineHeight: 1.06
+    wrap: false
+- elementId: foot-rule
+  elementType: line
+  bounds: [48, 491, 864, 1]
+  viewBox: [100, 100]
+  points: "0,0 100,0"
+  curve: sharp
+  arrow: [null, null]
+  border: {style: solid, width: 0.7, color: $line}
+- elementId: source
+  elementType: text
+  bounds: [48, 498, 820, 27]
+  content:
+    text: |
+      同 HHV 邊界：<a href="https://www.bloomenergy.com/wp-content/uploads/bloom-energy-server-datasheet-feb-2026.pdf">Bloom 型錄</a>；<a href="https://www.eia.gov/electricity/annual/html/epa_08_02.html">EIA 2025 NGCC heat rate</a>；<a href="https://www.eia.gov/outlooks/steo/report/natgas.php">EIA STEO 天然氣展望</a>；<a href="https://www.eia.gov/todayinenergy/detail.php?id=66984">EIA Today in Energy</a>。公式 Fuel $/MWh = heat rate × gas $/MMBtu ÷ 1,000。查證 2026-12-03。
+    style: $body
+    fontSize: 8.2
+    color: $muted
+    align: [left, top]
+    lineHeight: 1.12
+    wrap: true
+- elementId: page-num
+  elementType: text
+  bounds: [884, 500, 28, 16]
+  content:
+    text: "13"
+    style: $body
+    fontSize: 10
+    color: $muted
+    bold: true
+    align: [right, top]
+    lineHeight: 1.22
+    wrap: false
+- elementId: fuel-curve
+  elementType: image
+  bounds: [26, 128, 452, 305]
+  src: media/fig03_燃料成本曲線.png
+  fit: {mode: contain}
+- elementId: fuel-div
+  elementType: line
+  bounds: [502, 126, 1, 316]
+  viewBox: [100, 100]
+  points: "0,0 0,100"
+  curve: sharp
+  arrow: [null, null]
+  border: {style: solid, width: 1, color: $line}
+- elementId: cost-table-title
+  elementType: text
+  bounds: [528, 126, 384, 22]
+  content:
+    text: 純燃料成本｜美元/MWh
+    style: $body
+    fontSize: 12
+    color: $teal
+    bold: true
+    align: [left, top]
+    lineHeight: 1.22
+    wrap: false
+- elementId: fuel-cost-table
+  elementType: table
+  bounds: [528, 157, 384, 139]
+  columnWidths: [0.31, 0.43, 0.26]
+  rowHeights: [0.25, 0.25, 0.25, 0.25]
+  rows:
+  - - text: 氣價 $/MMBtu
+      fontSize: 10.6
+    - text: Bloom 5,811–7,127
+      fontSize: 10.6
+    - text: NGCC 7,535
+      fontSize: 10.6
+  - - text: "3.52｜2025 年均"
+      fontSize: 10.2
+      align: [left, middle]
+    - text: 20.45–25.09
+      fontSize: 10.2
+      align: [right, middle]
+    - text: "26.52"
+      fontSize: 10.2
+      align: [right, middle]
+  - - text: "4.00｜情境"
+      fontSize: 10.2
+      align: [left, middle]
+    - text: 23.24–28.51
+      fontSize: 10.2
+      align: [right, middle]
+    - text: "30.14"
+      fontSize: 10.2
+      align: [right, middle]
+  - - text: "8.00｜情境"
+      fontSize: 10.2
+      align: [left, middle]
+    - text: 46.49–57.02
+      fontSize: 10.2
+      align: [right, middle]
+    - text: "60.28"
+      fontSize: 10.2
+      align: [right, middle]
+  style: $default
+- elementId: price-update-title
+  elementType: text
+  bounds: [528, 312, 384, 20]
+  content:
+    text: 2026 氣價更新
+    style: $body
+    fontSize: 11.5
+    color: $copper
+    bold: true
+    align: [left, top]
+    lineHeight: 1.22
+    wrap: false
+- elementId: price-update
+  elementType: text
+  bounds: [528, 340, 384, 70]
+  content:
+    text: |
+      <p>EIA 2026 全年預測 <strong>$3.37</strong></p>
+      <p>YTD 實際約 <strong>$3.08</strong></p>
+      <p>1 月風暴曾達 <strong>$7.72</strong>——保留 8 美元壓力情境</p>
+    style: $body
+    fontSize: 10.8
+    color: $ink
+    align: [left, top]
+    lineHeight: 1.35
+    wrap: true
+- elementId: cost-caveat
+  elementType: text
+  bounds: [528, 424, 384, 30]
+  content:
+    text: 燃料成本 ≠ LCOE，未含 CAPEX/O&M/堆更換/輸氣/碳成本。
+    style: $body
+    fontSize: 10.2
+    color: $copper
+    bold: true
+    align: [left, top]
+    lineHeight: 1.22
+    wrap: true
+- elementId: price-range
+  elementType: text
+  bounds: [26, 452, 452, 24]
+  content:
+    text: EIA 2025 Henry Hub：年均 3.52；日價 2.65–9.86 美元/MMBtu。
+    style: $body
+    fontSize: 9.8
+    color: $muted
+    align: [left, top]
+    lineHeight: 1.22
+    wrap: false

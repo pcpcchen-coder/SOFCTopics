@@ -1,0 +1,392 @@
+pageType: content
+background:
+  type: solid
+  color: $bg
+elements:
+- elementId: section
+  elementType: text
+  bounds:
+  - 48
+  - 18
+  - 540
+  - 18
+  content:
+    text: STARBASE / 設備差異
+    style: $body
+    fontSize: 10
+    color: $muted
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: evidence
+  elementType: text
+  bounds:
+  - 622
+  - 18
+  - 290
+  - 18
+  content:
+    text: 證據層級｜已核實＋媒體報導
+    style: $body
+    fontSize: 9.5
+    color: $teal2
+    bold: true
+    align:
+    - right
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: head-rule
+  elementType: line
+  bounds:
+  - 48
+  - 42
+  - 864
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 0.8
+    color: $line
+- elementId: title
+  elementType: text
+  bounds:
+  - 48
+  - 52
+  - 864
+  - 48
+  content:
+    text: 35 部渦輪還是 43 部發電機？保留差異，等待 TCEQ 原文
+    style: $title
+    fontSize: 24
+    color: $ink
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.06
+    wrap: true
+- elementId: foot-rule
+  elementType: line
+  bounds:
+  - 48
+  - 491
+  - 864
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 0.7
+    color: $line
+- elementId: source
+  elementType: text
+  bounds:
+  - 48
+  - 498
+  - 820
+  - 27
+  content:
+    text: |
+      原始來源：<a href="https://www.politico.com/news/2026/11/17/texas-issues-air-permit-for-massive-spacex-data-center-01170758">POLITICO（2026-11-17）</a>；<a href="https://www.powermag.com/spacex-seeks-texas-air-permit-for-fuel-cells-to-power-planned-starbase-supercomputing-center/">POWER Magazine</a>；<a href="https://gatewaytomars.com/news.html">Gateway to Mars（2026-11-27）</a>。查證 2026-12-03。
+    style: $body
+    fontSize: 8.2
+    color: $muted
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.12
+    wrap: true
+- elementId: page-num
+  elementType: text
+  bounds:
+  - 884
+  - 500
+  - 28
+  - 16
+  content:
+    text: '06'
+    style: $body
+    fontSize: 10
+    color: $muted
+    bold: true
+    align:
+    - right
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: left-source-label
+  elementType: text
+  bounds:
+  - 48
+  - 125
+  - 380
+  - 20
+  content:
+    text: POLITICO｜已核實－媒體
+    style: $body
+    fontSize: 11
+    color: $teal
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: left-number
+  elementType: text
+  bounds:
+  - 48
+  - 157
+  - 380
+  - 54
+  content:
+    text: 35 部
+    style: $body
+    fontSize: 36
+    color: $teal
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: left-unit
+  elementType: text
+  bounds:
+  - 48
+  - 214
+  - 380
+  - 30
+  content:
+    text: natural gas turbines｜合計 750 MW
+    style: $body
+    fontSize: 15
+    color: $ink
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: left-note
+  elementType: text
+  bounds:
+  - 48
+  - 256
+  - 410
+  - 62
+  content:
+    text: POLITICO 引述 FracTracker Alliance 取得的許可文件；TCEQ 發言人 Laura Lopez 確認 2026-11-16 核發。這是燃氣渦輪審查線，與 4.3 GW SOFC（186012）不同設備線。
+    style: $body
+    fontSize: 12
+    color: $muted
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: true
+- elementId: left-rule
+  elementType: line
+  bounds:
+  - 48
+  - 335
+  - 410
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 2
+    color: $teal
+- elementId: right-source-label
+  elementType: text
+  bounds:
+  - 510
+  - 125
+  - 402
+  - 20
+  content:
+    text: POWER / Gateway to Mars｜媒體報導
+    style: $body
+    fontSize: 11
+    color: $copper
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: right-number
+  elementType: text
+  bounds:
+  - 510
+  - 157
+  - 402
+  - 54
+  content:
+    text: 43 部
+    style: $body
+    fontSize: 36
+    color: $copper
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: right-unit
+  elementType: text
+  bounds:
+  - 510
+  - 214
+  - 402
+  - 30
+  content:
+    text: generators｜許可編號 185303
+    style: $body
+    fontSize: 15
+    color: $ink
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: right-note
+  elementType: text
+  bounds:
+  - 510
+  - 256
+  - 402
+  - 62
+  content:
+    text: Gateway to Mars 報導 TCEQ 於 2026-09-17 authorized 185303 為 43 natural gas generators；POWER 另指該許可與 186012 位於同一 site record。沒有原始文件可確認 generator 的設備邊界。
+    style: $body
+    fontSize: 12
+    color: $muted
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: true
+- elementId: right-rule
+  elementType: line
+  bounds:
+  - 510
+  - 335
+  - 402
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 2
+    color: $copper
+- elementId: center-div
+  elementType: line
+  bounds:
+  - 482
+  - 128
+  - 1
+  - 216
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 0,100
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 1
+    color: $line
+- elementId: conclusion-title
+  elementType: text
+  bounds:
+  - 48
+  - 365
+  - 180
+  - 22
+  content:
+    text: 結論
+    style: $body
+    fontSize: 12
+    color: $ink
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: conclusion-body
+  elementType: text
+  bounds:
+  - 244
+  - 359
+  - 668
+  - 83
+  content:
+    text: |
+      <p style="margin-top:4px">• 無 TCEQ 原始文件可調和 35 與 43 的差異；本簡報並列不選邊</p>
+      <p style="margin-top:4px">• 兩者都屬 750 MW 燃氣線，與 4.3 GW SOFC（186012）是不同設備線</p>
+      <p style="margin-top:4px">• 許可全文、申請附件與 source 清單公開前，不得補一個「正確答案」</p>
+    style: $body
+    fontSize: 11.5
+    color: $ink
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: true
+- elementId: bottom-note
+  elementType: text
+  bounds:
+  - 48
+  - 455
+  - 864
+  - 20
+  content:
+    text: 正確措辭：「公開報導存在 35／43 的未調和差異」；不得靜默選一個數字當定案。
+    style: $body
+    fontSize: 11.5
+    color: $copper
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false

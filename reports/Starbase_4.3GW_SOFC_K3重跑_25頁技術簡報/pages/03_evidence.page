@@ -1,0 +1,296 @@
+pageType: content
+background:
+  type: solid
+  color: $bg
+elements:
+- elementId: section
+  elementType: text
+  bounds: [48, 18, 540, 18]
+  content:
+    text: EVIDENCE / 邊界與限制
+    style: $body
+    fontSize: 10
+    color: $muted
+    bold: true
+    align: [left, top]
+    lineHeight: 1.22
+    wrap: false
+- elementId: evidence
+  elementType: text
+  bounds: [622, 18, 290, 18]
+  content:
+    text: "證據層級｜方法說明"
+    style: $body
+    fontSize: 9.5
+    color: $teal2
+    bold: true
+    align: [right, top]
+    lineHeight: 1.22
+    wrap: false
+- elementId: head-rule
+  elementType: line
+  bounds: [48, 42, 864, 1]
+  viewBox: [100, 100]
+  points: "0,0 100,0"
+  curve: sharp
+  arrow: [null, null]
+  border:
+    style: solid
+    width: 0.8
+    color: $line
+- elementId: title
+  elementType: text
+  bounds: [48, 52, 864, 48]
+  content:
+    text: "證據先分層，再談市場：六種標籤與六級容量不可混用"
+    style: $title
+    fontSize: 24
+    color: $ink
+    bold: true
+    align: [left, top]
+    lineHeight: 1.06
+    wrap: true
+- elementId: foot-rule
+  elementType: line
+  bounds: [48, 491, 864, 1]
+  viewBox: [100, 100]
+  points: "0,0 100,0"
+  curve: sharp
+  arrow: [null, null]
+  border:
+    style: solid
+    width: 0.7
+    color: $line
+- elementId: source
+  elementType: text
+  bounds: [48, 498, 820, 27]
+  content:
+    text: |
+      <p>本簡報每頁右上標示證據層級，來源連結在頁尾。原始文件：<a href="https://cdn.prod.website-files.com/67fcab04e05680343de9ea4e/6aee00848f7bbe0cdee604da_6aee005cf2854ef8fc7713ed_Public_Hearing_Notice_Tax_Abatement_Dec9_2026.pdf">City 公聽會通知</a>、<a href="https://news.bloomberglaw.com/texas-brief/spacex-to-use-bloom-energy-systems-at-huge-texas-data-center-1">Bloomberg Law</a>、<a href="https://www.powermag.com/spacex-seeks-texas-air-permit-for-fuel-cells-to-power-planned-starbase-supercomputing-center/">POWER</a>。</p>
+    style: $body
+    fontSize: 8.2
+    color: $muted
+    bold: false
+    align: [left, top]
+    lineHeight: 1.12
+    wrap: true
+- elementId: page-num
+  elementType: text
+  bounds: [884, 500, 28, 16]
+  content:
+    text: "03"
+    style: $body
+    fontSize: 10
+    color: $muted
+    bold: true
+    align: [right, top]
+    lineHeight: 1.22
+    wrap: false
+- elementId: ev-table-label
+  elementType: text
+  bounds: [48, 118, 300, 18]
+  content:
+    text: "六標籤證據層級"
+    style: $body
+    fontSize: 11
+    color: $teal
+    bold: true
+    align: [left, top]
+    lineHeight: 1.22
+    wrap: false
+- elementId: ev-table
+  elementType: table
+  bounds: [48, 140, 420, 168]
+  columnWidths: [0.22, 0.40, 0.38]
+  rowHeights: [0.142857, 0.142857, 0.142857, 0.142857, 0.142857, 0.142857, 0.142858]
+  rows:
+  - - text: "標籤"
+      fontSize: 10.5
+      bold: true
+    - text: "定義"
+      fontSize: 10.5
+      bold: true
+    - text: "使用規則"
+      fontSize: 10.5
+      bold: true
+  - - text: "已核實"
+      fontSize: 10
+      color: $teal
+      bold: true
+    - text: "政府、SEC、FCC、地方通知等原始文件"
+      fontSize: 10
+    - text: "只陳述文件實際內容"
+      fontSize: 10
+  - - text: "供應商聲明"
+      fontSize: 10
+      color: $teal2
+      bold: true
+    - text: "型錄、白皮書、共同公告、高管發言"
+      fontSize: 10
+    - text: "性能須場址驗收，容量非承諾"
+      fontSize: 10
+  - - text: "媒體報導"
+      fontSize: 10
+      color: $gold
+      bold: true
+    - text: "記者透過 public records request 取得"
+      fontSize: 10
+    - text: "須交叉核實，不可單獨當事實"
+      fontSize: 10
+  - - text: "跨域類推"
+      fontSize: 10
+      color: $copper
+      bold: true
+    - text: "其他市場或工程方法遷移"
+      fontSize: 10
+    - text: "不可直接承諾結果"
+      fontSize: 10
+  - - text: "研究情境"
+      fontSize: 10
+      color: $ink
+      bold: true
+    - text: "明列輸入的換算、風險與 go/no-go"
+      fontSize: 10
+    - text: "不是業主預測"
+      fontSize: 10
+  - - text: "傳聞"
+      fontSize: 10
+      color: $muted
+      bold: true
+    - text: "社交媒體發言、市場傳言、分析師推測"
+      fontSize: 10
+    - text: "僅供參考，須等原始文件確認"
+      fontSize: 10
+  style: "$default"
+- elementId: cap-table-label
+  elementType: text
+  bounds: [496, 118, 300, 18]
+  content:
+    text: "六級容量成熟度"
+    style: $body
+    fontSize: 11
+    color: $copper
+    bold: true
+    align: [left, top]
+    lineHeight: 1.22
+    wrap: false
+- elementId: cap-table
+  elementType: table
+  bounds: [496, 140, 416, 168]
+  columnWidths: [0.20, 0.40, 0.40]
+  rowHeights: [0.142857, 0.142857, 0.142857, 0.142857, 0.142857, 0.142857, 0.142858]
+  rows:
+  - - text: "等級"
+      fontSize: 10.5
+      bold: true
+    - text: "定義"
+      fontSize: 10.5
+      bold: true
+    - text: "不可改寫成"
+      fontSize: 10.5
+      bold: true
+  - - text: "申請"
+      fontSize: 10
+      color: $copper
+      bold: true
+    - text: "已向監管機關提交許可申請"
+      fontSize: 10
+    - text: "已核准、已下單、已商轉"
+      fontSize: 10
+  - - text: "框架"
+      fontSize: 10
+      color: $copper
+      bold: true
+    - text: "簽署 MSA 或 LOI，上限未落實"
+      fontSize: 10
+    - text: "全部容量已簽約"
+      fontSize: 10
+  - - text: "合約"
+      fontSize: 10
+      color: $teal2
+      bold: true
+    - text: "具法律約束力的採購或 PPA"
+      fontSize: 10
+    - text: "已交付、已驗收"
+      fontSize: 10
+  - - text: "施工"
+      fontSize: 10
+      color: $teal2
+      bold: true
+    - text: "設備進場、土木或機電進行中"
+      fontSize: 10
+    - text: "已併網或已商轉"
+      fontSize: 10
+  - - text: "初期出貨"
+      fontSize: 10
+      color: $teal
+      bold: true
+    - text: "部分機組運轉，未達全容量"
+      fontSize: 10
+    - text: "全容量已達成"
+      fontSize: 10
+  - - text: "全容量商轉"
+      fontSize: 10
+      color: $teal
+      bold: true
+    - text: "所有機組驗收通過、穩定運轉"
+      fontSize: 10
+    - text: "更大規模已確定"
+      fontSize: 10
+  style: "$default"
+- elementId: note-text
+  elementType: text
+  bounds: [48, 330, 864, 24]
+  content:
+    text: |
+      <p><span style="color:$muted;">本簡報每頁右上標示證據層級，來源連結在頁尾。</span></p>
+    style: $body
+    fontSize: 11
+    color: $ink
+    bold: false
+    align: [left, top]
+    lineHeight: 1.22
+    wrap: false
+- elementId: example-box-bg
+  elementType: shape
+  bounds: [48, 370, 864, 100]
+  shapeName: rect
+  fill: {type: solid, color: "#F4F7F5"}
+- elementId: example-box-bar
+  elementType: line
+  bounds: [48, 370, 1, 100]
+  viewBox: [100, 100]
+  points: "0,0 0,100"
+  curve: sharp
+  arrow: [null, null]
+  border:
+    style: solid
+    width: 3
+    color: $teal
+- elementId: example-title
+  elementType: text
+  bounds: [62, 376, 400, 20]
+  content:
+    text: "應用範例：Starbase 4.3 GW 的證據與成熟度對應"
+    style: $body
+    fontSize: 11.5
+    color: $teal
+    bold: true
+    align: [left, top]
+    lineHeight: 1.2
+    wrap: false
+- elementId: example-text
+  elementType: text
+  bounds: [62, 400, 830, 60]
+  content:
+    text: |
+      <p><span style="color:$teal;"><strong>已核實</strong></span>　TCEQ 於 2026-11-16 核發 35 部天然氣渦輪 / ~750 MW 許可（POLITICO 確認）｜<span style="color:$copper;"><strong>申請</strong></span></p>
+      <p><span style="color:$gold;"><strong>媒體報導</strong></span>　4.3 GW Bloom 燃料電池申請（Bloomberg Law 透過 public records request）｜<span style="color:$copper;"><strong>申請</strong></span></p>
+      <p><span style="color:$muted;"><strong>傳聞</strong></span>　Musk 12-01 稱 Starbase 或達 8–10 GW（MLQ.ai / Benzinga）｜尚未對應任何成熟度等級</p>
+    style: $body
+    fontSize: 10.5
+    color: $ink
+    bold: false
+    align: [left, top]
+    lineHeight: 1.35
+    wrap: true

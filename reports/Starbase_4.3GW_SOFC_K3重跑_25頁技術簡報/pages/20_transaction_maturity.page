@@ -1,0 +1,476 @@
+pageType: content
+background:
+  type: solid
+  color: $bg
+elements:
+- elementId: section
+  elementType: text
+  bounds:
+  - 48
+  - 18
+  - 540
+  - 18
+  content:
+    text: MARKET / TRANSACTION MATURITY
+    style: $body
+    fontSize: 10
+    color: $muted
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: evidence
+  elementType: text
+  bounds:
+  - 622
+  - 18
+  - 290
+  - 18
+  content:
+    text: 證據層級｜已核實＋供應商聲明
+    style: $body
+    fontSize: 9.5
+    color: $teal2
+    bold: true
+    align:
+    - right
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: head-rule
+  elementType: line
+  bounds:
+  - 48
+  - 42
+  - 864
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 0.8
+    color: $line
+- elementId: title
+  elementType: text
+  bounds:
+  - 48
+  - 52
+  - 864
+  - 48
+  content:
+    text: 證據鏈右移，但全容量商轉的 GW 級 SOFC 資料中心仍不存在
+    style: $title
+    fontSize: 24
+    color: $ink
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.06
+    wrap: true
+- elementId: foot-rule
+  elementType: line
+  bounds:
+  - 48
+  - 491
+  - 864
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 0.7
+    color: $line
+- elementId: source
+  elementType: text
+  bounds:
+  - 48
+  - 498
+  - 820
+  - 27
+  content:
+    text: 成熟度來源：<a href="https://investor.bloomenergy.com/press-releases/press-release-details/2025/Bloom-Energy-Expands-Data-Center-Power-Agreement-with-Equinix-Surpassing-100MW/default.aspx">Equinix</a>、<a href="https://investor.bloomenergy.com/press-releases/press-release-details/2026/Bloom-Energy-and-Oracle-Expand-Strategic-Partnership-to-Deploy-up-to-2-8-GW-to-Accelerate-AI-Infrastructure-Build-Out/default.aspx">Oracle</a>、<a href="https://www.aep.com/news/stories/view/12314/aep-advances-innovative-energy-solution-for-google-with-702mw-of-bloom-fuel-cells/">AEP／Google</a>、<a href="https://www.nttdata.com/en-us/news/2026/ntt-data-announces-agreement-with-bloom-energy">NTT DATA</a>、<a href="https://investor.bloomenergy.com/press-releases/press-release-details/2026/Brookfield-and-Bloom-Energy-Expand-AI-Infrastructure-Partnership-to-25-Billion-Fivefold-Increase-to-Build-and-Finance-Rapid-Power-for-AI-Infrastructure/default.aspx">Brookfield</a>。金額與容量不可跨欄相加。查證 2026-12-03。
+    style: $body
+    fontSize: 8.2
+    color: $muted
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.12
+    wrap: true
+- elementId: page-num
+  elementType: text
+  bounds:
+  - 884
+  - 500
+  - 28
+  - 16
+  content:
+    text: '20'
+    style: $body
+    fontSize: 10
+    color: $muted
+    bold: true
+    align:
+    - right
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: maturity-chart
+  elementType: image
+  bounds:
+  - 26
+  - 127
+  - 440
+  - 294
+  src: media/fig05_交易成熟度.png
+  fit:
+    mode: contain
+- elementId: maturity-div
+  elementType: line
+  bounds:
+  - 488
+  - 126
+  - 1
+  - 294
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 0,100
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 1
+    color: $line
+- elementId: step1-label
+  elementType: text
+  bounds:
+  - 512
+  - 126
+  - 120
+  - 18
+  content:
+    text: 已運轉
+    style: $body
+    fontSize: 11
+    color: $teal
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: step1-body
+  elementType: text
+  bounds:
+  - 640
+  - 126
+  - 272
+  - 18
+  content:
+    text: Equinix 約 75 MW
+    style: $body
+    fontSize: 10.5
+    color: $ink
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: step1-rule
+  elementType: line
+  bounds:
+  - 512
+  - 152
+  - 400
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 0.7
+    color: $line
+- elementId: step2-label
+  elementType: text
+  bounds:
+  - 512
+  - 162
+  - 120
+  - 18
+  content:
+    text: 施工／部署
+    style: $body
+    fontSize: 11
+    color: $teal
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: step2-body
+  elementType: text
+  bounds:
+  - 640
+  - 162
+  - 272
+  - 30
+  content:
+    text: Oracle initial 1.2 GW、Nebius 328 MW
+    style: $body
+    fontSize: 10.5
+    color: $ink
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: true
+- elementId: step2-rule
+  elementType: line
+  bounds:
+  - 512
+  - 200
+  - 400
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 0.7
+    color: $line
+- elementId: step3-label
+  elementType: text
+  bounds:
+  - 512
+  - 210
+  - 120
+  - 18
+  content:
+    text: 已簽
+    style: $body
+    fontSize: 11
+    color: $teal
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: step3-body
+  elementType: text
+  bounds:
+  - 640
+  - 210
+  - 272
+  - 30
+  content:
+    text: AEP 702 MW PPA、NTT DATA 900 MW、MiTAC 約 250 MW
+    style: $body
+    fontSize: 10.5
+    color: $ink
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: true
+- elementId: step3-rule
+  elementType: line
+  bounds:
+  - 512
+  - 248
+  - 400
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 0.7
+    color: $line
+- elementId: step4-label
+  elementType: text
+  bounds:
+  - 512
+  - 258
+  - 120
+  - 18
+  content:
+    text: 框架
+    style: $body
+    fontSize: 11
+    color: $copper
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: step4-body
+  elementType: text
+  bounds:
+  - 640
+  - 258
+  - 272
+  - 30
+  content:
+    text: Oracle up to 2.8 GW、Brookfield $25B
+    style: $body
+    fontSize: 10.5
+    color: $ink
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: true
+- elementId: step4-rule
+  elementType: line
+  bounds:
+  - 512
+  - 296
+  - 400
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 0.7
+    color: $line
+- elementId: step5-label
+  elementType: text
+  bounds:
+  - 512
+  - 306
+  - 120
+  - 18
+  content:
+    text: 申請
+    style: $body
+    fontSize: 11
+    color: $copper
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: step5-body
+  elementType: text
+  bounds:
+  - 640
+  - 306
+  - 272
+  - 18
+  content:
+    text: Starbase 4.3 GW（TCEQ 許可申請）
+    style: $body
+    fontSize: 10.5
+    color: $ink
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: maturity-mid-rule
+  elementType: line
+  bounds:
+  - 512
+  - 340
+  - 400
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 0.8
+    color: $line
+- elementId: maturity-warning
+  elementType: text
+  bounds:
+  - 512
+  - 354
+  - 400
+  - 65
+  content:
+    text: |
+      <p style="margin-top:4px">• 「up to」不是承諾購買</p>
+      <p style="margin-top:4px">• 「申請」不是供應商訂單</p>
+      <p style="margin-top:4px">• 「融資框架」不是設備收入（查證 2026-12-03）</p>
+    style: $body
+    fontSize: 10.8
+    color: $copper
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: true
+- elementId: maturity-bottom
+  elementType: text
+  bounds:
+  - 26
+  - 451
+  - 886
+  - 24
+  content:
+    text: 決策含義：市場採用趨勢成立，但供應商收入、製造需求與實際機群運轉，必須等合約、交付、驗收與 COD 證據逐層確認。
+    style: $body
+    fontSize: 10.8
+    color: $copper
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false

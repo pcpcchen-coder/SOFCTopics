@@ -1,0 +1,189 @@
+pageType: content
+background:
+  type: solid
+  color: $bg
+elements:
+- elementId: section
+  elementType: text
+  bounds: [48, 18, 540, 18]
+  content:
+    text: STARBASE / 許可・稅務・需求
+    style: $body
+    fontSize: 10
+    color: $muted
+    bold: true
+    align: [left, top]
+    lineHeight: 1.22
+    wrap: false
+- elementId: evidence
+  elementType: text
+  bounds: [622, 18, 290, 18]
+  content:
+    text: "證據層級｜已核實事實"
+    style: $body
+    fontSize: 9.5
+    color: $teal
+    bold: true
+    align: [right, top]
+    lineHeight: 1.22
+    wrap: false
+- elementId: head-rule
+  elementType: line
+  bounds: [48, 42, 864, 1]
+  viewBox: [100, 100]
+  points: "0,0 100,0"
+  curve: sharp
+  arrow: [null, null]
+  border:
+    style: solid
+    width: 0.8
+    color: $line
+- elementId: title
+  elementType: text
+  bounds: [48, 52, 864, 48]
+  content:
+    text: "三條線各自前進：燃氣已核發、SOFC 仍申請、City 公聽會未舉行"
+    style: $title
+    fontSize: 24
+    color: $ink
+    bold: true
+    align: [left, top]
+    lineHeight: 1.06
+    wrap: true
+- elementId: foot-rule
+  elementType: line
+  bounds: [48, 491, 864, 1]
+  viewBox: [100, 100]
+  points: "0,0 100,0"
+  curve: sharp
+  arrow: [null, null]
+  border:
+    style: solid
+    width: 0.7
+    color: $line
+- elementId: source
+  elementType: text
+  bounds: [48, 498, 820, 27]
+  content:
+    text: |
+      <p>來源：<a href="https://www.politico.com/news/2026/11/17/texas-issues-air-permit-for-massive-spacex-data-center-01170758">POLITICO</a>、<a href="https://riograndeguardian.com/stories/commissioners-court-urged-to-reject-spacex-tax-abatement-for-data-center-project,91074">Rio Grande Guardian</a>、<a href="https://cdn.prod.website-files.com/67fcab04e05680343de9ea4e/6aee00848f7bbe0cdee604da_6aee005cf2854ef8fc7713ed_Public_Hearing_Notice_Tax_Abatement_Dec9_2026.pdf">City PDF</a>、<a href="https://www.powermag.com/spacex-seeks-texas-air-permit-for-fuel-cells-to-power-planned-starbase-supercomputing-center/">POWER</a>。</p>
+    style: $body
+    fontSize: 8.2
+    color: $muted
+    bold: false
+    align: [left, top]
+    lineHeight: 1.12
+    wrap: true
+- elementId: page-num
+  elementType: text
+  bounds: [884, 500, 28, 16]
+  content:
+    text: "05"
+    style: $body
+    fontSize: 10
+    color: $muted
+    bold: true
+    align: [right, top]
+    lineHeight: 1.22
+    wrap: false
+- elementId: process-lines
+  elementType: table
+  bounds: [48, 118, 864, 275]
+  columnWidths: [0.22, 0.28, 0.25, 0.25]
+  rowHeights: [0.14, 0.215, 0.215, 0.215, 0.215]
+  rows:
+  - - text: "程序線"
+      fontSize: 10.5
+      bold: true
+    - text: "已見證據"
+      fontSize: 10.5
+      bold: true
+    - text: "目前能說"
+      fontSize: 10.5
+      bold: true
+    - text: "仍不能說"
+      fontSize: 10.5
+      bold: true
+  - - text: "TCEQ｜4.3 GW SOFC"
+      fontSize: 10.1
+      color: $copper
+      bold: true
+    - text: "2026-11-13 申請；編號 186012；POWER 查得 pending"
+      fontSize: 10.1
+    - text: "有空氣新源許可申請流程"
+      fontSize: 10.1
+    - text: "已核准、已下單、已有時程"
+      fontSize: 10.1
+  - - text: "TCEQ｜750 MW 燃氣"
+      fontSize: 10.1
+      color: $teal
+      bold: true
+    - text: "2026-11-16 核發；POLITICO 35 turbines vs POWER 43 generators 並列"
+      fontSize: 10.1
+    - text: "已有燃氣渦輪空氣許可"
+      fontSize: 10.1
+    - text: "與 SOFC 最終互斥或全部疊加"
+      fontSize: 10.1
+  - - text: "City｜稅務公聽會"
+      fontSize: 10.1
+      color: $teal2
+      bold: true
+    - text: "2026-12-09 19:00；444 acres；初期約 240 億美元"
+      fontSize: 10.1
+    - text: "市層級稅務程序與園區敘事"
+      fontSize: 10.1
+    - text: "Bloom 或 fuel cell 被 City 原文點名"
+      fontSize: 10.1
+  - - text: "County｜稅務程序"
+      fontSize: 10.1
+      color: $gold
+      bold: true
+    - text: "2026-11-17 以 3–2 不推進郡層級公聽會"
+      fontSize: 10.1
+    - text: "郡與市程序獨立"
+      fontSize: 10.1
+    - text: "City 公聽會已取消"
+      fontSize: 10.1
+  style: "$default"
+- elementId: city-note-bg
+  elementType: shape
+  bounds: [48, 406, 864, 38]
+  shapeName: rect
+  fill: {type: solid, color: $paleCopper}
+- elementId: city-note-bar
+  elementType: line
+  bounds: [48, 406, 1, 38]
+  viewBox: [100, 100]
+  points: "0,0 0,100"
+  curve: sharp
+  arrow: [null, null]
+  border:
+    style: solid
+    width: 3
+    color: $copper
+- elementId: city-note-text
+  elementType: text
+  bounds: [62, 412, 836, 28]
+  content:
+    text: |
+      <p><strong>City 原文僅寫</strong>「gas-fired power plant and super-compute facility」——未提及 Bloom Energy、燃料電池或 4.3 GW。240 億美元是整體園區初期資本投資，不是 Bloom 訂單。</p>
+    style: $body
+    fontSize: 11
+    color: $ink
+    bold: false
+    align: [left, top]
+    lineHeight: 1.25
+    wrap: true
+- elementId: process-note
+  elementType: text
+  bounds: [48, 456, 864, 24]
+  content:
+    text: |
+      <p><strong>工程含義</strong>　專案成熟度必須以「許可全文 → 商業合約 → 交付／施工 → 驗收／商轉」逐項更新，不能由新聞熱度跳級。</p>
+    style: $body
+    fontSize: 12.5
+    color: $copper
+    bold: false
+    align: [left, top]
+    lineHeight: 1.22
+    wrap: true

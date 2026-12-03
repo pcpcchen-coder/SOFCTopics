@@ -1,0 +1,267 @@
+pageType: content
+background:
+  type: solid
+  color: $bg
+elements:
+- elementId: section
+  elementType: text
+  bounds:
+  - 48
+  - 18
+  - 540
+  - 18
+  content:
+    text: MARKET DRIVER / DEMAND QUANTIFICATION
+    style: $body
+    fontSize: 10
+    color: $muted
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: evidence
+  elementType: text
+  bounds:
+  - 622
+  - 18
+  - 290
+  - 18
+  content:
+    text: 證據層級｜已核實（多源區間）
+    style: $body
+    fontSize: 9.5
+    color: $teal
+    bold: true
+    align:
+    - right
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: head-rule
+  elementType: line
+  bounds:
+  - 48
+  - 42
+  - 864
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 0.8
+    color: $line
+- elementId: title
+  elementType: text
+  bounds:
+  - 48
+  - 52
+  - 864
+  - 48
+  content:
+    text: 資料中心負載：2030 年 600–650 TWh 級的共識區間
+    style: $title
+    fontSize: 24
+    color: $ink
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.06
+    wrap: true
+- elementId: foot-rule
+  elementType: line
+  bounds:
+  - 48
+  - 491
+  - 864
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 0.7
+    color: $line
+- elementId: source
+  elementType: text
+  bounds:
+  - 48
+  - 498
+  - 820
+  - 27
+  content:
+    text: |
+      來源：<a href="https://www.energy.gov/documents/united-states-data-center-energy-usage-report-2025-update">LBNL/DOE 2025 Update</a>；<a href="https://powering-intelligence.epri.com/executive-summary.html">EPRI Powering Intelligence</a>；<a href="https://www.goldmansachs.com/insights/articles/us-data-center-power-demand-projected-to-double-by-2027">Goldman Sachs（2026-10）</a>；<a href="https://gridstrategiesllc.com/wp-content/uploads/Grid-Strategies-National-Load-Growth-Report-2025.pdf">Grid Strategies 2025</a>；McKinsey 交叉點見內文。查證 2026-12-03。
+    style: $body
+    fontSize: 8.2
+    color: $muted
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.12
+    wrap: true
+- elementId: page-num
+  elementType: text
+  bounds:
+  - 884
+  - 500
+  - 28
+  - 16
+  content:
+    text: '09'
+    style: $body
+    fontSize: 10
+    color: $muted
+    bold: true
+    align:
+    - right
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: demand-table
+  elementType: table
+  bounds:
+  - 48
+  - 121
+  - 864
+  - 240
+  columnWidths:
+  - 0.18
+  - 0.22
+  - 0.32
+  - 0.28
+  rowHeights:
+  - 0.16
+  - 0.21
+  - 0.21
+  - 0.21
+  - 0.21
+  rows:
+  - - text: 來源
+      fontSize: 10.5
+    - text: 2030 用電預估
+      fontSize: 10.5
+    - text: 關鍵數字
+      fontSize: 10.5
+    - text: 邊界與警告
+      fontSize: 10.5
+  - - text: LBNL/DOE
+      fontSize: 10
+    - text: 649 TWh（Reference Case）
+      fontSize: 10
+    - text: 占全美用電 11.8%；區間 521–843 TWh
+      fontSize: 10
+    - text: 2024 年實際 192 TWh（4.7%）
+      fontSize: 10
+  - - text: EPRI
+      fontSize: 10
+    - text: 9–17% 全美用電
+      fontSize: 10
+    - text: 峰值 45–94 GW（High 情境）；較 2024 估計上修 60%
+      fontSize: 10
+    - text: 含 AI 專注型與傳統資料中心
+      fontSize: 10
+  - - text: Goldman Sachs
+      fontSize: 10
+    - text: 容量導向
+      fontSize: 10
+    - text: 2026 底 64 GW → 2027 底 90 GW；年增 38%
+      fontSize: 10
+    - text: 電力需求非直接用電量；需乘利用率
+      fontSize: 10
+  - - text: Grid Strategies
+      fontSize: 10
+    - text: 五年峰值成長 166 GW
+      fontSize: 10
+    - text: 約 90 GW 來自資料中心
+      fontSize: 10
+    - text: 警告約 25 GW（40%）可能重複計算
+      fontSize: 10
+  style: $default
+- elementId: mckinsey-rule
+  elementType: line
+  bounds:
+  - 48
+  - 375
+  - 864
+  - 1
+  viewBox:
+  - 100
+  - 100
+  points: 0,0 100,0
+  curve: sharp
+  arrow:
+  - null
+  - null
+  border:
+    style: solid
+    width: 0.65
+    color: $line
+- elementId: mckinsey-label
+  elementType: text
+  bounds:
+  - 48
+  - 385
+  - 120
+  - 22
+  content:
+    text: McKinsey 交叉點
+    style: $body
+    fontSize: 11
+    color: $teal
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false
+- elementId: mckinsey-body
+  elementType: text
+  bounds:
+  - 180
+  - 385
+  - 732
+  - 50
+  content:
+    text: 2030 年美國資料中心用電約 606 TWh（~11.7%），全球約 220 GW。與 LBNL 649 TWh、EPRI 區間形成 600–650 TWh 級的共識區間，但各來源邊界不同，不可直接相加。
+    style: $body
+    fontSize: 11
+    color: $ink
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: true
+- elementId: bottom-note
+  elementType: text
+  bounds:
+  - 48
+  - 450
+  - 864
+  - 22
+  content:
+    text: 邊界：容量（GW）與用電量（TWh）不同單位；利用率假設差異大；重複計算風險存在。
+    style: $body
+    fontSize: 10.5
+    color: $copper
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.22
+    wrap: false

@@ -1,0 +1,420 @@
+pageType: content
+background:
+  type: solid
+  color: $bg
+elements:
+- elementId: section
+  elementType: text
+  bounds: [48, 18, 540, 18]
+  content:
+    text: EXECUTIVE / 決策摘要
+    style: $body
+    fontSize: 10
+    color: $muted
+    bold: true
+    align: [left, top]
+    lineHeight: 1.22
+    wrap: false
+- elementId: evidence
+  elementType: text
+  bounds: [622, 18, 290, 18]
+  content:
+    text: "證據層級｜已核實＋傳聞"
+    style: $body
+    fontSize: 9.5
+    color: $teal2
+    bold: true
+    align: [right, top]
+    lineHeight: 1.22
+    wrap: false
+- elementId: head-rule
+  elementType: line
+  bounds: [48, 42, 864, 1]
+  viewBox: [100, 100]
+  points: "0,0 100,0"
+  curve: sharp
+  arrow: [null, null]
+  border:
+    style: solid
+    width: 0.8
+    color: $line
+- elementId: title
+  elementType: text
+  bounds: [48, 52, 864, 48]
+  content:
+    text: "判斷主線不變，證據更強：time-to-power 是真窗口，4.3 GW 仍是申請"
+    style: $title
+    fontSize: 24
+    color: $ink
+    bold: true
+    align: [left, top]
+    lineHeight: 1.06
+    wrap: true
+- elementId: foot-rule
+  elementType: line
+  bounds: [48, 491, 864, 1]
+  viewBox: [100, 100]
+  points: "0,0 100,0"
+  curve: sharp
+  arrow: [null, null]
+  border:
+    style: solid
+    width: 0.7
+    color: $line
+- elementId: source
+  elementType: text
+  bounds: [48, 498, 820, 27]
+  content:
+    text: |
+      <p>綜合核實：<a href="https://news.bloomberglaw.com/texas-brief/spacex-to-use-bloom-energy-systems-at-huge-texas-data-center-1">Bloomberg Law</a>、<a href="https://www.powermag.com/spacex-seeks-texas-air-permit-for-fuel-cells-to-power-planned-starbase-supercomputing-center/">POWER</a>、<a href="https://www.politico.com/news/2026/11/17/texas-issues-air-permit-for-massive-spacex-data-center-01170758">POLITICO</a>、<a href="https://mlq.ai/news/musk-says-spacexs-starbase-compute-site-could-reach-8-to-10-gw/">MLQ.ai</a>、<a href="https://www.lbnl.gov/">LBNL</a>；情境計算非業主預測。</p>
+    style: $body
+    fontSize: 8.2
+    color: $muted
+    bold: false
+    align: [left, top]
+    lineHeight: 1.12
+    wrap: true
+- elementId: page-num
+  elementType: text
+  bounds: [884, 500, 28, 16]
+  content:
+    text: "02"
+    style: $body
+    fontSize: 10
+    color: $muted
+    bold: true
+    align: [right, top]
+    lineHeight: 1.22
+    wrap: false
+- elementId: left-label
+  elementType: text
+  bounds: [48, 118, 160, 18]
+  content:
+    text: "三個關鍵數字"
+    style: $body
+    fontSize: 11
+    color: $muted
+    bold: true
+    align: [left, top]
+    lineHeight: 1.22
+    wrap: false
+- elementId: card1-bg
+  elementType: shape
+  bounds: [48, 144, 360, 68]
+  shapeName: rect
+  fill: {type: solid, color: $paleTeal}
+- elementId: card1-bar
+  elementType: line
+  bounds: [48, 144, 1, 68]
+  viewBox: [100, 100]
+  points: "0,0 0,100"
+  curve: sharp
+  arrow: [null, null]
+  border:
+    style: solid
+    width: 3
+    color: $teal
+- elementId: card1-num
+  elementType: text
+  bounds: [62, 148, 140, 30]
+  content:
+    text: "4.3 GW"
+    style: $body
+    fontSize: 24
+    color: $teal
+    bold: true
+    align: [left, top]
+    lineHeight: 1.1
+    wrap: false
+- elementId: card1-desc
+  elementType: text
+  bounds: [62, 180, 330, 28]
+  content:
+    text: "TCEQ 申請容量，編號 186012，pending"
+    style: $body
+    fontSize: 10.5
+    color: $ink
+    bold: false
+    align: [left, top]
+    lineHeight: 1.2
+    wrap: false
+- elementId: card2-bg
+  elementType: shape
+  bounds: [48, 222, 360, 68]
+  shapeName: rect
+  fill: {type: solid, color: $paleCopper}
+- elementId: card2-bar
+  elementType: line
+  bounds: [48, 222, 1, 68]
+  viewBox: [100, 100]
+  points: "0,0 0,100"
+  curve: sharp
+  arrow: [null, null]
+  border:
+    style: solid
+    width: 3
+    color: $copper
+- elementId: card2-num
+  elementType: text
+  bounds: [62, 226, 140, 30]
+  content:
+    text: "750 MW"
+    style: $body
+    fontSize: 24
+    color: $copper
+    bold: true
+    align: [left, top]
+    lineHeight: 1.1
+    wrap: false
+- elementId: card2-desc
+  elementType: text
+  bounds: [62, 258, 330, 28]
+  content:
+    text: "已核發燃氣渦輪線，不同設備，不可相加"
+    style: $body
+    fontSize: 10.5
+    color: $ink
+    bold: false
+    align: [left, top]
+    lineHeight: 1.2
+    wrap: false
+- elementId: card3-bg
+  elementType: shape
+  bounds: [48, 300, 360, 68]
+  shapeName: rect
+  fill: {type: solid, color: "#F4F7F5"}
+- elementId: card3-bar
+  elementType: line
+  bounds: [48, 300, 1, 68]
+  viewBox: [100, 100]
+  points: "0,0 0,100"
+  curve: sharp
+  arrow: [null, null]
+  border:
+    style: solid
+    width: 3
+    color: $gold
+- elementId: card3-num
+  elementType: text
+  bounds: [62, 304, 140, 30]
+  content:
+    text: "13,231"
+    style: $body
+    fontSize: 24
+    color: $gold
+    bold: true
+    align: [left, top]
+    lineHeight: 1.1
+    wrap: false
+- elementId: card3-desc
+  elementType: text
+  bounds: [62, 336, 330, 28]
+  content:
+    text: "325 kW 名義整除，不是 BOM 或訂單"
+    style: $body
+    fontSize: 10.5
+    color: $ink
+    bold: false
+    align: [left, top]
+    lineHeight: 1.2
+    wrap: false
+- elementId: mid-div
+  elementType: line
+  bounds: [430, 118, 1, 306]
+  viewBox: [100, 100]
+  points: "0,0 0,100"
+  curve: sharp
+  arrow: [null, null]
+  border:
+    style: solid
+    width: 1
+    color: $line
+- elementId: right-label
+  elementType: text
+  bounds: [454, 118, 200, 18]
+  content:
+    text: "四項判斷"
+    style: $body
+    fontSize: 11
+    color: $muted
+    bold: true
+    align: [left, top]
+    lineHeight: 1.22
+    wrap: false
+- elementId: j1-num
+  elementType: text
+  bounds: [454, 146, 28, 20]
+  content:
+    text: "①"
+    style: $body
+    fontSize: 14
+    color: $teal
+    bold: true
+    align: [left, top]
+    lineHeight: 1.1
+    wrap: false
+- elementId: j1-text
+  elementType: text
+  bounds: [486, 146, 420, 60]
+  content:
+    text: |
+      <p>採用主線是 time-to-power，不是絕對低成本</p>
+      <p style="margin-top:4px"><span style="font-size:10.5px; color:$muted;">LBNL 2026：併網中位 61 個月；燃氣輪機訂單排至 2031–32</span></p>
+    style: $body
+    fontSize: 12
+    color: $ink
+    bold: false
+    align: [left, top]
+    lineHeight: 1.25
+    wrap: true
+- elementId: j1-rule
+  elementType: line
+  bounds: [454, 214, 452, 1]
+  viewBox: [100, 100]
+  points: "0,0 100,0"
+  curve: sharp
+  arrow: [null, null]
+  border:
+    style: solid
+    width: 0.6
+    color: $line
+- elementId: j2-num
+  elementType: text
+  bounds: [454, 224, 28, 20]
+  content:
+    text: "②"
+    style: $body
+    fontSize: 14
+    color: $teal
+    bold: true
+    align: [left, top]
+    lineHeight: 1.1
+    wrap: false
+- elementId: j2-text
+  elementType: text
+  bounds: [486, 224, 420, 60]
+  content:
+    text: |
+      <p>最強利基＝有氣源、要快速分期、重視低污染／低水／低噪音的 AI onsite primary power</p>
+    style: $body
+    fontSize: 12
+    color: $ink
+    bold: false
+    align: [left, top]
+    lineHeight: 1.25
+    wrap: true
+- elementId: j2-rule
+  elementType: line
+  bounds: [454, 292, 452, 1]
+  viewBox: [100, 100]
+  points: "0,0 100,0"
+  curve: sharp
+  arrow: [null, null]
+  border:
+    style: solid
+    width: 0.6
+    color: $line
+- elementId: j3-num
+  elementType: text
+  bounds: [454, 302, 28, 20]
+  content:
+    text: "③"
+    style: $body
+    fontSize: 14
+    color: $copper
+    bold: true
+    align: [left, top]
+    lineHeight: 1.1
+    wrap: false
+- elementId: j3-text
+  elementType: text
+  bounds: [486, 302, 420, 60]
+  content:
+    text: |
+      <p>SOFC 非零碳，純發電不得宣稱 >90% 總效率</p>
+      <p style="margin-top:4px"><span style="font-size:10.5px; color:$muted;">net／gross CO2 邊界須明示；Bloom LHV 不與 NGCC HHV 混比</span></p>
+    style: $body
+    fontSize: 12
+    color: $ink
+    bold: false
+    align: [left, top]
+    lineHeight: 1.25
+    wrap: true
+- elementId: j3-rule
+  elementType: line
+  bounds: [454, 370, 452, 1]
+  viewBox: [100, 100]
+  points: "0,0 100,0"
+  curve: sharp
+  arrow: [null, null]
+  border:
+    style: solid
+    width: 0.6
+    color: $line
+- elementId: j4-num
+  elementType: text
+  bounds: [454, 380, 28, 20]
+  content:
+    text: "④"
+    style: $body
+    fontSize: 14
+    color: $copper
+    bold: true
+    align: [left, top]
+    lineHeight: 1.1
+    wrap: false
+- elementId: j4-text
+  elementType: text
+  bounds: [486, 380, 420, 44]
+  content:
+    text: |
+      <p>供應是硬限制但瓶頸已轉向氣源與許可</p>
+      <p style="margin-top:4px"><span style="font-size:10.5px; color:$muted;">Project Jupiter 管線延至 2027-02；Bloom backlog ~$20B</span></p>
+    style: $body
+    fontSize: 12
+    color: $ink
+    bold: false
+    align: [left, top]
+    lineHeight: 1.25
+    wrap: true
+- elementId: k3-strip-bg
+  elementType: shape
+  bounds: [48, 434, 864, 46]
+  shapeName: rect
+  fill: {type: solid, color: $paleCopper}
+- elementId: k3-strip-bar
+  elementType: line
+  bounds: [48, 434, 1, 46]
+  viewBox: [100, 100]
+  points: "0,0 0,100"
+  curve: sharp
+  arrow: [null, null]
+  border:
+    style: solid
+    width: 3
+    color: $copper
+- elementId: k3-strip-label
+  elementType: text
+  bounds: [62, 438, 100, 18]
+  content:
+    text: "K3 新證據"
+    style: $body
+    fontSize: 10.5
+    color: $copper
+    bold: true
+    align: [left, top]
+    lineHeight: 1.2
+    wrap: false
+- elementId: k3-strip-text
+  elementType: text
+  bounds: [62, 456, 830, 20]
+  content:
+    text: |
+      <p>Musk 12-01 稱 Starbase 或達 8–10 GW【傳聞】；Nebius 328 MW、Ceres Endura、Bloom backlog ~$20B</p>
+    style: $body
+    fontSize: 10.5
+    color: $ink
+    bold: false
+    align: [left, top]
+    lineHeight: 1.2
+    wrap: false
