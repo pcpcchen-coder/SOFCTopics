@@ -55,3 +55,16 @@
 | S | Hunterbrook 2026 指控與 Bloom 反駁的對照 | 6-2 |
 | T | Campanari 2016、Eveloy 2016 的 DOI；MEGAMIE 實測效率 | 2-4、2-5 |
 
+## Starbase 4.3 GW 案例待查項（2026-12-18）
+
+細節見 [`STARBASE_CASE_UPDATE_2026-12-18.zh-TW.md`](./STARBASE_CASE_UPDATE_2026-12-18.zh-TW.md)。
+
+| # | 項目 | 影響 |
+|---|---|---|
+| U | TCEQ 燃料電池申請（Registration 186012）的許可類型與審查結果；是否與渦輪機合併計算 major source | 5-3 |
+| V | 約 13,230 台的台數；燃料電池 CO₂ 排放 | 5-3、6.2 |
+| W | 「20 MW 契約輸電容量」條件是否存在 | 3-2 |
+| X | Bloom Fremont 實際年產能（1、2 或 4–5 GW/yr） | 4-1 |
+| Y | 園區 81% 位於 100 年洪泛區（需第三方 GIS 核對） | 第 34 項候選 |
+| Z | Earthjustice 對渦輪機許可 Motion to Overturn 的結果（期限 2027-02-11） | 5-3 |
+

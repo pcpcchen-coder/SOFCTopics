@@ -76,7 +76,7 @@ const totalItems = D.LAYERS.reduce((a, L) => a + L.items.length, 0);
 
 add(
   new Paragraph({ spacing: { before: 2400, after: 200 }, children: [new TextRun({ text: "GW 級天然氣 SOFC 電廠", font: FONT, size: 52, bold: true, color: ACCENT })] }),
-  new Paragraph({ spacing: { after: 400 }, children: [new TextRun({ text: "擴展挑戰全面盤點：33 項挑戰、佐證與嚴重度排序", font: FONT, size: 34, color: ACCENT })] }),
+  new Paragraph({ spacing: { after: 400 }, children: [new TextRun({ text: "擴展挑戰全面盤點：33 項挑戰、佐證、嚴重度排序與 Starbase 4.3 GW 案例", font: FONT, size: 34, color: ACCENT })] }),
   P("詳細報告｜2026-12-18｜範圍：不含 RAIBA", { run: { size: 24, color: MUTED } }),
   P("資料來源：SOFCTopics repository（docs/research/SCALE_UP_CHALLENGES.zh-TW.md 與 docs/sources/SCALEUP_A～D）", { run: { size: 21, color: MUTED } }),
   gap(), gap(),
@@ -96,6 +96,7 @@ add(
     "**規模放大用三種方式讓問題變難：**線性放大（件數 × 故障率 = 天天發生的事件）、集中與共因風險（一個脫硫床、一條燃氣支線、一家供應商出事就影響數百 MW）、規模經濟缺席（同一模組複製數千次，單位成本幾乎不降）。",
     "**最關鍵的前三項【假說】：**資本支出（現況約 $4,800–5,700/kW，要降到約 $1,700–2,450/kW 才能跟 NGCC 競爭）；電堆壽命與更換物流（機隊實測劣化 0.7–3.2 %/kh，1 GW 每年換 137–200 MW）；製造產能（1 GW ≈ 2022 年全球 SOFC 出貨量的 4 年）。",
     "**最有衝擊力的新證據：**歐洲 ene.field 實場 86% 的故障與燃料電池模組無關、電堆只佔 1–2%；0.125 ppm H₂S 在 10 小時內讓重組率從 >95% 掉到 <10%；Bloom 因含苯脫硫罐違反 RCRA 罰款 $210,000；Bosch 2025 年退出 SOFC。",
+    "**真實案例已經出現：**SpaceX 在 Starbase 申請約 4.3 GW 的 Bloom 燃料電池（第 13 章）。申請書的排放恰好等於型錄係數放大，CO 只比 PSD 主要污染源門檻少 2%；也顯示 AI 資料中心這類「搶時間」的買家會改變挑戰的優先順序。",
     "**SOFC 在 GW 級也有相對優勢：**低 NOx、用水少、低壓進氣、陽極尾氣利於碳捕集（乾基 CO₂ 約 95%）、可分期建置。",
   ),
 );
@@ -169,16 +170,44 @@ add(
   table(["面向", "SOFC", "NGCC", "出處"], D.ADVANTAGES, [1700, 2900, 2300, 2126]),
 );
 
-// ---- 13 缺口 ----
+// ---- 13 Starbase 案例 ----
+const S = D.STARBASE;
 add(
-  H1("13. 研究缺口"),
+  new Paragraph({ children: [new PageBreak()] }),
+  H1("13. 案例：SpaceX Starbase 約 4.3 GW 燃料電池"),
+  NOTE("證據邊界：4.3 GW 是向德州環境品質委員會（TCEQ）提出的申請容量，不是核准、合約、訂單或商轉容量。查核日 2026-12-18。"),
+  H2("13.1 案例概要"),
+  table(["項目", "內容", "Evidence"], S.facts.map((f) => [f[0], f[1], `${f[2]}${refNo(f[3]) ? `［${refNo(f[3])}］` : ""}`]), [1500, 5426, 2100]),
+  gap(),
+  H2("13.2 4.3 GW 的規模換算【推算】"),
+  table(["項目", "4.3 GW 的數字", "對照"], S.scale, [2400, 3500, 3126]),
+  gap(),
+  H2("13.3 排放：預測已成真"),
+  P(`申請書列出的燃料電池排放（CO 244.8、VOC 188.3、NOx 56.5 tpy）恰好等於 Bloom 型錄排放係數 × 4,300 MW × 8,760 h，驗證了第 5-3 項的推算方法。CO 只比 PSD 主要污染源門檻 250 tpy 少 2%，所以爭議焦點是 TCEQ 要不要把燃料電池和同場渦輪機合併為同一個 major source［${refNo("techcrunch2026")}］。`),
+  ...figure("su_fig5_starbase_emissions.png", "圖 5　Starbase 燃料電池申請排放與 PSD 門檻"),
+  H2("13.4 對照 33 項挑戰"),
+  table(["挑戰", "在 Starbase 的樣貌", "判斷"], S.mapping, [2100, 5626, 1300]),
+  gap(),
+  H2("13.5 案例揭露的清單缺口：場址天災與共同環境風險"),
+  P("原本的 33 項沒有把「場址天災」列成獨立挑戰。Starbase 顯示這在 GW 級是共因風險："),
+  ...S.hazard.map((e) => B(evLine(e))),
+  P("**建議【假說】：**把「場址天災與共同環境風險」列為第 34 項候選挑戰（層級五），待下一版盤點正式納入。"),
+  H2("13.6 Starbase 改變了什麼判斷【假說】"),
+  ...NUMS(...S.implications),
+  H2("13.7 追蹤指標"),
+  table(["指標", "下一個時間點"], S.tracking, [6026, 3000]),
+);
+
+// ---- 14 缺口 ----
+add(
+  H1("14. 研究缺口"),
   P("以下數據查不到，但會影響判斷。也登記在 repo 的 docs/sources/LITERATURE_TO_VERIFY.md。"),
   table(["缺口", "影響項目"], D.GAPS, [7026, 2000]),
 );
 
 // ---- 14 下一步 ----
 add(
-  H1("14. 建議下一步"),
+  H1("15. 建議下一步"),
   ...NUMS(
     "**資本支出拆解：**取得 MW 級 SOFC 系統的成本拆分（電堆、周邊設備、電力電子、安裝），找出最大的降本槓桿。",
     "**機隊數據：**取得大型燃料電池園區的年度容量因數與換堆紀錄（韓國、Delaware），校準劣化與壽命假設。",
@@ -202,6 +231,7 @@ add(
     ["SCALEUP_D_PLANT_SITING_FINANCE_2026-12-18.zh-TW.md", "廠級、選址、法規、安全、環境與財務"],
     ["FACTS_BLOOM_DEGRADATION_2026-11-23.zh-TW.md", "Bloom 標竿、SOFC 劣化與成本參數"],
     ["THERMAL_CYCLING_SERVICE_2026-11-24.zh-TW.md", "熱循環、redox 與熱箱維修"],
+    ["STARBASE_CASE_UPDATE_2026-12-18.zh-TW.md", "Starbase 4.3 GW 案例追蹤（2026-12-02 之後）"],
   ], [5000, 4026]),
   gap(),
   NOTE("每份佐證檔案都列出閱讀深度（全文／摘要／二手）與待查項目。完整內容：https://github.com/pcpcchen-coder/SOFCTopics"),

@@ -101,3 +101,23 @@ fig.tight_layout()
 fig.savefig(OUT / "su_fig4_chromium.png", dpi=170)
 plt.close(fig)
 print("ok")
+
+# 5. Starbase 燃料電池申請排放 vs PSD 門檻
+fig, ax = plt.subplots(figsize=(8, 2.9))
+vals = [244.8, 188.3, 56.5]
+ax.barh([0, 1, 2], vals, color=[SERIES[1], SERIES[3], SERIES[0]], height=0.55)
+ax.set_yticks([0, 1, 2]); ax.set_yticklabels(["CO", "VOC", "NOx"]); ax.invert_yaxis(); ax.grid(axis="y", visible=False)
+for i, v in enumerate(vals):
+    if v > 200:
+        ax.text(v - 4, i, f"{v:g} tpy", va="center", ha="right", fontsize=10.5, color="white", fontweight="bold")
+    else:
+        ax.text(v + 3, i, f"{v:g} tpy", va="center", fontsize=10.5, color=INK)
+ax.axvline(250, color=INK, lw=1.2, ls="--")
+ax.text(253, 2.0, "PSD 主要污染源\n門檻 250 tpy", fontsize=10, color=INK, va="center")
+ax.set_xlim(0, 320)
+ax.set_xlabel("每年排放（短噸，以 8,760 h 滿載計）")
+ax.set_title("Starbase 燃料電池申請排放（約 4.3 GW）", loc="left", fontsize=11.5)
+fig.tight_layout()
+fig.savefig(OUT / "su_fig5_starbase_emissions.png", dpi=170)
+plt.close(fig)
+print("ok5")

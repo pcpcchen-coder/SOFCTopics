@@ -57,6 +57,14 @@ const REFS = {
   hindenburg: "Hindenburg Research（2019-09-17）報告；Bloom 8-K 回應（2019-09-18）—僅為指控",
   chps: "S&P Global、Seoul Economic Daily 對韓國 CHPS 標案的報導",
   ourmodel: "本專案 LCOE＋劣化模型，docs/research/LCOE_DEGRADATION_MODEL.zh-TW.md",
+  starbaseCity: "City of Starbase, Press Release \"Starbase Reaches Historic PILOT and Investment Agreement with SpaceX…\"（2026-12-09）與 City Commission Packet（2026-12-14）",
+  tceq2026: "TCEQ, Letter on Filing Motion to Overturn（2026-12-16）；Registration 185303（渦輪機）、186012（燃料電池，pending）",
+  techcrunch2026: "TechCrunch, SpaceX wants to power Starmind data center by skirting major source air pollution regulations（2026-12-01）",
+  earthjustice2026: "Earthjustice, Challenge launched against Texas permit for SpaceX data center power plant（2026-12-10）",
+  yahoo2026: "Yahoo Finance, Musk says Starbase compute power…（2026-12-01）",
+  thambiraj2017: "Thambiraj et al., SOFC Cathode Degradation Due to Salt Contamination, ECS Trans. (2017)",
+  liu2013: "Liu et al., Chem. Res. Chinese Univ. (2013)（LSCF 對 NaCl 的敏感性）",
+  starbaseSrc: "本專案查證：Starbase 4.3 GW 案例追蹤，docs/sources/STARBASE_CASE_UPDATE_2026-12-18.zh-TW.md（含 Bloomberg、POWER、POLITICO、Measured AI、KRGV 等出處）",
 };
 
 // 每項：id, title, why（為什麼 GW 級更難）, ev（佐證：[文字, tag, refKey]）, fix（對策）
@@ -331,6 +339,64 @@ const GAPS = [
   ["每次熱箱開箱的直接成本與洩漏機率", "1-7、4-5"],
   ["大型燃料電池園區的年度容量因數", "6-2"],
   ["苯的年排放量；2019 Delaware 罰單污染物種類", "5-3"],
+  ["Starbase 燃料電池許可（186012）的類型與審查結果；燃料電池 CO₂ 排放", "5-3"],
+  ["Bloom 實際年產能（1、2 或 4–5 GW/yr）", "4-1"],
 ];
 
-module.exports = { REFS, LAYERS, SCALE, MECHANISMS, TOP10, ADVANTAGES, GAPS };
+
+// ---- Starbase 4.3 GW 案例（2026-12） ----
+const STARBASE = {
+  facts: [
+    ["申請", "2026-11-13 向 TCEQ 申請約 4,299.75 MW 的 Bloom Energy Server 6.5（325 kW），約 13,230 台；Registration 186012，pending", "外部，媒體報導／二手", "starbaseSrc"],
+    ["同場渦輪機", "Registration 185303 已於 2026-11-16 核准：暫時期 35 台 747.7 MW；永久期 8 台 GE Vernova 7E 共 708.5 MW", "外部，已核實", "tceq2026"],
+    ["儲能", "960 台 Tesla Megapack，約 3.75 GWh", "外部，二手", "starbaseSrc"],
+    ["市府協議", "2026-12-09 市議會 2–0 通過：市級財產稅 100% 減免（2027–2036）、2030 年前至少投資 US$5B、26 筆固定付款合計 >US$556M", "外部，已核實", "starbaseCity"],
+    ["SpaceX 說法", "初始投資 $24B；自行以天然氣發電、減少對德州電網的需求；閉式循環冷卻；2027 年第三季完工", "外部，供應商聲明", "starbaseCity"],
+    ["公司確認", "SpaceX 與 Bloom 都沒有正式確認交易；Musk 稱 Starbase 運算總發電「可能達 8–10 GW」", "外部，已核實＋媒體報導", "yahoo2026"],
+    ["反對", "Earthjustice 對渦輪機許可提出 Motion to Overturn；TCEQ 處理期限延到 2027-02-11", "外部，已核實", "earthjustice2026"],
+  ],
+  scale: [
+    ["Bloom 機組", "約 13,230 台", "—"],
+    ["電力模組", "約 6.6 萬–7.9 萬個", "每台 5–6 個模組"],
+    ["每年換模組（壽命 5 年）", "每天約 36–44 個", "1 GW 時每天 11–34 個單元"],
+    ["佔 Bloom 年產能", "2.15 年（2 GW/yr）～4.3 年（1 GW/yr）", "2022 年全球 SOFC 出貨的約 17 年"],
+    ["燃料（只算燃料電池）", "約 0.59–0.72 Bcf/d", "加渦輪機約 0.8–0.9 Bcf/d"],
+    ["佔地", "燃料電池區約 143 英畝（約 30 MW/英畝）", "韓國園區 10–12；Bloom 自稱 >100 MW/英畝"],
+    ["產品價值", "約 $3,260/kW（Citi 估 $14B，二手）", "韓國忠州全專案約 $4,840–5,160/kW"],
+  ],
+  emissions: { labels: ["CO", "VOC", "NOx"], values: [244.8, 188.3, 56.5], threshold: 250 },
+  mapping: [
+    ["5-3 排放與許可", "申請書排放恰好等於 Bloom 型錄係數 × 4,300 MW × 8,760 h；CO 244.8 tpy 只比 PSD 門檻 250 tpy 少 2%；爭點是是否與渦輪機合併計算", "已成真"],
+    ["4-1 製造產能", "4.3 GW ≈ Bloom 2–4 年產能；加 Oracle 2.8 GW 超過 7 GW；Musk 稱要 8–10 GW", "放大"],
+    ["5-2 燃氣供應", "約 0.8–0.9 Bcf/d（含渦輪）；自建 Starpipe 只有 16 吋；要和 LNG 出口搶同一走廊；供氣合約未公開", "放大"],
+    ["1-5 陰極側污染", "海邊鹽霧：NaCl 造成陰極粗化與脫層（Thambiraj 2017；Liu 2013）；Bloom 進氣過濾規格未公開", "放大"],
+    ["4-5／5-6 換堆與人力", "每天約 36–44 個模組要換；園區只靠 SH-4 一條路進出", "放大"],
+    ["3-2／3-3 併網與動態", "離網孤島：避開併網規範，改由 708 MW 渦輪機加 3.75 GWh 儲能承擔暫態與備援；黑啟動未公開", "轉移"],
+    ["2-1／2-7 周邊設備與控制", "13,230 台、6.6 萬個以上模組，單元故障天天發生", "放大"],
+    ["5-1 佔地", "燃料電池區約 143 英畝；整個園區 444 英畝（另併入 392 英畝）", "中性"],
+    ["2-6 水管理", "下格蘭河谷嚴重缺水；SOFC 本體耗水少；SpaceX 另出資最多 $220M 給當地水務", "優勢放大"],
+    ["6-1 資本支出", "價格未公開；買家是搶時間的 AI 運算", "重要性下降"],
+    ["6-2／6-3 融資與政策", "市級 100% 減免通過、縣級被否決；ERCOT 177 GW 大型負載申請只有 14 個場址能完全自給", "政策推力"],
+    ["2-4 加壓混合循環", "沒有採用，用常壓模組化產品", "避開"],
+  ],
+  hazard: [
+    ["依 FEMA 圖資，園區約 81% 位於 100 年洪泛區，基準洪水位 7–9 ft，原始地面約 6 ft", "外部，二手", "starbaseSrc"],
+    ["2008 年 Hurricane Dolly 在附近登陸，暴潮約 4 ft、陣風約 100 mph", "外部，已核實（摘要）", "starbaseSrc"],
+    ["數千台機組集中在同一塊低窪海岸地，一次颶風或淹水可能讓大部分容量同時停擺；海鹽同時加速劣化與腐蝕", "假說", null],
+  ],
+  implications: [
+    "對 AI 資料中心這類「搶時間」的買家，嚴重度排序會變：資本支出的重要性下降，製造產能、燃氣供應、排放許可、場址風險變成前幾名。原本的排序仍適用於跟 NGCC 比電價的電網級電廠。",
+    "GW 級 SOFC 先以「用戶側、離網、跟渦輪機和儲能混搭」的形式出現，而不是單獨的電網級電廠，與先前 kill criteria 的判斷一致。",
+    "排放總量是真實的擴展天花板：4.3 GW 的燃料電池單獨就逼近 250 tpy；8–10 GW 時如何處理，是值得追蹤的法規問題。",
+  ],
+  tracking: [
+    ["TCEQ 對燃料電池申請（186012）的審查、是否合併計算 major source", "TCEQ 資料庫恢復後"],
+    ["Earthjustice 對渦輪機許可的 Motion to Overturn", "2027-02-11"],
+    ["SpaceX 或 Bloom 是否正式確認交易、公布金額與分期", "Bloom Q4 財報（2027-02）"],
+    ["燃料電池實際交付與運轉 MW", "申請書寫 2027-01-31 初步運轉"],
+    ["Bloom 實際年產能（1、2 或 4–5 GW）", "Bloom Q4 財報"],
+    ["供氣合約與管線", "德州鐵路委員會申報"],
+  ],
+};
+
+module.exports = { REFS, LAYERS, SCALE, MECHANISMS, TOP10, ADVANTAGES, GAPS, STARBASE };

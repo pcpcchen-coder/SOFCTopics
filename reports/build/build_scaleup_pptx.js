@@ -75,7 +75,7 @@ async function main() {
   pres.addSection({ title: "開場" });
   let s = pres.addSlide({ masterName: "TITLE", sectionTitle: "開場" });
   s.addText("GW 級 SOFC 電廠擴展挑戰", { placeholder: "title" });
-  s.addText("33 項挑戰、佐證與嚴重度排序｜不含 RAIBA｜2026-12-18", { placeholder: "body" });
+  s.addText("33 項挑戰、佐證、嚴重度排序與 Starbase 4.3 GW 案例｜不含 RAIBA｜2026-12-18", { placeholder: "body" });
   await iconCircle(s, fa.FaLayerGroup, 0.8, 1.2, 0.75, C.accent1, "title-icon");
   txt(s, "每項佐證標有 evidence layer：【外部】【推算】【假說】【未知】，並註明閱讀深度（全文／摘要／二手）。嚴重度排序屬【假說】。", { x: 0.8, y: 6.2, w: 11.7, h: 0.6, fontSize: 13, color: C.background2 });
   s.addNotes("原始題目中，Gemini 對擴展挑戰只列了熱流分布、周邊設備與經濟性兩項。這份簡報把它展開成 33 項、六個層級。本次刻意排除 RAIBA，只看挑戰本身。");
@@ -247,6 +247,64 @@ async function main() {
   });
   s.addNotes("韓國忠州 40 MW 約每 kW 4,840 到 5,160 美元，圖中取約 5,000。我們的模型顯示，要降到 1,720 才能跟燃氣複循環打平。融資面，大型燃料電池園區的歷史不平順，廠商擔保都有上限。政策面，韓國清潔氫標案嚴重認購不足。");
 
+  // ===== 案例：Starbase =====
+  const SB = D.STARBASE;
+  pres.addSection({ title: "案例：Starbase" });
+  s = pres.addSlide({ masterName: "SECTION", sectionTitle: "案例：Starbase" });
+  s.addText("案例研究", { placeholder: "body" });
+  s.addText("SpaceX Starbase：約 4.3 GW 燃料電池", { placeholder: "title" });
+  txt(s, "證據邊界：4.3 GW 是向 TCEQ 提出的申請容量，不是核准、合約、訂單或商轉容量。SpaceX 與 Bloom 都沒有正式確認交易。查核日 2026-12-18。", { x: 0.8, y: 4.6, w: 11.7, h: 0.9, fontSize: 15, color: C.background2 });
+  s.addNotes("Starbase 是目前公開資料中規模最大的燃料電池案例，可以拿來檢驗我們的 33 項挑戰。要注意證據邊界：4.3 GW 是申請容量，雙方都沒有確認交易。");
+
+  s = content("案例：Starbase");
+  s.addText("案例概要：申請、許可、協議與反對", { placeholder: "title" });
+  s.addTable([[hdr("項目"), hdr("內容"), hdr("Evidence")],
+    ...SB.facts.map((f) => [cell(f[0], { bold: true, color: C.text2 }), cell(f[1]), cell(f[2], { color: C.accent4 })])],
+    tblOpts({ x: 0.6, y: 1.45, w: 12.1, colW: [1.7, 8.0, 2.4], rowH: 0.66, objectName: "sb-facts" }));
+  s.addNotes("申請在 11 月 13 日送出，約 4.3 GW、1 萬 3 千多台 Bloom 機組。同場的 750 MW 燃氣渦輪已經核准，但 Earthjustice 提出異議。市議會 12 月 9 日以 2 比 0 通過稅務減免協議。SpaceX 說要自行以天然氣發電、減少對德州電網的需求。Musk 說 Starbase 的運算總發電可能達到 8 到 10 GW。");
+
+  s = content("案例：Starbase");
+  s.addText("排放預測已成真：CO 只比主要污染源門檻少 2%", { placeholder: "title" });
+  s.addChart(pres.charts.BAR, [{ name: "tpy", labels: ["CO", "VOC", "NOx", "PSD 門檻"], values: [...SB.emissions.values, SB.emissions.threshold] }], {
+    x: 0.6, y: 1.45, w: 6.6, h: 5.15, barDir: "bar", catAxisOrientation: "maxMin", chartColors: [HEX.accent1], barGapWidthPct: 55,
+    showTitle: true, title: "燃料電池申請排放 vs PSD 門檻（短噸／年）", titleFontSize: 14, titleColor: HEX.dk2,
+    dataLabelPosition: "outEnd", dataLabelFormatCode: "General", valAxisMinVal: 0, valAxisMaxVal: 300, valAxisMajorUnit: 50, objectName: "sb-emis", ...axis(),
+  });
+  s.addTable([[hdr("項目"), hdr("4.3 GW 的數字【推算】")],
+    ...SB.scale.map((r) => [cell(r[0], { bold: true, color: C.text2 }), cell(r[1])])],
+    tblOpts({ x: 7.5, y: 1.45, w: 5.2, colW: [1.9, 3.3], rowH: 0.56, objectName: "sb-scale" }));
+  txt(s, "申請書排放 = Bloom 型錄係數 × 4,300 MW × 8,760 h，驗證了 5-3 的推算方法。", { x: 7.5, y: 6.0, w: 5.2, h: 0.6, fontSize: 13, bold: true, color: C.accent1 });
+  s.addNotes("申請書列出的燃料電池排放，跟我們用 Bloom 型錄排放係數放大算出來的數字完全一樣，驗證了 5-3 的方法。CO 244.8 噸，只比 250 噸的主要污染源門檻少 2%，所以爭議焦點是 TCEQ 要不要把燃料電池和渦輪機合併計算。右邊是規模換算：每天要換 36 到 44 個模組、相當於 Bloom 2 到 4 年的產能、燃料約每天 0.6 到 0.7 Bcf。");
+
+  const judged = (keys) => SB.mapping.filter((m) => keys.includes(m[2]));
+  const mapSlide = (title, rows, note, name) => {
+    const sl = content("案例：Starbase");
+    sl.addText(title, { placeholder: "title" });
+    sl.addTable([[hdr("挑戰"), hdr("在 Starbase 的樣貌"), hdr("判斷")],
+      ...rows.map((m) => [cell(m[0], { bold: true, color: C.text2 }), cell(m[1]), cell(m[2], { bold: true, color: ["已成真", "放大"].includes(m[2]) ? C.accent6 : C.accent2, align: "center" })])],
+      tblOpts({ x: 0.6, y: 1.45, w: 12.1, colW: [2.5, 8.1, 1.5], rowH: 0.62, objectName: name }));
+    sl.addNotes(note);
+  };
+  mapSlide("對照 33 項挑戰（1/2）：已成真或被放大", judged(["已成真", "放大"]),
+    "排放已成真；製造產能、燃氣供應、鹽霧造成的陰極污染、換堆與人力、周邊設備與控制，在 Starbase 都被放大。燃氣約每天 0.8 到 0.9 Bcf，要和 LNG 出口搶同一條管線走廊。", "sb-map1");
+  mapSlide("對照 33 項挑戰（2/2）：被轉移、避開或變成優勢", judged(["轉移", "中性", "優勢放大", "重要性下降", "政策推力", "避開"]),
+    "有些挑戰被轉移或避開。離網孤島避開了併網規範，但改由渦輪機和 3.75 GWh 儲能承擔暫態。對搶時間的 AI 買家，資本支出的重要性下降。電網壅塞反而是推力：ERCOT 有 177 GW 的大型負載申請，只有 14 個場址能完全自給。", "sb-map2");
+
+  s = content("案例：Starbase");
+  s.addText("Starbase 改變了什麼判斷", { placeholder: "title" });
+  SB.implications.forEach((t, i) => {
+    const y = 1.45 + i * 1.72;
+    card(s, 0.6, y, 7.4, 1.55, `sb-imp-${i}`);
+    txt(s, String(i + 1), { x: 0.85, y: y + 0.2, w: 0.5, h: 0.5, fontSize: 24, bold: true, color: C.accent1 });
+    txt(s, t, { x: 1.45, y: y + 0.18, w: 6.4, h: 1.25, fontSize: 13 });
+  });
+  card(s, 8.3, 1.45, 4.4, 5.15, "sb-hazard", C.text2);
+  txt(s, "清單缺口：場址天災", { x: 8.6, y: 1.7, w: 3.9, h: 0.5, fontSize: 18, bold: true, color: C.accent3 });
+  txt(s, "81%", { x: 8.6, y: 2.3, w: 3.9, h: 0.8, fontSize: 40, bold: true, color: C.background1 });
+  txt(s, "園區位於 100 年洪泛區的比例；基準洪水位 7–9 ft，原始地面約 6 ft〔二手〕", { x: 8.6, y: 3.15, w: 3.9, h: 1.0, fontSize: 13, color: C.background2 });
+  txt(s, "數千台機組集中在低窪海岸，一次颶風或淹水可能讓大部分容量同時停擺。建議列為第 34 項候選挑戰。【假說】", { x: 8.6, y: 4.3, w: 3.9, h: 1.9, fontSize: 13, color: C.background1 });
+  s.addNotes("三個判斷的改變。第一，對搶時間的 AI 買家，嚴重度排序會變：資本支出重要性下降，產能、燃氣、許可、場址風險變成前幾名。第二，GW 級 SOFC 先以用戶側、離網、混搭渦輪機與儲能的形式出現。第三，排放總量是真實的擴展天花板。另外，案例揭露我們清單缺了一項：場址天災與共同環境風險。");
+
   // ===== 綜合 =====
   pres.addSection({ title: "綜合" });
   s = content("綜合");
@@ -268,12 +326,12 @@ async function main() {
   s.addText("研究缺口：查不到、但會影響判斷的數據", { placeholder: "title" });
   D.GAPS.forEach(([g, k], i) => {
     const col = i % 2, row = Math.floor(i / 2);
-    const x = 0.6 + col * 6.1, y = 1.5 + row * 0.98;
-    card(s, x, y, 5.9, 0.82, `gap-${i}`);
-    txt(s, k, { x: x + 0.2, y, w: 1.0, h: 0.82, fontSize: 13, bold: true, color: C.accent1, valign: "middle" });
-    txt(s, g, { x: x + 1.2, y, w: 4.55, h: 0.82, fontSize: 13, valign: "middle" });
+    const x = 0.6 + col * 6.1, y = 1.45 + row * 0.86;
+    card(s, x, y, 5.9, 0.74, `gap-${i}`);
+    txt(s, k, { x: x + 0.2, y, w: 1.0, h: 0.74, fontSize: 13, bold: true, color: C.accent1, valign: "middle" });
+    txt(s, g, { x: x + 1.2, y, w: 4.55, h: 0.74, fontSize: 12.5, valign: "middle" });
   });
-  s.addNotes("這十項數據目前查不到公開資料，但會直接影響前面的判斷，也都登記在 repo 的待查清單裡。");
+  s.addNotes("這些數據目前查不到公開資料，但會直接影響前面的判斷，也都登記在 repo 的待查清單裡。");
 
   s = pres.addSlide({ masterName: "SECTION", sectionTitle: "綜合" });
   s.addText("建議下一步", { placeholder: "body" });
