@@ -29,6 +29,8 @@
 | [`docs/sources/LITERATURE_TO_VERIFY.md`](docs/sources/LITERATURE_TO_VERIFY.md) | 待查證文獻與事實清單（含查證狀態） |
 | [`docs/sources/VERIFICATION_GEMINI_CITATIONS_2026-11-23.zh-TW.md`](docs/sources/VERIFICATION_GEMINI_CITATIONS_2026-11-23.zh-TW.md) | Gemini 7 筆引用的查證報告 |
 | [`docs/sources/FACTS_BLOOM_DEGRADATION_2026-11-23.zh-TW.md`](docs/sources/FACTS_BLOOM_DEGRADATION_2026-11-23.zh-TW.md) | Bloom 標竿、SOFC 劣化、成本、NGCC 的事實查核 |
+| [`docs/tracking/STARBASE_SOFC_TRACKER.zh-TW.md`](docs/tracking/STARBASE_SOFC_TRACKER.zh-TW.md) | Starbase 與 GW 級 SOFC 的每日追蹤：目前狀態表與新進展 |
+| [`docs/tracking/MONTHLY_2026-12.zh-TW.md`](docs/tracking/MONTHLY_2026-12.zh-TW.md) | **過去一個月彙整（2026-11-29～12-29）**：時間軸、認知變化、關鍵數字、出處 |
 | [`docs/session/`](docs/session/) | 各次工作 session 的紀錄 |
 
 ## Evidence Layers
@@ -54,5 +56,6 @@ SOFCTopics/
     ├── brief/         # 題目
     ├── research/      # 分析與架構
     ├── sources/       # 文獻、外部回覆（Gemini / ChatGPT）、查證紀錄
+    ├── tracking/      # 每日追蹤紀錄
     └── session/       # session 紀錄
 ```

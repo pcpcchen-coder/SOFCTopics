@@ -7,6 +7,8 @@
 > 對照分析：[`../research/SCALE_UP_CHALLENGES.zh-TW.md`](../research/SCALE_UP_CHALLENGES.zh-TW.md) 第 6 節
 >
 > **查不到的部分：** TCEQ 空污許可資料庫在查核當日逾時（Cloudflare 522），燃料電池申請在 2026-12-18 的最新狀態【未知】。以下狀態都註明觀察日期。
+>
+> **後續更新：** 許可類型與申請書原文已於 2026-12-29 查到，見 [`../tracking/STARBASE_SOFC_TRACKER.zh-TW.md`](../tracking/STARBASE_SOFC_TRACKER.zh-TW.md)。
 
 ---
 
