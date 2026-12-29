@@ -2,6 +2,7 @@
 
 > 起點（已知狀態）：[`../sources/STARBASE_CASE_UPDATE_2026-12-18.zh-TW.md`](../sources/STARBASE_CASE_UPDATE_2026-12-18.zh-TW.md)
 > 對照分析：[`../research/SCALE_UP_CHALLENGES.zh-TW.md`](../research/SCALE_UP_CHALLENGES.zh-TW.md) 第 6 節
+> 過去一個月的時間軸：[`MONTHLY_2026-12.zh-TW.md`](./MONTHLY_2026-12.zh-TW.md)
 > 標記：【外部】有出處；【推算】自行計算；【假說】判斷或推論；【未知】查不到
 > 閱讀深度：〔全文〕〔節錄〕〔摘要〕〔二手〕。〔節錄〕表示讀了一手文件的相關段落，沒有讀完整份。
 
@@ -30,7 +31,7 @@
 - TCEQ 專案頁顯示：Project 417654、Registration 186012，"STANDARD PERMIT NEW REGISTRATION"，規則 6005（Electric Generating Facilities），狀態 PENDING。
 - 收件 11-18；工程師收件 11-19；初審完成 11-22；頁面列有 "DEFICIENCY CYCLE" 11-23，只有一個日期，看不出是開始或結束。缺件內容【未知】。
 - 走加速審查；申請書附的繳費單寫明附加費類別為 "NO PUBLIC NOTICE"。所以**沒有公告或意見期**。
-- 資料限制：TCEQ 的公開許可入口自 12-02 資安事件後離線（Casar 信函）。本次可以開啟專案頁，頁面日期是 12-28，但內容是否即時更新【未知】。
+- 資料時效：TCEQ 公開系統因 12-02 資安事件離線，據報 12-23 已宣布恢復〔二手〕；這次讀到的專案頁日期是 12-28。（同日更正：先前寫成「仍離線」。）出處：https://www.texasconstructionhub.com/stories/tceq-permit-portal-restored-january-deadlines
 - 出處：TCEQ NSR Air Permits, Project 417654, https://www2.tceq.texas.gov/airperm/index.cfm?fuseaction=airpermits.project_report&proj_id=417654
 
 ### 2. 取得申請書原文：SpaceX 主張燃料電池與渦輪機是兩個獨立專案【外部】〔節錄：申請本文與供應商型錄〕
@@ -104,7 +105,7 @@
 ### 查了但沒有新消息，或無法讀取
 
 - Bloom 的 EDGAR 申報清單：10-22 之後只有內部人交易與持股申報，沒有 8-K。
-- SpaceX（SPCX）的 EDGAR 申報清單：12-04 有一份 8-K（Item 2.03，新增財務義務），SEC 網站拒絕自動讀取，**內容未讀**；12-07 的 8-K 日期與公司宣布停止評估與 Tesla 合併的新聞稿相同。
+- SpaceX（SPCX）的 EDGAR 申報清單：12-04 的 8-K（Item 2.03）已補讀，是最高約 $51.3B 的 GPU 設備租賃，沒有提到發電設備或燃料電池，https://www.sec.gov/Archives/edgar/data/1181412/000162828026077444/spcx-20261201.htm ；12-07 的 8-K 日期與公司宣布停止評估與 Tesla 合併的新聞稿相同。
 - Bloom 新聞稿頁面無法載入清單；以搜尋和 EDGAR 代替。
 - 德州鐵路委員會：只做了搜尋，沒有查到 12 月的新申報；沒有直接查詢委員會資料庫。
 - Doosan、Elcogen：沒有查到 12 月的 GW 級案件。
