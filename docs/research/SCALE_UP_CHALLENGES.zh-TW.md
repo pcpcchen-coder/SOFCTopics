@@ -170,7 +170,7 @@
 ## 6. 案例：SpaceX Starbase 約 4.3 GW 燃料電池（2026-12）
 
 > 完整證據：[`../sources/STARBASE_CASE_UPDATE_2026-12-18.zh-TW.md`](../sources/STARBASE_CASE_UPDATE_2026-12-18.zh-TW.md)
-> 後續更新：[`../tracking/STARBASE_SOFC_TRACKER.zh-TW.md`](../tracking/STARBASE_SOFC_TRACKER.zh-TW.md)（本節最近更新：2026-12-29）
+> 後續更新：[`../tracking/STARBASE_SOFC_TRACKER.zh-TW.md`](../tracking/STARBASE_SOFC_TRACKER.zh-TW.md)（本節最近更新：2027-01-01）
 > 前一版研究（2026-12-02）的證據邊界仍然適用：4.3 GW 是**申請容量**，不是核准、合約、訂單或商轉容量。
 
 ### 6.1 案例概要與證據邊界
@@ -232,12 +232,13 @@
 
 ### 6.6 追蹤指標
 
-| 指標 | 目前狀態（2026-12-29） | 下一個時間點 |
+| 指標 | 目前狀態（2027-01-01） | 下一個時間點 |
 |---|---|---|
-| TCEQ 對燃料電池申請（186012）的審查結果、是否合併計算 major source | PENDING，專案頁列有 11-23 的缺件程序；TCEQ 對合併計算的立場【未知】 | 眾議員 Casar 要求 TCEQ 2027-01-04 前回覆；預計開工日 2026-12-31 |
+| TCEQ 對燃料電池申請（186012）的審查結果、是否合併計算 major source | 2026-12-31 仍為 PENDING，專案頁列有 11-23 的缺件程序；TCEQ 對合併計算的立場【未知】 | 眾議員 Casar 要求 TCEQ 2027-01-04 前回覆 |
 | Earthjustice 對渦輪機許可的 Motion to Overturn | 未決定；核准仍有效 | 委員會處理期限 2027-02-11 |
 | SpaceX 或 Bloom 是否正式確認交易、公布金額與分期 | 沒有查到 | Bloom Q4 財報（2027-02） |
 | 燃料電池實際交付與運轉 MW | 【未知】 | 申請書寫 2027-01-31 初步運轉 |
 | Bloom 實際年產能（1、2 或 4–5 GW） | 【未知】 | Bloom Q4 財報 |
 | 供氣合約與管線 | 【未知】 | 德州鐵路委員會申報 |
+| 對照案：Oracle Project Jupiter 供氣管線 | 投入日由 2027-02-01 延到 2027-05-17【外部，二手】 | 2027-01-28 預計開工 |
 
